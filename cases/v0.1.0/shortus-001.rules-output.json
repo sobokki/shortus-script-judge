@@ -1,0 +1,26 @@
+{
+  "case_id": "shortus-001",
+  "policy_version": "v0.1.0",
+  "model": null,
+  "decision": "보류",
+  "checks": {
+    "duration": {
+      "status": "fail",
+      "seconds": 21.1,
+      "reason": "섹션 시간 합계 21.1초. 목표 범위는 30~45초입니다."
+    },
+    "fidelity": {
+      "status": "unknown",
+      "reason": "규칙 검사만 실행했습니다."
+    },
+    "coverage": {
+      "status": "unknown",
+      "reason": "규칙 검사만 실행했습니다."
+    },
+    "flow": {
+      "status": "unknown",
+      "reason": "규칙 검사만 실행했습니다."
+    }
+  },
+  "input_sha256": "f2fdafcd7cbc6e4393973c27d2c09a1f5de25715f5b1a11e948fc79fcee0195c"
+}
