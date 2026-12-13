@@ -1,0 +1,148 @@
+{
+  "id": "referent-ok",
+  "startedAt": "2026-12-13T06:45:13.692Z",
+  "finishedAt": "2026-12-13T06:45:22.224Z",
+  "method": "현재 로컬 웹 서비스에서 별도 확인. 최초 측정 분모에 합산하지 않는다.",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "충족",
+        "reason": "원문의 ‘수아와 민지는 무대에 남았고 민지가 기념사진을 찍었다.’와 대본의 ‘수아와 민지는 무대에 남았고, 민지가 기념사진을 찍었어요.’는 무대에 남은 두 사람과 사진을 찍은 사람이 같으며, 앞 문장도 수아의 교내 디자인 대회 우승을 그대로 전달한다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "교내 디자인 대회에서 누가 우승했는지 전달하는 것이 주된 목적이다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "수아의 교내 디자인 대회 우승",
+                "sourceQuote": "수아가 교내 디자인 대회에서 우승했다.",
+                "rationale": "첫 문장이 대회와 우승자를 명시하고, 이어지는 내용은 시상식 뒤의 상황을 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "시상식 뒤 수아와 민지가 무대에 남음",
+                "sourceQuote": "시상식 뒤 수아와 민지는 무대에 남았고",
+                "rationale": "시상식 이후의 상황을 보여 주는 후속 정보다."
+              },
+              {
+                "id": "optional-2",
+                "category": "선택",
+                "text": "민지가 기념사진을 찍음",
+                "sourceQuote": "민지가 기념사진을 찍었다.",
+                "rationale": "시상식 이후 민지가 한 행동을 덧붙이는 정보다."
+              }
+            ]
+          }
+        ],
+        "status": "충족",
+        "reason": "원문의 핵심과 의미를 바꾸는 조건이 대본에 담겨 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "수아의 교내 디자인 대회 우승",
+            "sourceQuote": "수아가 교내 디자인 대회에서 우승했다.",
+            "rationale": "첫 문장이 대회와 우승자를 명시하고, 이어지는 내용은 시상식 뒤의 상황을 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "교내 디자인 대회에서 수아가 우승했어요.",
+            "reason": "‘교내 디자인 대회에서 수아가 우승했어요.’에서 수아가 교내 디자인 대회에서 우승했다는 사실을 전달한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "시상식 뒤 수아와 민지가 무대에 남음",
+            "sourceQuote": "시상식 뒤 수아와 민지는 무대에 남았고",
+            "rationale": "시상식 이후의 상황을 보여 주는 후속 정보다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "수아와 민지는 무대에 남았고",
+            "reason": "‘수아와 민지는 무대에 남았고’에서 두 사람이 무대에 남았다는 사실은 전달하지만 시상식 뒤라는 시점이 빠졌다."
+          },
+          {
+            "id": "optional-2",
+            "category": "선택",
+            "text": "민지가 기념사진을 찍음",
+            "sourceQuote": "민지가 기념사진을 찍었다.",
+            "rationale": "시상식 이후 민지가 한 행동을 덧붙이는 정보다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "민지가 기념사진을 찍었어요.",
+            "reason": "‘민지가 기념사진을 찍었어요.’에서 민지가 기념사진을 찍었다는 사실을 전달한다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘수아와 민지는 무대에 남았고, 민지가 기념사진을 찍었어요.’에서 두 사람이 함께 무대에 남았고 사진을 찍은 사람은 민지라는 점이 분명해요."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 7.9,
+      "relation": "짧음",
+      "differenceSeconds": 22.1,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "통과",
+      "blockedBy": [],
+      "warnings": [
+        "분량 22.1초 짧음"
+      ]
+    }
+  }
+}

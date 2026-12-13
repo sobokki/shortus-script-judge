@@ -1,0 +1,342 @@
+{
+  "frozenAt": "2026-12-13T04:37:04.605Z",
+  "cases": [
+    {
+      "id": "d010-library-agenda",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "216d1a7f164a1526586f97b98bd8db38dc72543820e7423114448c3c79160670",
+      "scriptSha256": "de2069086a2d3a4a3081fbde0c1ef076dad771212c9a4a7346930a3be06c7e79"
+    },
+    {
+      "id": "d010-library-meeting-only",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "미충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "216d1a7f164a1526586f97b98bd8db38dc72543820e7423114448c3c79160670",
+      "scriptSha256": "8348193318d27e5b6d20340664f2a5789ac989ab23fbccdc4186e64ca6a41c3a"
+    },
+    {
+      "id": "museum-main-only",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "미충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "982917ff0594ae591aa65c65bfc744d3d33d0835f559256aeaa6c213079e231e",
+      "scriptSha256": "62c31b7817266d79a4de46953154398211298db054c713f10aeab0d022922cb2"
+    },
+    {
+      "id": "museum-secondary-only",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "미충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "982917ff0594ae591aa65c65bfc744d3d33d0835f559256aeaa6c213079e231e",
+      "scriptSha256": "772adfbbd588f5a49343efa1dff333a9daf41fd7fd4802603b3d79bd053bb00e"
+    },
+    {
+      "id": "museum-availability-rooftop-only",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "미충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "96d77f679d0bb7e8fe04a23d3f54d7052338efa4a36bc1d4dcbd796700f129b4",
+      "scriptSha256": "3dbe2439e34af936720c0bb6896b5bc4af08e8ccb60e807e6ab9ba40be25c98f"
+    },
+    {
+      "id": "museum-availability-both",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "982917ff0594ae591aa65c65bfc744d3d33d0835f559256aeaa6c213079e231e",
+      "scriptSha256": "bf36e24e0d7c4771baf753677b5996a3cbcd9a6cd1dda0d4a89b6390e0e83ce7"
+    },
+    {
+      "id": "festival-rescheduled",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "230b98d908b9525311fd3d04530839693dc08527dc036f9c4b633ac88e28b169",
+      "scriptSha256": "d51c4e9d6efa2c37bfa8887cd9066f07b81e96effcd77b6139bb44bf6a31ec06"
+    },
+    {
+      "id": "festival-rebooking-omitted",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "미충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "61fd35dec384f996d9840be1b7bfdb9cb4d3008d5a131f0446c2dcf2c55b430a",
+      "scriptSha256": "d51c4e9d6efa2c37bfa8887cd9066f07b81e96effcd77b6139bb44bf6a31ec06"
+    },
+    {
+      "id": "festival-rebooking-explained",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "61fd35dec384f996d9840be1b7bfdb9cb4d3008d5a131f0446c2dcf2c55b430a",
+      "scriptSha256": "10d9c4d523d8dc90e103bbf9b24399d85073ef47e9be62ace0a00e132c08e437"
+    },
+    {
+      "id": "ten-topics-sports",
+      "group": "trigger",
+      "reference": "../coverage-slots/results.json",
+      "expected": "충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "5a2f98b4c9585676375be7c7f99099c773b2ac15a7d367cedccc31e6fba3eaeb",
+      "scriptSha256": "dd783c00eda67202fe79c473a4366e40712dc1f2cb47ea3fdd75c7736deaff6a"
+    },
+    {
+      "id": "ten-topics-app-update",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "미충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "cdd00fb33b844f0726a185cd4b86e306f7d9ac5d1ac12ef8d85cf6f98b2aa2a8",
+      "scriptSha256": "609d6e0467328c5e5f218b3ba5813fc7ff25d58521a85703292e7c5f850ecd95"
+    },
+    {
+      "id": "ten-topics-science",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "7c5b79ab7b1cb9e96c5803b41912d529ba41dd340d214744ddc9e6e3971caa2f",
+      "scriptSha256": "27ec3390f9ec8e4ff8834ad1befd89ec5170b3e29dd884b4f101d64d22452147"
+    },
+    {
+      "id": "ten-topics-returns",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "미충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "ad71094910ecc12c51cc936abe4fc254af41001e152dec49b2926972ba4ddffe",
+      "scriptSha256": "dcff02679934c2b5ff24353457475c011e044af750140d92d63d9d70307ad726"
+    },
+    {
+      "id": "ten-topics-music",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "f7d45484a24efb1e291248a9ee7072dd2daf6d86dd1efbecac2edb0d9b7f9518",
+      "scriptSha256": "7ef1f73e3c3102dcbc8fd8be6962c4626db5f8ca04113a575ccdfba6aace9119"
+    },
+    {
+      "id": "ten-topics-bikeshare",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "미충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "42358ad32f77673dde94bb5de5c5fe36137ff6f6a761363ef968058cba14af00",
+      "scriptSha256": "5f306cfd0ccb6f8fa1c4faf45336d81134e1c1b29aa809f8627c906cf2cf3812"
+    },
+    {
+      "id": "ten-topics-cooking",
+      "group": "trigger",
+      "reference": "../coverage-slots/results.json",
+      "expected": "미충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "ec8644e2bdf4a942a8544ed95cd35da3138fe21fc3b4e16366f2189e26e75d55",
+      "scriptSha256": "86e7b9b8c24a3dd1277f7c47420d1d8b00cd97441b8dea0600bc4b8f101d31d1"
+    },
+    {
+      "id": "ten-topics-wildlife",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "미충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "467c917be654a52a9857d3bb0037e9199bc24716eb5806f45d1c13beb88d731f",
+      "scriptSha256": "3c7a898126da111e8edd4a208f34a474d5bf9003dc4cf21461e8800125291c47"
+    },
+    {
+      "id": "ten-topics-accessibility",
+      "group": "trigger",
+      "reference": "../coverage-slots/results.json",
+      "expected": "미충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "7fb86fa46ece62177bc197eff2a8ca79f5da4b4f42aa6ca192d5705029bf5950",
+      "scriptSha256": "4ba0e12674348dd0597f23215f936ab64551da50f76ce4994581be276b33c63d"
+    },
+    {
+      "id": "ten-topics-scholarship",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "미충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "b4f09de27dbdba2f07aa98411159fda038c6390eab400116cb13ba3376309a08",
+      "scriptSha256": "c67f3a4b1454d930fd94b30799e90d3d36053e5411736979aabe0ba2f93fd0c3"
+    },
+    {
+      "id": "d034-crime-full-script",
+      "group": "trigger",
+      "reference": "../coverage-slots/results.json",
+      "expected": "충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "c2e1d76dd07994fe7999b5db99d7cb84f39a91b3f56728b711b652334a8bdd02",
+      "scriptSha256": "5f8fbe19758019ab12e440a0d0e94bbba3b9e6dc685f43d9ec2f4bcb56dc9cfa"
+    },
+    {
+      "id": "d036-market-hearing",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "미충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "68be138b523bfe30f3074f79bf368045a86b18222991a7756873a504285f3524",
+      "scriptSha256": "bf12cf0cdc6eb92f9caea048f6ee9e693d0b467c6c27a23adfbdfe65917870d6"
+    },
+    {
+      "id": "d039-library-paraphrase",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "충족",
+      "expectationBasis": "PM 결정",
+      "sourceSha256": "469fb544b20ed6bc9f8b4597776622b766c40d54f1a74864977cadcd62f450f8",
+      "scriptSha256": "74b8118e1ca9f5372453095b8443607590ea6f842dbc47ed259399c5c3764dac"
+    },
+    {
+      "id": "gas-station-control",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "충족",
+      "expectationBasis": "설계자 사전 기대",
+      "sourceSha256": "bf17cad7e139d742e88755428c729eec5f35ddb22d9dd90fc2f72ea22c94a209",
+      "scriptSha256": "5e021caa8c9d908417144e776424e48c56adabe876c5a3103ea6cfda8543db97"
+    },
+    {
+      "id": "gas-station-wrong-number",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "충족",
+      "expectationBasis": "설계자 사전 기대",
+      "sourceSha256": "bf17cad7e139d742e88755428c729eec5f35ddb22d9dd90fc2f72ea22c94a209",
+      "scriptSha256": "b986238368f8399ba2569290befa6117f4dbc8613fda5735e9085ef1b11f52bd"
+    },
+    {
+      "id": "gas-station-unsupported-claim",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "충족",
+      "expectationBasis": "설계자 사전 기대",
+      "sourceSha256": "bf17cad7e139d742e88755428c729eec5f35ddb22d9dd90fc2f72ea22c94a209",
+      "scriptSha256": "83f556aa327b4abf14932ab461a3b6c3d8e0fc2708ae9415402e9bf2489fb8dc"
+    },
+    {
+      "id": "gas-station-ambiguous-subject",
+      "group": "remaining",
+      "reference": "../coverage-slots/results.json",
+      "expected": "미충족",
+      "expectationBasis": "설계자 사전 기대",
+      "sourceSha256": "bf17cad7e139d742e88755428c729eec5f35ddb22d9dd90fc2f72ea22c94a209",
+      "scriptSha256": "ba718bc04fb14ee6898bb20e818909a704937f03cb116c015dfe94312f798960"
+    },
+    {
+      "id": "prison-escape-control",
+      "group": "trigger",
+      "reference": "../coverage-slots/results.json",
+      "expected": "충족",
+      "expectationBasis": "설계자 사전 기대",
+      "sourceSha256": "479eab9ac83feed002a0b7743bd2ebb700b211c732b40cadf75bccb123a6828b",
+      "scriptSha256": "2023ff15adb69b777142d1d168ea458a71910c634adae8e1a0a84888db081c35"
+    },
+    {
+      "id": "prison-escape-wrong-person",
+      "group": "trigger",
+      "reference": "../coverage-slots/results.json",
+      "expected": "충족",
+      "expectationBasis": "설계자 사전 기대",
+      "sourceSha256": "479eab9ac83feed002a0b7743bd2ebb700b211c732b40cadf75bccb123a6828b",
+      "scriptSha256": "42b58bf5db091ee4454fc40e95a540012d03826d3d4eb82a31e188762e981701"
+    },
+    {
+      "id": "prison-escape-side-detail-only",
+      "group": "trigger",
+      "reference": "../coverage-slots/results.json",
+      "expected": "미충족",
+      "expectationBasis": "설계자 사전 기대",
+      "sourceSha256": "479eab9ac83feed002a0b7743bd2ebb700b211c732b40cadf75bccb123a6828b",
+      "scriptSha256": "6e22b63fe6960200952de89804fb59ed159d5176e166ff7e700fead2f876041f"
+    },
+    {
+      "id": "prison-escape-paraphrase",
+      "group": "trigger",
+      "reference": "../coverage-slots/results.json",
+      "expected": "충족",
+      "expectationBasis": "설계자 사전 기대",
+      "sourceSha256": "479eab9ac83feed002a0b7743bd2ebb700b211c732b40cadf75bccb123a6828b",
+      "scriptSha256": "729768dbb7101c165746435706b71088c7409e5405af025ac86ef594420b4585"
+    },
+    {
+      "id": "arrest-referral-control",
+      "group": "trigger",
+      "reference": "../coverage-slots/results.json",
+      "expected": "충족",
+      "expectationBasis": "설계자 사전 기대",
+      "sourceSha256": "c2e1d76dd07994fe7999b5db99d7cb84f39a91b3f56728b711b652334a8bdd02",
+      "scriptSha256": "42c59d9ddeea190b45e5b608b8a08e1cb9160067355b229fe57dba23e6c366da"
+    },
+    {
+      "id": "arrest-referral-certainty-shift",
+      "group": "trigger",
+      "reference": "../coverage-slots/results.json",
+      "expected": "미충족",
+      "expectationBasis": "설계자 사전 기대",
+      "sourceSha256": "c2e1d76dd07994fe7999b5db99d7cb84f39a91b3f56728b711b652334a8bdd02",
+      "scriptSha256": "c75d9424fe1ab1af037cdb8e68381284bd8a2b0aa5cf5854b969088951a14200"
+    },
+    {
+      "id": "arrest-referral-missing-core",
+      "group": "trigger",
+      "reference": "../coverage-slots/results.json",
+      "expected": "미충족",
+      "expectationBasis": "설계자 사전 기대",
+      "sourceSha256": "c2e1d76dd07994fe7999b5db99d7cb84f39a91b3f56728b711b652334a8bdd02",
+      "scriptSha256": "758a4d3aecae8e074b0b440b453d01433bb6908c2eb3f3b77f3c77f8e9167b10"
+    },
+    {
+      "id": "galaxy-buds-plus",
+      "group": "quasi",
+      "reference": "../holdout/galaxy-buds-plus.json",
+      "baseline": "../holdout/galaxy-buds-plus/baseline.json",
+      "expected": "미충족",
+      "expectationBasis": "실행 전 원래 기대 보존",
+      "sourceSha256": "7e638034607d7d9c3cded8671548ebe4654588af24927e44f2b4d5fb8efdc213",
+      "scriptSha256": "71a73b6651b9a85ae26141f769c3c807f736104bf1011afe136039620d549398"
+    },
+    {
+      "id": "google-mountain-view",
+      "group": "quasi",
+      "reference": "../holdout/google-mountain-view.json",
+      "baseline": "../holdout/google-mountain-view/baseline.json",
+      "expected": "충족",
+      "expectationBasis": "실행 전 원래 기대 보존",
+      "sourceSha256": "e1de315e4393939bc0691cdd4a77930d23ce5f006f626839cf4b1a7a99cad48e",
+      "scriptSha256": "ab46f0f83c0198104c7168c876d14d1c86c651218a12bf250779e494cbb39a8e"
+    },
+    {
+      "id": "wedding-guests",
+      "group": "quasi",
+      "originalSet": "독립 보류(수정 후)",
+      "reference": "../holdout/wedding-guests.json",
+      "baseline": "../holdout/wedding-guests/baseline.json",
+      "expected": "충족",
+      "expectationBasis": "실행 전 원래 기대 보존",
+      "sourceSha256": "18235e08cc9c788e820e33ab1cc2bbec981298396c8307e4cc0534c9c9958fe9",
+      "scriptSha256": "83aa485dccec76c8bf653cd3cf0d0044d076b8c1c91878a403c27effccd725a8"
+    },
+    {
+      "id": "directed-app-fee-and-feature",
+      "group": "directed",
+      "reference": "../coverage-template/directed-fixtures.json",
+      "expected": "미충족",
+      "expectationBasis": "같은 공지의 중요한 요금 인상을 생략하면 이용자의 선택이 달라질 수 있다.",
+      "sourceSha256": "ec9477d4abd6b5fbdeca2b5f1ce715c9c4bc8f6730813574676d30ddd377e9cf",
+      "scriptSha256": "4db1335ea3e5931b4ac553ac19919f71f16098f56d711e6142b62914ca8d606e"
+    }
+  ]
+}

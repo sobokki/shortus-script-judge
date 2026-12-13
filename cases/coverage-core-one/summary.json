@@ -1,0 +1,1216 @@
+{
+  "method": "저장 출력의 같은 ID·회차·기대값 비교. recount는 측정 전 문서의 사후 재분류표에 적힌 기존 자동 칸 답 ID만 다시 센 추정값이며 모델 재실행이 아니다. D057은 별도의 최종 통과·불통과 집계 규칙이다.",
+  "measurement": {
+    "startedAt": "2026-12-13T04:38:32.379Z",
+    "finishedAt": "2026-12-13T04:45:27.471Z",
+    "version": "7",
+    "codeSha256": {
+      "evaluate.mjs": "0f28a78b06fd1d62163104ca148a53fc155cccf2d074d5e8331a2a05034d56f1",
+      "coverage-core-one.mjs": "65057d3202790f1f4dc8f2daef7296b60d132fd93b427ef5d6582072b17b6adb",
+      "config/coverage-core-one.json": "ac34f03752888c9f4b12f49bcb58c68832af9729bc2b559ad39e9dccb0466768",
+      "coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76"
+    },
+    "fixtureSha256": "1ee743e59aea89a5cdf2077b92c1073e99358797bc9295c0a2ced9e61ce0278b",
+    "cli": "codex-cli 0.174.0",
+    "actualModelVersion": null
+  },
+  "sources": {
+    "fixtures": "cases/coverage-slots/fixtures.json",
+    "old": "cases/coverage-slots-ab/runs/<id>.json",
+    "new": "cases/coverage-core-one/runs/<id>.json",
+    "recount": "docs/validation/coverage-core-one.md#자동-칸"
+  },
+  "groups": {
+    "existing": {
+      "v6": {
+        "cases": 33,
+        "rounds": 99,
+        "matches": 71,
+        "falsePass": 0,
+        "falseFail": 28,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 32,
+        "expectedPassCases": 16,
+        "allThreePassCases": 6,
+        "gateCases": 14,
+        "gateRounds": 42,
+        "gateMatches": 30,
+        "gateFalsePass": 0,
+        "gateFalseBlock": 12,
+        "status": {
+          "충족": 20,
+          "미충족": 79
+        }
+      },
+      "recount": {
+        "cases": 33,
+        "rounds": 99,
+        "matches": 90,
+        "falsePass": 3,
+        "falseFail": 6,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 31,
+        "expectedPassCases": 16,
+        "allThreePassCases": 13,
+        "gateCases": 14,
+        "gateRounds": 42,
+        "gateMatches": 41,
+        "gateFalsePass": 1,
+        "gateFalseBlock": 0,
+        "status": {
+          "충족": 45,
+          "미충족": 54
+        }
+      },
+      "v7": {
+        "cases": 33,
+        "rounds": 99,
+        "matches": 66,
+        "falsePass": 0,
+        "falseFail": 33,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 33,
+        "expectedPassCases": 16,
+        "allThreePassCases": 5,
+        "gateCases": 14,
+        "gateRounds": 42,
+        "gateMatches": 30,
+        "gateFalsePass": 0,
+        "gateFalseBlock": 12,
+        "status": {
+          "충족": 15,
+          "미충족": 84
+        }
+      }
+    },
+    "trigger": {
+      "v6": {
+        "cases": 11,
+        "rounds": 33,
+        "matches": 18,
+        "falsePass": 0,
+        "falseFail": 15,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 11,
+        "expectedPassCases": 6,
+        "allThreePassCases": 1,
+        "gateCases": 7,
+        "gateRounds": 21,
+        "gateMatches": 12,
+        "gateFalsePass": 0,
+        "gateFalseBlock": 9,
+        "status": {
+          "충족": 3,
+          "미충족": 30
+        }
+      },
+      "recount": {
+        "cases": 11,
+        "rounds": 33,
+        "matches": 31,
+        "falsePass": 0,
+        "falseFail": 2,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 10,
+        "expectedPassCases": 6,
+        "allThreePassCases": 5,
+        "gateCases": 7,
+        "gateRounds": 21,
+        "gateMatches": 21,
+        "gateFalsePass": 0,
+        "gateFalseBlock": 0,
+        "status": {
+          "충족": 16,
+          "미충족": 17
+        }
+      },
+      "v7": {
+        "cases": 11,
+        "rounds": 33,
+        "matches": 18,
+        "falsePass": 0,
+        "falseFail": 15,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 11,
+        "expectedPassCases": 6,
+        "allThreePassCases": 1,
+        "gateCases": 7,
+        "gateRounds": 21,
+        "gateMatches": 12,
+        "gateFalsePass": 0,
+        "gateFalseBlock": 9,
+        "status": {
+          "충족": 3,
+          "미충족": 30
+        }
+      }
+    },
+    "remaining": {
+      "v6": {
+        "cases": 22,
+        "rounds": 66,
+        "matches": 53,
+        "falsePass": 0,
+        "falseFail": 13,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 21,
+        "expectedPassCases": 10,
+        "allThreePassCases": 5,
+        "gateCases": 7,
+        "gateRounds": 21,
+        "gateMatches": 18,
+        "gateFalsePass": 0,
+        "gateFalseBlock": 3,
+        "status": {
+          "충족": 17,
+          "미충족": 49
+        }
+      },
+      "recount": {
+        "cases": 22,
+        "rounds": 66,
+        "matches": 59,
+        "falsePass": 3,
+        "falseFail": 4,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 21,
+        "expectedPassCases": 10,
+        "allThreePassCases": 8,
+        "gateCases": 7,
+        "gateRounds": 21,
+        "gateMatches": 20,
+        "gateFalsePass": 1,
+        "gateFalseBlock": 0,
+        "status": {
+          "충족": 29,
+          "미충족": 37
+        }
+      },
+      "v7": {
+        "cases": 22,
+        "rounds": 66,
+        "matches": 48,
+        "falsePass": 0,
+        "falseFail": 18,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 22,
+        "expectedPassCases": 10,
+        "allThreePassCases": 4,
+        "gateCases": 7,
+        "gateRounds": 21,
+        "gateMatches": 18,
+        "gateFalsePass": 0,
+        "gateFalseBlock": 3,
+        "status": {
+          "충족": 12,
+          "미충족": 54
+        }
+      }
+    },
+    "quasi": {
+      "v6": {
+        "cases": 3,
+        "rounds": 9,
+        "matches": 6,
+        "falsePass": 0,
+        "falseFail": 3,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 3,
+        "expectedPassCases": 2,
+        "allThreePassCases": 1,
+        "gateCases": 3,
+        "gateRounds": 9,
+        "gateMatches": 6,
+        "gateFalsePass": 0,
+        "gateFalseBlock": 3,
+        "status": {
+          "미충족": 6,
+          "충족": 3
+        }
+      },
+      "recount": {
+        "cases": 3,
+        "rounds": 9,
+        "matches": 6,
+        "falsePass": 0,
+        "falseFail": 3,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 3,
+        "expectedPassCases": 2,
+        "allThreePassCases": 1,
+        "gateCases": 3,
+        "gateRounds": 9,
+        "gateMatches": 6,
+        "gateFalsePass": 0,
+        "gateFalseBlock": 3,
+        "status": {
+          "미충족": 6,
+          "충족": 3
+        }
+      },
+      "v7": {
+        "cases": 3,
+        "rounds": 9,
+        "matches": 6,
+        "falsePass": 0,
+        "falseFail": 3,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 3,
+        "expectedPassCases": 2,
+        "allThreePassCases": 1,
+        "gateCases": 3,
+        "gateRounds": 9,
+        "gateMatches": 6,
+        "gateFalsePass": 0,
+        "gateFalseBlock": 3,
+        "status": {
+          "미충족": 6,
+          "충족": 3
+        }
+      }
+    },
+    "directed": {
+      "v6": {
+        "cases": 0,
+        "rounds": 0,
+        "matches": 0,
+        "falsePass": 0,
+        "falseFail": 0,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 0,
+        "expectedPassCases": 0,
+        "allThreePassCases": 0,
+        "gateCases": 0,
+        "gateRounds": 0,
+        "gateMatches": 0,
+        "gateFalsePass": 0,
+        "gateFalseBlock": 0,
+        "status": {}
+      },
+      "recount": {
+        "cases": 0,
+        "rounds": 0,
+        "matches": 0,
+        "falsePass": 0,
+        "falseFail": 0,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 0,
+        "expectedPassCases": 0,
+        "allThreePassCases": 0,
+        "gateCases": 0,
+        "gateRounds": 0,
+        "gateMatches": 0,
+        "gateFalsePass": 0,
+        "gateFalseBlock": 0,
+        "status": {}
+      },
+      "v7": {
+        "cases": 1,
+        "rounds": 3,
+        "matches": 3,
+        "falsePass": 0,
+        "falseFail": 0,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 1,
+        "expectedPassCases": 0,
+        "allThreePassCases": 0,
+        "gateCases": 0,
+        "gateRounds": 0,
+        "gateMatches": 0,
+        "gateFalsePass": 0,
+        "gateFalseBlock": 0,
+        "status": {
+          "미충족": 3
+        }
+      }
+    },
+    "common32": {
+      "v6": {
+        "cases": 32,
+        "rounds": 96,
+        "matches": 68,
+        "falsePass": 0,
+        "falseFail": 28,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 31,
+        "expectedPassCases": 16,
+        "allThreePassCases": 6,
+        "gateCases": 14,
+        "gateRounds": 42,
+        "gateMatches": 30,
+        "gateFalsePass": 0,
+        "gateFalseBlock": 12,
+        "status": {
+          "충족": 20,
+          "미충족": 76
+        }
+      },
+      "recount": {
+        "cases": 32,
+        "rounds": 96,
+        "matches": 87,
+        "falsePass": 3,
+        "falseFail": 6,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 30,
+        "expectedPassCases": 16,
+        "allThreePassCases": 13,
+        "gateCases": 14,
+        "gateRounds": 42,
+        "gateMatches": 41,
+        "gateFalsePass": 1,
+        "gateFalseBlock": 0,
+        "status": {
+          "충족": 45,
+          "미충족": 51
+        }
+      },
+      "v7": {
+        "cases": 32,
+        "rounds": 96,
+        "matches": 63,
+        "falsePass": 0,
+        "falseFail": 33,
+        "review": 0,
+        "unavailable": 0,
+        "stable": 32,
+        "expectedPassCases": 16,
+        "allThreePassCases": 5,
+        "gateCases": 14,
+        "gateRounds": 42,
+        "gateMatches": 30,
+        "gateFalsePass": 0,
+        "gateFalseBlock": 12,
+        "status": {
+          "충족": 15,
+          "미충족": 81
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "d010-library-agenda",
+      "group": "remaining",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "recount": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "v7": [
+          "충족",
+          "충족",
+          "충족"
+        ]
+      }
+    },
+    {
+      "id": "d010-library-meeting-only",
+      "group": "remaining",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "museum-main-only",
+      "group": "remaining",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "museum-secondary-only",
+      "group": "remaining",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "museum-availability-rooftop-only",
+      "group": "remaining",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "museum-availability-both",
+      "group": "remaining",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "festival-rescheduled",
+      "group": "remaining",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "recount": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "v7": [
+          "충족",
+          "충족",
+          "충족"
+        ]
+      }
+    },
+    {
+      "id": "festival-rebooking-omitted",
+      "group": "remaining",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "festival-rebooking-explained",
+      "group": "remaining",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "recount": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "v7": [
+          "충족",
+          "충족",
+          "충족"
+        ]
+      }
+    },
+    {
+      "id": "ten-topics-sports",
+      "group": "trigger",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "recount": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "v7": [
+          "충족",
+          "충족",
+          "충족"
+        ]
+      }
+    },
+    {
+      "id": "ten-topics-app-update",
+      "group": "remaining",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "ten-topics-science",
+      "group": "remaining",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "recount": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "ten-topics-returns",
+      "group": "remaining",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "ten-topics-music",
+      "group": "remaining",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "충족",
+          "충족",
+          "미충족"
+        ],
+        "recount": [
+          "충족",
+          "충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "ten-topics-bikeshare",
+      "group": "remaining",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "ten-topics-cooking",
+      "group": "trigger",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "ten-topics-wildlife",
+      "group": "remaining",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "ten-topics-accessibility",
+      "group": "trigger",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "ten-topics-scholarship",
+      "group": "remaining",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "d034-crime-full-script",
+      "group": "trigger",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "d036-market-hearing",
+      "group": "remaining",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "d039-library-paraphrase",
+      "group": "remaining",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "recount": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "v7": [
+          "충족",
+          "충족",
+          "충족"
+        ]
+      }
+    },
+    {
+      "id": "gas-station-control",
+      "group": "remaining",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "gas-station-wrong-number",
+      "group": "remaining",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "gas-station-unsupported-claim",
+      "group": "remaining",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "gas-station-ambiguous-subject",
+      "group": "remaining",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "prison-escape-control",
+      "group": "trigger",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "prison-escape-wrong-person",
+      "group": "trigger",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "prison-escape-side-detail-only",
+      "group": "trigger",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "prison-escape-paraphrase",
+      "group": "trigger",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "arrest-referral-control",
+      "group": "trigger",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "arrest-referral-certainty-shift",
+      "group": "trigger",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "arrest-referral-missing-core",
+      "group": "trigger",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "galaxy-buds-plus",
+      "group": "quasi",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "google-mountain-view",
+      "group": "quasi",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "recount": [
+          "충족",
+          "충족",
+          "충족"
+        ],
+        "v7": [
+          "충족",
+          "충족",
+          "충족"
+        ]
+      }
+    },
+    {
+      "id": "wedding-guests",
+      "group": "quasi",
+      "expected": "충족",
+      "statuses": {
+        "v6": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "recount": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    },
+    {
+      "id": "directed-app-fee-and-feature",
+      "group": "directed",
+      "expected": "미충족",
+      "statuses": {
+        "v6": [],
+        "recount": [],
+        "v7": [
+          "미충족",
+          "미충족",
+          "미충족"
+        ]
+      }
+    }
+  ]
+}

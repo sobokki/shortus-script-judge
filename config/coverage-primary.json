@@ -1,0 +1,8 @@
+{
+  "version": "8",
+  "primaryAnswerId": "core-1",
+  "editorChecklist": {
+    "answerIds": ["core-2"],
+    "slotIds": ["condition"]
+  }
+}

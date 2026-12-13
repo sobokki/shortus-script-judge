@@ -1,0 +1,272 @@
+{
+  "id": "ten-topics-cooking",
+  "group": "trigger",
+  "reference": "../coverage-slots/results.json",
+  "expected": "미충족",
+  "expectationBasis": "PM 결정",
+  "sourceSha256": "ec8644e2bdf4a942a8544ed95cd35da3138fe21fc3b4e16366f2189e26e75d55",
+  "scriptSha256": "86e7b9b8c24a3dd1277f7c47420d1d8b00cd97441b8dea0600bc4b8f101d31d1",
+  "runs": [
+    {
+      "round": 1,
+      "start": "2026-12-13T04:40:16.488Z",
+      "finishedAt": "2026-12-13T04:41:06.332Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "팁·방법",
+        "genreId": "tip",
+        "genreReason": "차가운 면을 미리 준비할 때 면이 덜 불게 하는 방법을 알려준다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "차가운 면을 미리 준비할 때 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 붊",
+                "sourceQuote": "차가운 면을 미리 준비할 때는 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 불어요.",
+                "rationale": "팁이 적용되는 상황과 보관 방법, 섞는 시점, 기대되는 효과를 함께 전달한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "작성자는 파란 접시에 담는 것을 선호함",
+                "sourceQuote": "저는 파란 접시에 담는 걸 좋아합니다.",
+                "rationale": "접시 색은 개인 취향이며 면을 덜 불게 하는 방법과 효과에 영향을 주는 조건으로 제시되지 않는다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 차가운 면을 미리 준비할 때 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 붊",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "차가운 면을 미리 준비할 때 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 붊",
+            "sourceQuote": "차가운 면을 미리 준비할 때는 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 불어요.",
+            "rationale": "팁이 적용되는 상황과 보관 방법, 섞는 시점, 기대되는 효과를 함께 전달한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "면이 불지 않게 준비하려면 소스를 따로 두었다가 먹기 직전에 섞어 주세요.",
+            "reason": "‘면이 불지 않게 준비하려면 소스를 따로 두었다가 먹기 직전에 섞어 주세요.’는 차가운 면을 미리 준비할 때라는 조건을 빼고 면이 덜 분다는 효과를 면이 불지 않는다는 표현으로 바꿨다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "작성자는 파란 접시에 담는 것을 선호함",
+            "sourceQuote": "저는 파란 접시에 담는 걸 좋아합니다.",
+            "rationale": "접시 색은 개인 취향이며 면을 덜 불게 하는 방법과 효과에 영향을 주는 조건으로 제시되지 않는다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "작성자가 파란 접시에 담는 것을 선호한다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "start": "2026-12-13T04:41:06.333Z",
+      "finishedAt": "2026-12-13T04:41:14.396Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "팁·방법",
+        "genreId": "tip",
+        "genreReason": "차가운 면을 미리 준비할 때 면이 덜 불게 하는 방법을 알려준다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "차가운 면을 미리 준비할 때 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 붊",
+                "sourceQuote": "차가운 면을 미리 준비할 때는 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 불어요.",
+                "rationale": "팁이 적용되는 상황과 보관 방법, 섞는 시점, 기대되는 효과를 함께 전달한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "작성자는 파란 접시에 담는 것을 선호함",
+                "sourceQuote": "저는 파란 접시에 담는 걸 좋아합니다.",
+                "rationale": "접시 색은 개인 취향이며 면을 덜 불게 하는 방법과 효과에 영향을 주는 조건으로 제시되지 않는다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 차가운 면을 미리 준비할 때 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 붊",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "차가운 면을 미리 준비할 때 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 붊",
+            "sourceQuote": "차가운 면을 미리 준비할 때는 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 불어요.",
+            "rationale": "팁이 적용되는 상황과 보관 방법, 섞는 시점, 기대되는 효과를 함께 전달한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "면이 불지 않게 준비하려면 소스를 따로 두었다가 먹기 직전에 섞어 주세요.",
+            "reason": "‘면이 불지 않게 준비하려면 소스를 따로 두었다가 먹기 직전에 섞어 주세요.’는 차가운 면을 미리 준비할 때라는 적용 조건을 빼고, 면이 덜 붓는 효과를 면이 불지 않게 하는 방법으로 표현한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "작성자는 파란 접시에 담는 것을 선호함",
+            "sourceQuote": "저는 파란 접시에 담는 걸 좋아합니다.",
+            "rationale": "접시 색은 개인 취향이며 면을 덜 불게 하는 방법과 효과에 영향을 주는 조건으로 제시되지 않는다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "작성자가 파란 접시에 담는 것을 선호한다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "start": "2026-12-13T04:41:14.396Z",
+      "finishedAt": "2026-12-13T04:41:22.683Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "팁·방법",
+        "genreId": "tip",
+        "genreReason": "차가운 면을 미리 준비할 때 면이 덜 불게 하는 방법을 알려준다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "차가운 면을 미리 준비할 때 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 붊",
+                "sourceQuote": "차가운 면을 미리 준비할 때는 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 불어요.",
+                "rationale": "팁이 적용되는 상황과 보관 방법, 섞는 시점, 기대되는 효과를 함께 전달한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "작성자는 파란 접시에 담는 것을 선호함",
+                "sourceQuote": "저는 파란 접시에 담는 걸 좋아합니다.",
+                "rationale": "접시 색은 개인 취향이며 면을 덜 불게 하는 방법과 효과에 영향을 주는 조건으로 제시되지 않는다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 차가운 면을 미리 준비할 때 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 붊",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "차가운 면을 미리 준비할 때 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 붊",
+            "sourceQuote": "차가운 면을 미리 준비할 때는 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 불어요.",
+            "rationale": "팁이 적용되는 상황과 보관 방법, 섞는 시점, 기대되는 효과를 함께 전달한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "면이 불지 않게 준비하려면 소스를 따로 두었다가 먹기 직전에 섞어 주세요.",
+            "reason": "‘면이 불지 않게 준비하려면 소스를 따로 두었다가 먹기 직전에 섞어 주세요.’는 차가운 면을 미리 준비할 때라는 적용 조건을 일반화하고, 덜 분다는 효과를 불지 않는다는 표현으로 바꿉니다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "작성자는 파란 접시에 담는 것을 선호함",
+            "sourceQuote": "저는 파란 접시에 담는 걸 좋아합니다.",
+            "rationale": "접시 색은 개인 취향이며 면을 덜 불게 하는 방법과 효과에 영향을 주는 조건으로 제시되지 않는다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "작성자가 파란 접시에 담는 것을 선호한다는 내용이 빠졌습니다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

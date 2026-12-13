@@ -1,0 +1,153 @@
+{
+  "id": "review-edit",
+  "round": 2,
+  "startedAt": "2026-12-13T05:48:49.504Z",
+  "finishedAt": "2026-12-13T05:49:07.826Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "미충족",
+        "reason": "원문의 ‘귀에서 뺄 때 재생이 멈추지 않는 경우가 있었다.’는 이어폰을 뺄 때 재생이 계속된 경우를 말하지만, 대본의 ‘이어폰을 낄 때 재생이 계속되기도 했대요.’는 이어폰을 낄 때 그런 일이 있었다고 바꿨다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "의견·후기",
+        "genreId": "opinion",
+        "genreReason": "한 달간 이어폰을 사용한 경험을 바탕으로 만족도와 장단점을 전하는 후기다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "작성자는 이어폰을 한 달 사용한 뒤 만족했다",
+                "sourceQuote": "이어폰을 한 달 쓴 나는 만족했다.",
+                "rationale": "첫 문장이 사용 기간과 종합 평가를 제시하고, 다음 문장이 구체적인 사용 경험을 덧붙인다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "이어폰을 귀에서 빼도 재생이 계속된 경우가 있었다",
+                "sourceQuote": "귀에서 뺄 때 재생이 멈추지 않는 경우가 있었다.",
+                "rationale": "생략하면 이어폰을 빼는 것만으로 재생이 항상 멈춘다고 이해할 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "작성자는 착용감이 편하다고 느꼈다",
+                "sourceQuote": "착용감은 편했지만",
+                "rationale": "만족했다는 평가를 뒷받침하는 구체적인 장점이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 이어폰을 귀에서 빼도 재생이 계속된 경우가 있었다",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "작성자는 이어폰을 한 달 사용한 뒤 만족했다",
+            "sourceQuote": "이어폰을 한 달 쓴 나는 만족했다.",
+            "rationale": "첫 문장이 사용 기간과 종합 평가를 제시하고, 다음 문장이 구체적인 사용 경험을 덧붙인다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "한 달 써 본 글쓴이는 만족했어요.",
+            "reason": "‘한 달 써 본 글쓴이는 만족했어요.’는 글쓴이가 이어폰을 한 달 사용한 뒤 만족했다는 뜻을 전달한다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "이어폰을 귀에서 빼도 재생이 계속된 경우가 있었다",
+            "sourceQuote": "귀에서 뺄 때 재생이 멈추지 않는 경우가 있었다.",
+            "rationale": "생략하면 이어폰을 빼는 것만으로 재생이 항상 멈춘다고 이해할 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "이어폰을 낄 때 재생이 계속되기도 했대요.",
+            "reason": "‘이어폰을 낄 때 재생이 계속되기도 했대요.’는 재생이 계속된 조건을 이어폰을 귀에서 뺄 때에서 낄 때로 바꿨다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "작성자는 착용감이 편하다고 느꼈다",
+            "sourceQuote": "착용감은 편했지만",
+            "rationale": "만족했다는 평가를 뒷받침하는 구체적인 장점이다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "착용감은 편하지만",
+            "reason": "‘착용감은 편하지만’는 글쓴이가 착용감을 편하게 느꼈다는 뜻을 전달한다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "미충족",
+        "reason": "‘이어폰을 낄 때 재생이 계속되기도 했대요.’에서 이어폰을 끼기 전부터 무엇이 재생 중이었는지 드러나지 않아 재생이 계속됐다는 말이 어떤 사용상 문제를 가리키는지 파악하기 어렵습니다."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 7.3,
+      "relation": "짧음",
+      "differenceSeconds": 22.7,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "원문 충실도",
+        "핵심 전달",
+        "대본의 명료성"
+      ],
+      "warnings": [
+        "분량 22.7초 짧음"
+      ]
+    }
+  }
+}

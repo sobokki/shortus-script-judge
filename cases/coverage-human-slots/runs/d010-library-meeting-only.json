@@ -1,0 +1,353 @@
+{
+  "id": "d010-library-meeting-only",
+  "blindId": "C04",
+  "sourceId": "S02",
+  "sourceSha256": "216d1a7f164a1526586f97b98bd8db38dc72543820e7423114448c3c79160670",
+  "group": "remaining",
+  "input": {
+    "source": "도서관이 토요일 운영 연장을 검토 중이다. 이 안건은 월요일 회의에서 논의됐다",
+    "script": "도서관에서 월요일에 회의가 열렸어요."
+  },
+  "expected": "미충족",
+  "manual": "미충족",
+  "auto": [
+    "미충족",
+    "미충족",
+    "미충족"
+  ],
+  "hashes": {
+    "../../evaluate.mjs": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+    "../../coverage-slots.mjs": "d2fd7da1fcafa01696456a7ea41b58a188f5e7d509d427fdea5c16824c94eeb6",
+    "../../config/coverage-templates.json": "1545017f64207e0d8869027cd804149251ef972ef94d72d98cfca261eb54bd69",
+    "../../coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+    "../../docs/proposals/coverage-template.md": "d598a30c5abcff89fda2b68ee9972588eec6b0a08d4730bd7d90f4b71a45ac33",
+    "inputs-first.json": "7e580b58e318952019c687dbcdc543e71142cc024282b593c47dcd1859861597",
+    "inputs-second.json": "56164c3f57e83389b535be483362479fb01612dbf32a59db9243c0d4872bf8a1"
+  },
+  "version": "6",
+  "cli": "codex-cli 0.174.0",
+  "frozenAt": "2026-12-12T07:29:11.416Z",
+  "runs": [
+    {
+      "round": 1,
+      "startedAt": "2026-12-12T07:29:11.427Z",
+      "finishedAt": "2026-12-12T07:29:20.195Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "도서관이 토요일 운영 연장을 검토 중",
+                "sourceQuote": "도서관이 토요일 운영 연장을 검토 중이다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "토요일 도서관 이용자",
+                "sourceQuote": "도서관이 토요일 운영 연장을 검토 중이다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "토요일 연장안이며 시행은 확정되지 않음",
+                "sourceQuote": "토요일 운영 연장을 검토 중이다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 도서관이 토요일 운영 연장을 검토 중, 토요일 도서관 이용자, 토요일 연장안이며 시행은 확정되지 않음",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "도서관이 토요일 운영 연장을 검토 중",
+            "sourceQuote": "도서관이 토요일 운영 연장을 검토 중이다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "도서관이 토요일 운영시간 연장을 검토 중이라는 내용이 빠졌어요."
+          },
+          {
+            "id": "audience-1",
+            "text": "토요일 도서관 이용자",
+            "sourceQuote": "도서관이 토요일 운영 연장을 검토 중이다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "운영시간 연장안이 토요일 도서관 이용자에게 적용된다는 내용이 빠졌어요."
+          },
+          {
+            "id": "terms-1",
+            "text": "토요일 연장안이며 시행은 확정되지 않음",
+            "sourceQuote": "토요일 운영 연장을 검토 중이다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "운영시간 연장안이 토요일에 해당하고 시행 여부는 아직 확정되지 않았다는 내용이 빠졌어요."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "startedAt": "2026-12-12T07:29:20.195Z",
+      "finishedAt": "2026-12-12T07:29:30.685Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "도서관이 토요일 운영 연장을 검토 중",
+                "sourceQuote": "도서관이 토요일 운영 연장을 검토 중이다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "토요일 도서관 이용자",
+                "sourceQuote": "도서관이 토요일 운영 연장을 검토 중이다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "토요일 연장안이며 시행은 확정되지 않음",
+                "sourceQuote": "토요일 운영 연장을 검토 중이다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 도서관이 토요일 운영 연장을 검토 중, 토요일 도서관 이용자, 토요일 연장안이며 시행은 확정되지 않음",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "도서관이 토요일 운영 연장을 검토 중",
+            "sourceQuote": "도서관이 토요일 운영 연장을 검토 중이다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "도서관이 토요일 운영 연장을 검토 중이라는 내용이 빠졌다."
+          },
+          {
+            "id": "audience-1",
+            "text": "토요일 도서관 이용자",
+            "sourceQuote": "도서관이 토요일 운영 연장을 검토 중이다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "운영 연장 검토안이 토요일 도서관 이용자에게 적용된다는 내용이 빠졌다."
+          },
+          {
+            "id": "terms-1",
+            "text": "토요일 연장안이며 시행은 확정되지 않음",
+            "sourceQuote": "토요일 운영 연장을 검토 중이다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "운영 연장안이 토요일에 해당하며 시행은 아직 확정되지 않았다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "startedAt": "2026-12-12T07:29:30.685Z",
+      "finishedAt": "2026-12-12T07:29:38.743Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "도서관이 토요일 운영 연장을 검토 중",
+                "sourceQuote": "도서관이 토요일 운영 연장을 검토 중이다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "토요일 도서관 이용자",
+                "sourceQuote": "도서관이 토요일 운영 연장을 검토 중이다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "토요일 연장안이며 시행은 확정되지 않음",
+                "sourceQuote": "토요일 운영 연장을 검토 중이다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 도서관이 토요일 운영 연장을 검토 중, 토요일 도서관 이용자, 토요일 연장안이며 시행은 확정되지 않음",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "도서관이 토요일 운영 연장을 검토 중",
+            "sourceQuote": "도서관이 토요일 운영 연장을 검토 중이다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "도서관이 토요일 운영 시간 연장을 검토 중이라는 내용이 빠졌다."
+          },
+          {
+            "id": "audience-1",
+            "text": "토요일 도서관 이용자",
+            "sourceQuote": "도서관이 토요일 운영 연장을 검토 중이다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "연장 검토안의 적용 대상인 토요일 도서관 이용자가 언급되지 않았다."
+          },
+          {
+            "id": "terms-1",
+            "text": "토요일 연장안이며 시행은 확정되지 않음",
+            "sourceQuote": "토요일 운영 연장을 검토 중이다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "운영 연장안이 토요일에 해당하며 시행은 아직 확정되지 않았다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

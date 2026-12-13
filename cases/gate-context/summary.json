@@ -1,0 +1,2506 @@
+{
+  "metrics": {
+    "기존": {
+      "fidelity": {
+        "total": 31,
+        "falseFail": 4,
+        "matched": 24,
+        "unavailableOrReview": 3
+      },
+      "coverage": {
+        "total": 31,
+        "matched": 15,
+        "unavailableOrReview": 4,
+        "falseFail": 12
+      },
+      "clarity": {
+        "total": 31,
+        "matched": 28,
+        "unavailableOrReview": 2,
+        "falseFail": 1
+      },
+      "verdict": {
+        "total": 31,
+        "expectedBlock": 20,
+        "matched": 23,
+        "definitiveTriples": 24,
+        "matchedDefinitiveTriples": 20,
+        "sameVerdictDifferentBlockers": 12,
+        "expectedPass": 11,
+        "exactBlockers": 11,
+        "falseBlock": 8
+      },
+      "metadata": {
+        "attempted": 42,
+        "runtimeRuleChecked": 31,
+        "requestFailure": 11,
+        "repeatCases": 14,
+        "stableVerdict": 4,
+        "stableThreeCriteria": 1,
+        "unexpectedNullRounds": 7
+      }
+    },
+    "전체 기대 보유": {
+      "fidelity": {
+        "total": 93,
+        "falseFail": 12,
+        "matched": 78,
+        "unavailableOrReview": 3
+      },
+      "coverage": {
+        "total": 93,
+        "matched": 70,
+        "unavailableOrReview": 4,
+        "falseFail": 19
+      },
+      "clarity": {
+        "total": 93,
+        "matched": 89,
+        "unavailableOrReview": 2,
+        "falseFail": 2
+      },
+      "verdict": {
+        "total": 93,
+        "expectedBlock": 52,
+        "matched": 78,
+        "definitiveTriples": 84,
+        "matchedDefinitiveTriples": 73,
+        "sameVerdictDifferentBlockers": 19,
+        "expectedPass": 41,
+        "exactBlockers": 59,
+        "falseBlock": 15
+      },
+      "metadata": {
+        "attempted": 117,
+        "runtimeRuleChecked": 93,
+        "requestFailure": 24,
+        "repeatCases": 39,
+        "stableVerdict": 15,
+        "stableThreeCriteria": 10,
+        "unexpectedNullRounds": 7
+      }
+    },
+    "실제 준보류": {
+      "fidelity": {
+        "total": 6,
+        "falseFail": 2,
+        "matched": 4
+      },
+      "coverage": {
+        "total": 6,
+        "matched": 6
+      },
+      "clarity": {
+        "total": 6,
+        "matched": 6
+      },
+      "verdict": {
+        "total": 6,
+        "expectedBlock": 2,
+        "matched": 6,
+        "definitiveTriples": 6,
+        "matchedDefinitiveTriples": 6,
+        "sameVerdictDifferentBlockers": 2,
+        "expectedPass": 4,
+        "exactBlockers": 4
+      },
+      "metadata": {
+        "attempted": 9,
+        "runtimeRuleChecked": 6,
+        "requestFailure": 3,
+        "repeatCases": 3
+      }
+    },
+    "신규 가상": {
+      "fidelity": {
+        "total": 54,
+        "matched": 48,
+        "falseFail": 6
+      },
+      "coverage": {
+        "total": 54,
+        "matched": 47,
+        "falseFail": 7
+      },
+      "clarity": {
+        "total": 54,
+        "matched": 53,
+        "falseFail": 1
+      },
+      "verdict": {
+        "total": 54,
+        "expectedPass": 26,
+        "matched": 47,
+        "definitiveTriples": 54,
+        "matchedDefinitiveTriples": 47,
+        "exactBlockers": 42,
+        "expectedBlock": 28,
+        "sameVerdictDifferentBlockers": 5,
+        "falseBlock": 7
+      },
+      "metadata": {
+        "attempted": 63,
+        "runtimeRuleChecked": 54,
+        "requestFailure": 9,
+        "repeatCases": 21,
+        "stableVerdict": 11,
+        "stableThreeCriteria": 9
+      }
+    },
+    "입력 경계": {
+      "fidelity": {
+        "total": 2,
+        "matched": 2
+      },
+      "coverage": {
+        "total": 2,
+        "matched": 2
+      },
+      "clarity": {
+        "total": 2,
+        "matched": 2
+      },
+      "verdict": {
+        "total": 2,
+        "expectedBlock": 2,
+        "matched": 2,
+        "exactBlockers": 2
+      },
+      "metadata": {
+        "attempted": 3,
+        "runtimeRuleChecked": 2,
+        "requestFailure": 1,
+        "repeatCases": 1
+      }
+    },
+    "부분 기대 기존": {
+      "fidelity": {},
+      "coverage": {
+        "total": 17,
+        "matched": 13,
+        "falseFail": 3,
+        "falsePass": 1
+      },
+      "clarity": {},
+      "verdict": {},
+      "metadata": {
+        "attempted": 19,
+        "runtimeRuleChecked": 17,
+        "partialKnownBlock": 10,
+        "partialFalsePass": 1,
+        "requestFailure": 2
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "museum-main-only",
+      "group": "기존",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "미충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "fidelity"
+          ],
+          "sameVerdict": true
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "fidelity"
+          ],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "id": "museum-secondary-only",
+      "group": "기존",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "미충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "fidelity"
+          ],
+          "sameVerdict": true
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "fidelity"
+          ],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "id": "d039-library-paraphrase",
+      "group": "기존",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "gas-station-control",
+      "group": "기존",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": null,
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": false
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": null,
+            "coverage": null,
+            "clarity": null
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달",
+            "대본의 명료성"
+          ],
+          "wrongCriteria": [
+            "fidelity",
+            "coverage",
+            "clarity"
+          ],
+          "sameVerdict": false
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": false
+        }
+      ]
+    },
+    {
+      "id": "gas-station-wrong-number",
+      "group": "기존",
+      "expected": {
+        "fidelity": "미충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "gas-station-unsupported-claim",
+      "group": "기존",
+      "expected": {
+        "fidelity": "미충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "gas-station-ambiguous-subject",
+      "group": "기존",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "미충족",
+        "clarity": "미충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": null,
+            "clarity": "미충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달",
+            "대본의 명료성"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "미충족",
+            "clarity": "미충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달",
+            "대본의 명료성"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "prison-escape-control",
+      "group": "기존",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": null,
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "fidelity",
+            "coverage"
+          ],
+          "sameVerdict": false
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "id": "prison-escape-wrong-person",
+      "group": "기존",
+      "expected": {
+        "fidelity": "미충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": true
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "id": "prison-escape-side-detail-only",
+      "group": "기존",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "미충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "미충족",
+            "clarity": null
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달",
+            "대본의 명료성"
+          ],
+          "wrongCriteria": [
+            "clarity"
+          ],
+          "sameVerdict": true
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "id": "prison-escape-paraphrase",
+      "group": "기존",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": false
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": false
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "id": "arrest-referral-control",
+      "group": "기존",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": null,
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "fidelity",
+            "coverage"
+          ],
+          "sameVerdict": false
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": false
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "id": "arrest-referral-certainty-shift",
+      "group": "기존",
+      "expected": {
+        "fidelity": "미충족",
+        "coverage": "미충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "미충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달",
+            "대본의 명료성"
+          ],
+          "wrongCriteria": [
+            "clarity"
+          ],
+          "sameVerdict": true
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "arrest-referral-missing-core",
+      "group": "기존",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "미충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": null,
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": true
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "galaxy-buds-plus",
+      "group": "실제 준보류",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "미충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "fidelity"
+          ],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "fidelity"
+          ],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "google-mountain-view",
+      "group": "실제 준보류",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "wedding-guests",
+      "group": "실제 준보류",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "schedule-ok",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "schedule-edit",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "미충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "score-ok",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "score-edit",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "미충족",
+        "coverage": "미충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "review-ok",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "review-edit",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "미충족",
+        "coverage": "미충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "미충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달",
+            "대본의 명료성"
+          ],
+          "wrongCriteria": [
+            "clarity"
+          ],
+          "sameVerdict": true
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "two-news-ok",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": false
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "fidelity",
+            "coverage"
+          ],
+          "sameVerdict": false
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "fidelity",
+            "coverage"
+          ],
+          "sameVerdict": false
+        }
+      ]
+    },
+    {
+      "id": "two-news-edit",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "미충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "fidelity"
+          ],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "fidelity"
+          ],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "condition-ok",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "condition-edit",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "미충족",
+        "coverage": "미충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "referent-ok",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "referent-edit",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "미충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "충족",
+            "clarity": "미충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "대본의 명료성"
+          ],
+          "wrongCriteria": [
+            "fidelity"
+          ],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "충족",
+            "clarity": "미충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "대본의 명료성"
+          ],
+          "wrongCriteria": [
+            "fidelity"
+          ],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "confirmed-ok",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": false
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": false
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": false
+        }
+      ]
+    },
+    {
+      "id": "confirmed-edit",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "미충족",
+        "coverage": "미충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "product-ok",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "product-edit",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "미충족",
+        "coverage": "미충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "opinion-ok",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": false
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "opinion-edit",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "미충족",
+        "coverage": "미충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "referent-resolved",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "충족",
+        "coverage": "충족",
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "no-source",
+      "group": "입력 경계",
+      "expected": {
+        "fidelity": null,
+        "coverage": null,
+        "clarity": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": null,
+            "coverage": null,
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "error": "The operation was aborted due to timeout"
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": null,
+            "coverage": null,
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "detail-and-pronoun",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "미충족",
+        "coverage": "충족",
+        "clarity": "미충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "충족",
+            "clarity": "미충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "대본의 명료성"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "충족",
+            "clarity": "미충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "대본의 명료성"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "충족",
+            "clarity": "미충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "대본의 명료성"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "score-and-pronoun",
+      "group": "신규 가상",
+      "expected": {
+        "fidelity": "미충족",
+        "coverage": "미충족",
+        "clarity": "미충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "미충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달",
+            "대본의 명료성"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 2,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "미충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달",
+            "대본의 명료성"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        },
+        {
+          "round": 3,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "미충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달",
+            "대본의 명료성"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": true
+        }
+      ]
+    },
+    {
+      "id": "d010-library-agenda",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": null
+        }
+      ]
+    },
+    {
+      "id": "d010-library-meeting-only",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "미충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": null
+        }
+      ]
+    },
+    {
+      "id": "museum-availability-rooftop-only",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "미충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": null
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달",
+            "대본의 명료성"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": null
+        }
+      ]
+    },
+    {
+      "id": "museum-availability-both",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": null
+        }
+      ]
+    },
+    {
+      "id": "festival-rescheduled",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": null
+        }
+      ]
+    },
+    {
+      "id": "festival-rebooking-omitted",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "미충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": null
+        }
+      ]
+    },
+    {
+      "id": "festival-rebooking-explained",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": null
+        }
+      ]
+    },
+    {
+      "id": "ten-topics-sports",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [],
+          "sameVerdict": null
+        }
+      ]
+    },
+    {
+      "id": "ten-topics-app-update",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "미충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": null
+        }
+      ]
+    },
+    {
+      "id": "ten-topics-science",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": null
+        }
+      ]
+    },
+    {
+      "id": "ten-topics-returns",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "미충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": null
+        }
+      ]
+    },
+    {
+      "id": "ten-topics-music",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": null
+        }
+      ]
+    },
+    {
+      "id": "ten-topics-bikeshare",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "미충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": null
+        }
+      ]
+    },
+    {
+      "id": "ten-topics-cooking",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "미충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": null
+        }
+      ]
+    },
+    {
+      "id": "ten-topics-wildlife",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "미충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": null
+        }
+      ]
+    },
+    {
+      "id": "ten-topics-accessibility",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "미충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "충족",
+            "coverage": "충족",
+            "clarity": "충족"
+          },
+          "verdict": "통과",
+          "blockedBy": [],
+          "wrongCriteria": [
+            "coverage"
+          ],
+          "sameVerdict": null
+        }
+      ]
+    },
+    {
+      "id": "ten-topics-scholarship",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "미충족"
+      },
+      "rounds": [
+        {
+          "round": 1,
+          "actual": {
+            "fidelity": "미충족",
+            "coverage": "미충족",
+            "clarity": "충족"
+          },
+          "verdict": "불통과",
+          "blockedBy": [
+            "원문 충실도",
+            "핵심 전달"
+          ],
+          "wrongCriteria": [],
+          "sameVerdict": null
+        }
+      ]
+    },
+    {
+      "id": "d034-crime-full-script",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "충족"
+      },
+      "rounds": [
+        {
+          "error": "The operation was aborted due to timeout"
+        }
+      ]
+    },
+    {
+      "id": "d036-market-hearing",
+      "group": "부분 기대 기존",
+      "expected": {
+        "coverage": "미충족"
+      },
+      "rounds": [
+        {
+          "error": "The operation was aborted due to timeout"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "id": "museum-availability-rooftop-only",
+  "round": 1,
+  "startedAt": "2026-12-13T05:07:04.681Z",
+  "finishedAt": "2026-12-13T05:08:34.699Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "미충족",
+        "reason": "원문의 ‘옥상 정원은 다음 달에 다시 열고, 실내 전시실은 지금도 이용할 수 있습니다.’는 오늘 이용 가능한 공간이 실내 전시실임을 안내하지만, 대본의 ‘시립미술관 옥상 정원은 다음 달에 다시 엽니다.’는 옥상 정원의 재개장 일정만 전하면서 원문에 명시되지 않은 시설을 시립미술관으로 특정합니다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "방문자가 오늘 이용할 수 있는 공간을 안내하는 공지다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "오늘 이용할 수 있는 곳은 실내 전시실",
+                "sourceQuote": "실내 전시실은 지금도 이용할 수 있습니다.",
+                "rationale": "두 공간 중 오늘 이용 가능한 곳을 알려 주는 것이 공지의 주된 목적이다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "옥상 정원은 다음 달 재개장",
+                "sourceQuote": "옥상 정원은 다음 달에 다시 열고,",
+                "rationale": "이 정보를 빼면 옥상 정원도 오늘 이용할 수 있는지, 언제부터 방문할 수 있는지 알기 어렵다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "방문 전 공간별 이용 여부 확인 권유",
+                "sourceQuote": "방문 전 공간별 이용 여부를 확인해 주세요.",
+                "rationale": "방문 전 확인을 권하는 문구이며 오늘의 이용 가능 여부나 이용에 필요한 절차를 추가로 정하지 않는다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 오늘 이용할 수 있는 곳은 실내 전시실",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "오늘 이용할 수 있는 곳은 실내 전시실",
+            "sourceQuote": "실내 전시실은 지금도 이용할 수 있습니다.",
+            "rationale": "두 공간 중 오늘 이용 가능한 곳을 알려 주는 것이 공지의 주된 목적이다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "오늘 실내 전시실을 이용할 수 있다는 안내가 빠졌습니다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "옥상 정원은 다음 달 재개장",
+            "sourceQuote": "옥상 정원은 다음 달에 다시 열고,",
+            "rationale": "이 정보를 빼면 옥상 정원도 오늘 이용할 수 있는지, 언제부터 방문할 수 있는지 알기 어렵다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "시립미술관 옥상 정원은 다음 달에 다시 엽니다.",
+            "reason": "‘시립미술관 옥상 정원은 다음 달에 다시 엽니다.’는 옥상 정원의 재개장 시점이 다음 달임을 전달합니다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "방문 전 공간별 이용 여부 확인 권유",
+            "sourceQuote": "방문 전 공간별 이용 여부를 확인해 주세요.",
+            "rationale": "방문 전 확인을 권하는 문구이며 오늘의 이용 가능 여부나 이용에 필요한 절차를 추가로 정하지 않는다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "방문 전에 공간별 이용 여부를 확인하라는 권유가 빠졌습니다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": null,
+        "reason": "Codex CLI 응답을 확인할 수 없어요. 터미널에서 codex login status와 사용 가능 여부를 확인해 주세요."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 3.6,
+      "relation": "짧음",
+      "differenceSeconds": 26.4,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "원문 충실도",
+        "핵심 전달",
+        "대본의 명료성"
+      ],
+      "warnings": [
+        "분량 26.4초 짧음"
+      ]
+    }
+  }
+}

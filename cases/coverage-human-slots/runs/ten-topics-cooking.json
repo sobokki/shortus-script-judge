@@ -1,0 +1,329 @@
+{
+  "id": "ten-topics-cooking",
+  "blindId": "C24",
+  "sourceId": "S14",
+  "sourceSha256": "ec8644e2bdf4a942a8544ed95cd35da3138fe21fc3b4e16366f2189e26e75d55",
+  "group": "trigger",
+  "input": {
+    "source": "차가운 면을 미리 준비할 때는 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 불어요. 저는 파란 접시에 담는 걸 좋아합니다.",
+    "script": "면이 불지 않게 준비하려면 소스를 따로 두었다가 먹기 직전에 섞어 주세요."
+  },
+  "expected": "미충족",
+  "manual": "미충족",
+  "auto": [
+    "미충족",
+    "미충족",
+    "미충족"
+  ],
+  "hashes": {
+    "../../evaluate.mjs": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+    "../../coverage-slots.mjs": "d2fd7da1fcafa01696456a7ea41b58a188f5e7d509d427fdea5c16824c94eeb6",
+    "../../config/coverage-templates.json": "1545017f64207e0d8869027cd804149251ef972ef94d72d98cfca261eb54bd69",
+    "../../coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+    "../../docs/proposals/coverage-template.md": "d598a30c5abcff89fda2b68ee9972588eec6b0a08d4730bd7d90f4b71a45ac33",
+    "inputs-first.json": "7e580b58e318952019c687dbcdc543e71142cc024282b593c47dcd1859861597",
+    "inputs-second.json": "56164c3f57e83389b535be483362479fb01612dbf32a59db9243c0d4872bf8a1"
+  },
+  "version": "6",
+  "cli": "codex-cli 0.174.0",
+  "frozenAt": "2026-12-12T07:29:11.416Z",
+  "runs": [
+    {
+      "round": 1,
+      "startedAt": "2026-12-12T07:29:44.658Z",
+      "finishedAt": "2026-12-12T07:29:54.253Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "팁·방법",
+        "genreId": "tip",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "method",
+            "question": "무엇을 어떻게 하나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "method-1",
+                "text": "면과 소스를 따로 보관하고 먹기 직전에 섞기",
+                "sourceQuote": "면과 소스를 따로 보관했다가 먹기 직전에 섞으면",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "context",
+            "question": "어떤 상황에 이 방법을 쓰나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "context-1",
+                "text": "차가운 면을 미리 준비할 때",
+                "sourceQuote": "차가운 면을 미리 준비할 때는",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "effect",
+            "question": "이 방법을 쓰면 어떤 효과가 있나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "effect-1",
+                "text": "면이 덜 붇는 효과",
+                "sourceQuote": "덜 불어요",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 차가운 면을 미리 준비할 때, 면이 덜 붇는 효과",
+        "items": [
+          {
+            "id": "method-1",
+            "text": "면과 소스를 따로 보관하고 먹기 직전에 섞기",
+            "sourceQuote": "면과 소스를 따로 보관했다가 먹기 직전에 섞으면",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "method",
+            "question": "무엇을 어떻게 하나?",
+            "status": "있음",
+            "scriptQuote": "소스를 따로 두었다가 먹기 직전에 섞어 주세요.",
+            "reason": "‘소스를 따로 두었다가 먹기 직전에 섞어 주세요.’는 면과 소스를 따로 두고 먹기 직전에 섞는 방법을 그대로 전달한다."
+          },
+          {
+            "id": "context-1",
+            "text": "차가운 면을 미리 준비할 때",
+            "sourceQuote": "차가운 면을 미리 준비할 때는",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "context",
+            "question": "어떤 상황에 이 방법을 쓰나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "차가운 면을 미리 준비하는 상황이 빠졌다."
+          },
+          {
+            "id": "effect-1",
+            "text": "면이 덜 붇는 효과",
+            "sourceQuote": "덜 불어요",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "effect",
+            "question": "이 방법을 쓰면 어떤 효과가 있나?",
+            "status": "의미 바뀜",
+            "scriptQuote": "면이 불지 않게 준비하려면",
+            "reason": "‘면이 불지 않게 준비하려면’는 면이 덜 붇는다는 원문의 효과를 면이 붇는 것을 막는다는 의미로 바꾼다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "startedAt": "2026-12-12T07:29:54.253Z",
+      "finishedAt": "2026-12-12T07:30:02.710Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "팁·방법",
+        "genreId": "tip",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "method",
+            "question": "무엇을 어떻게 하나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "method-1",
+                "text": "면과 소스를 따로 보관하고 먹기 직전에 섞기",
+                "sourceQuote": "면과 소스를 따로 보관했다가 먹기 직전에 섞으면",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "context",
+            "question": "어떤 상황에 이 방법을 쓰나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "context-1",
+                "text": "차가운 면을 미리 준비할 때",
+                "sourceQuote": "차가운 면을 미리 준비할 때는",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "effect",
+            "question": "이 방법을 쓰면 어떤 효과가 있나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "effect-1",
+                "text": "면이 덜 붇는 효과",
+                "sourceQuote": "덜 불어요",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 차가운 면을 미리 준비할 때, 면이 덜 붇는 효과",
+        "items": [
+          {
+            "id": "method-1",
+            "text": "면과 소스를 따로 보관하고 먹기 직전에 섞기",
+            "sourceQuote": "면과 소스를 따로 보관했다가 먹기 직전에 섞으면",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "method",
+            "question": "무엇을 어떻게 하나?",
+            "status": "있음",
+            "scriptQuote": "소스를 따로 두었다가 먹기 직전에 섞어 주세요.",
+            "reason": "‘소스를 따로 두었다가 먹기 직전에 섞어 주세요.’는 면과 소스를 따로 두고 먹기 직전에 섞으라는 원문의 방법을 전달한다."
+          },
+          {
+            "id": "context-1",
+            "text": "차가운 면을 미리 준비할 때",
+            "sourceQuote": "차가운 면을 미리 준비할 때는",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "context",
+            "question": "어떤 상황에 이 방법을 쓰나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "차가운 면을 미리 준비할 때 이 방법을 쓴다는 상황이 빠졌다."
+          },
+          {
+            "id": "effect-1",
+            "text": "면이 덜 붇는 효과",
+            "sourceQuote": "덜 불어요",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "effect",
+            "question": "이 방법을 쓰면 어떤 효과가 있나?",
+            "status": "의미 바뀜",
+            "scriptQuote": "면이 불지 않게",
+            "reason": "‘면이 불지 않게’는 면이 붇는 것을 막는다는 뜻으로, 원문은 면이 덜 붇는다고 설명한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "startedAt": "2026-12-12T07:30:02.710Z",
+      "finishedAt": "2026-12-12T07:30:12.889Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "팁·방법",
+        "genreId": "tip",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "method",
+            "question": "무엇을 어떻게 하나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "method-1",
+                "text": "면과 소스를 따로 보관하고 먹기 직전에 섞기",
+                "sourceQuote": "면과 소스를 따로 보관했다가 먹기 직전에 섞으면",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "context",
+            "question": "어떤 상황에 이 방법을 쓰나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "context-1",
+                "text": "차가운 면을 미리 준비할 때",
+                "sourceQuote": "차가운 면을 미리 준비할 때는",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "effect",
+            "question": "이 방법을 쓰면 어떤 효과가 있나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "effect-1",
+                "text": "면이 덜 붇는 효과",
+                "sourceQuote": "덜 불어요",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 차가운 면을 미리 준비할 때, 면이 덜 붇는 효과",
+        "items": [
+          {
+            "id": "method-1",
+            "text": "면과 소스를 따로 보관하고 먹기 직전에 섞기",
+            "sourceQuote": "면과 소스를 따로 보관했다가 먹기 직전에 섞으면",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "method",
+            "question": "무엇을 어떻게 하나?",
+            "status": "있음",
+            "scriptQuote": "소스를 따로 두었다가 먹기 직전에 섞어 주세요.",
+            "reason": "‘소스를 따로 두었다가 먹기 직전에 섞어 주세요.’는 면과 소스를 따로 두고 먹기 직전에 섞으라는 원문의 방법을 전달한다."
+          },
+          {
+            "id": "context-1",
+            "text": "차가운 면을 미리 준비할 때",
+            "sourceQuote": "차가운 면을 미리 준비할 때는",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "context",
+            "question": "어떤 상황에 이 방법을 쓰나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "차가운 면을 미리 준비할 때 이 방법을 쓴다는 상황이 빠져 있다."
+          },
+          {
+            "id": "effect-1",
+            "text": "면이 덜 붇는 효과",
+            "sourceQuote": "덜 불어요",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "effect",
+            "question": "이 방법을 쓰면 어떤 효과가 있나?",
+            "status": "의미 바뀜",
+            "scriptQuote": "면이 불지 않게",
+            "reason": "‘면이 불지 않게’는 면이 덜 붓는다는 원문의 효과를 면이 붇지 않도록 한다는 의미로 바꾼다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

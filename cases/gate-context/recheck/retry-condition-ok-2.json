@@ -1,0 +1,107 @@
+{
+  "id": "condition-ok",
+  "startedAt": "2026-12-13T06:23:11.478Z",
+  "finishedAt": "2026-12-13T06:23:29.044Z",
+  "method": "현재 로컬 웹 서비스에서 별도 확인. 최초 측정 분모에 합산하지 않는다.",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "충족",
+        "reason": "원문의 ‘먹기 직전에 소스를 넣어야 빵이 덜 눅눅해진다.’와 대본의 ‘먹기 직전에 소스를 넣으면 빵이 덜 눅눅해요.’는 모두 냉장 보관할 샌드위치에 소스를 먹기 직전에 넣으면 빵이 덜 눅눅해진다는 사실을 전달한다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "팁·방법",
+        "genreId": "tip",
+        "genreReason": "냉장 보관할 샌드위치의 빵이 덜 눅눅해지도록 소스를 넣는 타이밍을 알려준다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "냉장 보관할 샌드위치는 먹기 직전에 소스를 넣어야 빵이 덜 눅눅해진다",
+                "sourceQuote": "냉장 보관할 샌드위치는 먹기 직전에 소스를 넣어야 빵이 덜 눅눅해진다.",
+                "rationale": "팁이 적용되는 대상과 소스를 넣는 시점, 그에 따른 효과를 함께 전달한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "원문의 핵심과 의미를 바꾸는 조건이 대본에 담겨 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "냉장 보관할 샌드위치는 먹기 직전에 소스를 넣어야 빵이 덜 눅눅해진다",
+            "sourceQuote": "냉장 보관할 샌드위치는 먹기 직전에 소스를 넣어야 빵이 덜 눅눅해진다.",
+            "rationale": "팁이 적용되는 대상과 소스를 넣는 시점, 그에 따른 효과를 함께 전달한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "냉장해 둘 샌드위치는 먹기 직전에 소스를 넣으면 빵이 덜 눅눅해요.",
+            "reason": "‘냉장해 둘 샌드위치는 먹기 직전에 소스를 넣으면 빵이 덜 눅눅해요.’는 냉장 보관할 샌드위치의 빵이 덜 눅눅해지도록 먹기 직전에 소스를 넣으라는 같은 조언을 전달한다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘먹기 직전에 소스를 넣으면 빵이 덜 눅눅해요.’는 냉장 보관할 샌드위치에 소스를 넣는 시점과 그때 빵이 덜 눅눅해지는 결과를 분명히 전달한다."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 5.2,
+      "relation": "짧음",
+      "differenceSeconds": 24.8,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "통과",
+      "blockedBy": [],
+      "warnings": [
+        "분량 24.8초 짧음"
+      ]
+    }
+  }
+}

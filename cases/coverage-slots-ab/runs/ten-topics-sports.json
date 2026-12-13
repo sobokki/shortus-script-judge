@@ -1,0 +1,262 @@
+{
+  "id": "ten-topics-sports",
+  "group": "trigger",
+  "source": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다. 선제골은 전반 12분에 나왔다.",
+  "script": "한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.",
+  "expected": "충족",
+  "before": [
+    "충족",
+    "충족",
+    "충족"
+  ],
+  "version": "6",
+  "hashes": {
+    "evaluate.mjs": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+    "coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+    "coverage-slots.mjs": "d2fd7da1fcafa01696456a7ea41b58a188f5e7d509d427fdea5c16824c94eeb6",
+    "config/coverage-templates.json": "1545017f64207e0d8869027cd804149251ef972ef94d72d98cfca261eb54bd69"
+  },
+  "cli": "codex-cli 0.174.0",
+  "runs": [
+    {
+      "round": 1,
+      "start": "2026-12-12T07:16:28.235Z",
+      "finishedAt": "2026-12-12T07:16:48.317Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "결승의 승패와 한빛고의 창단 첫 우승이라는 확정된 경기 결과를 전한다.",
+        "slots": [
+          {
+            "id": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "outcome-1",
+                "text": "한빛고가 결승에서 누리고를 꺾고 창단 첫 우승을 차지했다",
+                "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+                "rationale": "결승에서 이긴 팀과 상대 팀, 창단 첫 우승이라는 결과를 보여 준다."
+              }
+            ]
+          },
+          {
+            "id": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "scope-1",
+                "text": "결승 점수는 한빛고가 누리고에 2대 1",
+                "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고",
+                "rationale": "원문에 명시된 결승 점수가 두 팀의 경기 결과를 구체화한다."
+              }
+            ]
+          },
+          {
+            "id": "attribution",
+            "question": "누가 확인하거나 발표한 결과인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "결승 결과의 해석이나 확실성이 특정 확인·발표 주체에 달려 있다는 근거가 없다.",
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+        "items": [
+          {
+            "id": "outcome-1",
+            "text": "한빛고가 결승에서 누리고를 꺾고 창단 첫 우승을 차지했다",
+            "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+            "rationale": "결승에서 이긴 팀과 상대 팀, 창단 첫 우승이라는 결과를 보여 준다.",
+            "grade": "필수",
+            "slotId": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "status": "있음",
+            "scriptQuote": "한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.",
+            "reason": "‘한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.’는 한빛고가 누리고를 꺾고 창단 첫 우승을 차지했다는 결과를 전한다."
+          },
+          {
+            "id": "scope-1",
+            "text": "결승 점수는 한빛고가 누리고에 2대 1",
+            "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고",
+            "rationale": "원문에 명시된 결승 점수가 두 팀의 경기 결과를 구체화한다.",
+            "grade": "필수",
+            "slotId": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "한빛고가 누리고를 2대 1로 이기고",
+            "reason": "‘한빛고가 누리고를 2대 1로 이기고’는 우승을 결정한 경기에서 한빛고가 누리고를 2대 1로 이겼다는 원문의 점수를 그대로 전한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "start": "2026-12-12T07:16:48.318Z",
+      "finishedAt": "2026-12-12T07:16:56.448Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "결승의 승패와 한빛고의 창단 첫 우승이라는 확정된 경기 결과를 전한다.",
+        "slots": [
+          {
+            "id": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "outcome-1",
+                "text": "한빛고가 결승에서 누리고를 꺾고 창단 첫 우승을 차지했다",
+                "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+                "rationale": "결승에서 이긴 팀과 상대 팀, 창단 첫 우승이라는 결과를 보여 준다."
+              }
+            ]
+          },
+          {
+            "id": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "scope-1",
+                "text": "결승 점수는 한빛고가 누리고에 2대 1",
+                "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고",
+                "rationale": "원문에 명시된 결승 점수가 두 팀의 경기 결과를 구체화한다."
+              }
+            ]
+          },
+          {
+            "id": "attribution",
+            "question": "누가 확인하거나 발표한 결과인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "결승 결과의 해석이나 확실성이 특정 확인·발표 주체에 달려 있다는 근거가 없다.",
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+        "items": [
+          {
+            "id": "outcome-1",
+            "text": "한빛고가 결승에서 누리고를 꺾고 창단 첫 우승을 차지했다",
+            "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+            "rationale": "결승에서 이긴 팀과 상대 팀, 창단 첫 우승이라는 결과를 보여 준다.",
+            "grade": "필수",
+            "slotId": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "status": "있음",
+            "scriptQuote": "한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.",
+            "reason": "‘한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.’는 한빛고가 누리고를 꺾고 창단 첫 우승을 차지했다는 원문의 결과를 전한다."
+          },
+          {
+            "id": "scope-1",
+            "text": "결승 점수는 한빛고가 누리고에 2대 1",
+            "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고",
+            "rationale": "원문에 명시된 결승 점수가 두 팀의 경기 결과를 구체화한다.",
+            "grade": "필수",
+            "slotId": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "한빛고가 누리고를 2대 1로 이기고",
+            "reason": "‘한빛고가 누리고를 2대 1로 이기고’는 한빛고가 누리고에 2대 1로 이겼다는 원문의 점수를 그대로 전한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "start": "2026-12-12T07:16:56.448Z",
+      "finishedAt": "2026-12-12T07:17:04.726Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "결승의 승패와 한빛고의 창단 첫 우승이라는 확정된 경기 결과를 전한다.",
+        "slots": [
+          {
+            "id": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "outcome-1",
+                "text": "한빛고가 결승에서 누리고를 꺾고 창단 첫 우승을 차지했다",
+                "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+                "rationale": "결승에서 이긴 팀과 상대 팀, 창단 첫 우승이라는 결과를 보여 준다."
+              }
+            ]
+          },
+          {
+            "id": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "scope-1",
+                "text": "결승 점수는 한빛고가 누리고에 2대 1",
+                "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고",
+                "rationale": "원문에 명시된 결승 점수가 두 팀의 경기 결과를 구체화한다."
+              }
+            ]
+          },
+          {
+            "id": "attribution",
+            "question": "누가 확인하거나 발표한 결과인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "결승 결과의 해석이나 확실성이 특정 확인·발표 주체에 달려 있다는 근거가 없다.",
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+        "items": [
+          {
+            "id": "outcome-1",
+            "text": "한빛고가 결승에서 누리고를 꺾고 창단 첫 우승을 차지했다",
+            "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+            "rationale": "결승에서 이긴 팀과 상대 팀, 창단 첫 우승이라는 결과를 보여 준다.",
+            "grade": "필수",
+            "slotId": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "status": "있음",
+            "scriptQuote": "한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.",
+            "reason": "‘한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.’는 한빛고가 누리고를 꺾고 창단 첫 우승을 차지했다는 결과를 전한다."
+          },
+          {
+            "id": "scope-1",
+            "text": "결승 점수는 한빛고가 누리고에 2대 1",
+            "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고",
+            "rationale": "원문에 명시된 결승 점수가 두 팀의 경기 결과를 구체화한다.",
+            "grade": "필수",
+            "slotId": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.",
+            "reason": "‘한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.’는 우승을 확정한 경기에서 한빛고가 누리고에 2대 1로 이겼다는 원문의 점수를 전한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

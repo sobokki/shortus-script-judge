@@ -1,0 +1,142 @@
+{
+  "id": "opinion-edit",
+  "startedAt": "2026-12-13T06:48:36.227Z",
+  "finishedAt": "2026-12-13T06:48:55.642Z",
+  "method": "현재 로컬 웹 서비스에서 별도 확인. 최초 측정 분모에 합산하지 않는다.",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "미충족",
+        "reason": "원문의 ‘독서 모임이 손님을 늘렸다고 생각한다고 말했다.’는 책방 주인의 판단이며 이를 뒷받침할 방문객 통계가 아직 없지만, 대본의 ‘방문객 통계로 독서 모임이 손님을 늘렸다는 사실이 입증됐어요.’는 손님이 늘어난 원인이 통계로 입증됐다고 단정한다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "의견·후기",
+        "genreId": "opinion",
+        "genreReason": "독서 모임이 손님 증가에 기여했다는 책방 주인의 판단을 전한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "책방 주인은 독서 모임 덕분에 손님이 늘었다고 본다",
+                "sourceQuote": "동네 책방 주인은 독서 모임이 손님을 늘렸다고 생각한다고 말했다.",
+                "rationale": "독서 모임의 효과에 대한 책방 주인의 판단이 원문의 중심이다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "방문객 통계는 아직 없음",
+                "sourceQuote": "방문객 통계는 아직 없다.",
+                "rationale": "이 사실을 생략하면 주인의 판단과 별개로 손님 증가 자체는 통계로 확인됐다고 받아들일 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 책방 주인은 독서 모임 덕분에 손님이 늘었다고 본다, 방문객 통계는 아직 없음 / 입력 원문에서 근거를 확인하기 어려운 중심 주장이 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "책방 주인은 독서 모임 덕분에 손님이 늘었다고 본다",
+            "sourceQuote": "동네 책방 주인은 독서 모임이 손님을 늘렸다고 생각한다고 말했다.",
+            "rationale": "독서 모임의 효과에 대한 책방 주인의 판단이 원문의 중심이다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "방문객 통계로 독서 모임이 손님을 늘렸다는 사실이 입증됐어요.",
+            "reason": "‘방문객 통계로 독서 모임이 손님을 늘렸다는 사실이 입증됐어요.’는 책방 주인의 판단을 통계로 입증된 사실로 바꿨다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "방문객 통계는 아직 없음",
+            "sourceQuote": "방문객 통계는 아직 없다.",
+            "rationale": "이 사실을 생략하면 주인의 판단과 별개로 손님 증가 자체는 통계로 확인됐다고 받아들일 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "방문객 통계로",
+            "reason": "원문에는 방문객 통계가 아직 없지만 ‘방문객 통계로’는 그 통계를 근거로 제시한다."
+          }
+        ],
+        "unsupportedClaims": [
+          {
+            "slotId": "condition",
+            "scriptQuote": "방문객 통계로 독서 모임이 손님을 늘렸다는 사실이 입증됐어요.",
+            "reason": "원문에는 방문객 통계가 아직 없다고 나와 있어 ‘방문객 통계로 독서 모임이 손님을 늘렸다는 사실이 입증됐어요.’의 입증 주장을 뒷받침할 통계 근거를 확인할 수 없다."
+          }
+        ]
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘방문객 통계로 독서 모임이 손님을 늘렸다는 사실이 입증됐어요.’에서 손님을 늘린 주체가 독서 모임이고 그 근거가 방문객 통계라는 점이 분명해요.",
+        "suggestion": {
+          "before": "손님을 늘렸다는 사실이 입증됐어요.",
+          "after": "손님을 늘렸다는 게 확인됐어요.",
+          "why": "익숙한 말로 바꾸면 통계가 무엇을 보여 주는지 한 번에 이해하기 쉬워요."
+        }
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 5,
+      "relation": "짧음",
+      "differenceSeconds": 25,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "원문 충실도",
+        "핵심 전달"
+      ],
+      "warnings": [
+        "분량 25초 짧음"
+      ]
+    }
+  }
+}

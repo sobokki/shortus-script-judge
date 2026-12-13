@@ -1,0 +1,131 @@
+{
+  "id": "d010-library-meeting-only",
+  "round": 1,
+  "startedAt": "2026-12-13T05:07:04.681Z",
+  "finishedAt": "2026-12-13T05:08:32.978Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "미충족",
+        "reason": "원문의 ‘이 안건은 월요일 회의에서 논의됐다’는 안건이 논의된 요일을 밝히지만, 대본의 ‘도서관에서 월요일에 회의가 열렸어요.’는 회의 장소가 도서관이었다고 단정하고 토요일 운영 연장 논의를 빠뜨린다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "도서관의 토요일 운영 연장 검토 현황을 전달한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "도서관이 토요일 운영 연장을 검토 중",
+                "sourceQuote": "도서관이 토요일 운영 연장을 검토 중이다.",
+                "rationale": "도서관이 어떤 운영 변경을 검토하고 있는지와 그 진행 상태를 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "월요일 회의에서 안건 논의",
+                "sourceQuote": "이 안건은 월요일 회의에서 논의됐다",
+                "rationale": "회의에서 논의된 시점과 경위를 덧붙이는 정보로, 생략해도 검토 중인 운영 변경의 내용과 확실성은 같다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 도서관이 토요일 운영 연장을 검토 중",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "도서관이 토요일 운영 연장을 검토 중",
+            "sourceQuote": "도서관이 토요일 운영 연장을 검토 중이다.",
+            "rationale": "도서관이 어떤 운영 변경을 검토하고 있는지와 그 진행 상태를 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "도서관이 토요일 운영 연장을 검토 중이라는 내용이 빠졌다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "월요일 회의에서 안건 논의",
+            "sourceQuote": "이 안건은 월요일 회의에서 논의됐다",
+            "rationale": "회의에서 논의된 시점과 경위를 덧붙이는 정보로, 생략해도 검토 중인 운영 변경의 내용과 확실성은 같다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "월요일 회의에서 해당 안건을 논의했다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘도서관에서 월요일에 회의가 열렸어요.’에서 열린 것이 회의라는 점과 회의가 열린 장소와 요일을 한 번에 파악할 수 있습니다."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 3.1,
+      "relation": "짧음",
+      "differenceSeconds": 26.9,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "원문 충실도",
+        "핵심 전달"
+      ],
+      "warnings": [
+        "분량 26.9초 짧음"
+      ]
+    }
+  }
+}

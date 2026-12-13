@@ -1,3 +1,4 @@
+import {isYoutubeLink, youtubeNotice} from './public/youtube.mjs';
 import {articleText} from './article.mjs';
 import http from 'node:http';
 import {readFile} from 'node:fs/promises';
@@ -6,6 +7,7 @@ import {evaluate, readInput} from './evaluate.mjs';
 const files = new Map([
   ['/shortus.png', ['shortus.png','image/png']],
   ['/', ['index.html','text/html']],
+  ['/youtube.mjs', ['youtube.mjs','text/javascript']],
   ['/app.js', ['app.js','text/javascript']],
   ['/style.css', ['style.css','text/css']],
 ]);
@@ -37,6 +39,7 @@ const server = http.createServer(async (req, res) => {
     try {
       const body = JSON.parse(Buffer.concat(chunks).toString('utf8'));
       const source = typeof body?.source === 'string' ? body.source.trim() : '';
+      if (isYoutubeLink(source)) return json(422, {error: youtubeNotice});
       if (/^https?:\/\/\S+$/i.test(source)) {
         try { return json(200, {sourcePreview:await articleText(source)}); }
         catch { return json(422, {error:'링크에서 기사 본문을 가져올 수 없어요. 원문을 복사해 붙여넣어 주세요.'}); }

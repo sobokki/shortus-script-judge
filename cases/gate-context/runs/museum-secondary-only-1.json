@@ -1,0 +1,152 @@
+{
+  "id": "museum-secondary-only",
+  "round": 1,
+  "startedAt": "2026-12-13T05:06:21.556Z",
+  "finishedAt": "2026-12-13T05:06:40.856Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "미충족",
+        "reason": "원문의 핵심 사건은 ‘옥상 정원 재개방을 다음 달로 연기했다.’에 나타난 재개방 연기인데, 대본은 ‘실내 전시실은 평소처럼 문을 엽니다.’로 실내 전시실의 정상 운영만 전달해 옥상 정원이 다음 달로 연기됐다는 사실을 빠뜨렸다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "시립미술관 옥상 정원의 재개방 일정 변경과 실내 전시실 운영 여부를 방문객에게 알린다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "시립미술관 옥상 정원 재개방, 다음 달로 연기",
+                "sourceQuote": "시립미술관은 옥상 정원 재개방을 다음 달로 연기했다.",
+                "rationale": "첫 문장에서 방문객이 알아야 할 옥상 정원의 재개방 일정 변경을 직접 알린다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "실내 전시실은 정상 운영",
+                "sourceQuote": "실내 전시실은 평소처럼 문을 연다.",
+                "rationale": "생략하면 방문객이 실내 전시 관람도 제한된다고 판단해 방문 일정을 바꿀 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "안전 난간 보수 미완료",
+                "sourceQuote": "안전 난간 보수가 끝나지 않았기 때문이다.",
+                "rationale": "재개방을 연기한 이유를 설명하며, 생략해도 재개방 시점이나 실내 전시실 이용 가능 여부는 달라지지 않는다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 시립미술관 옥상 정원 재개방, 다음 달로 연기",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "시립미술관 옥상 정원 재개방, 다음 달로 연기",
+            "sourceQuote": "시립미술관은 옥상 정원 재개방을 다음 달로 연기했다.",
+            "rationale": "첫 문장에서 방문객이 알아야 할 옥상 정원의 재개방 일정 변경을 직접 알린다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "시립미술관 옥상 정원 재개방이 다음 달로 연기됐다는 내용이 빠졌다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "실내 전시실은 정상 운영",
+            "sourceQuote": "실내 전시실은 평소처럼 문을 연다.",
+            "rationale": "생략하면 방문객이 실내 전시 관람도 제한된다고 판단해 방문 일정을 바꿀 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "시립미술관 실내 전시실은 평소처럼 문을 엽니다.",
+            "reason": "‘시립미술관 실내 전시실은 평소처럼 문을 엽니다.’는 실내 전시실이 정상 운영된다는 뜻을 전달한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "안전 난간 보수 미완료",
+            "sourceQuote": "안전 난간 보수가 끝나지 않았기 때문이다.",
+            "rationale": "재개방을 연기한 이유를 설명하며, 생략해도 재개방 시점이나 실내 전시실 이용 가능 여부는 달라지지 않는다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "안전 난간 보수가 아직 끝나지 않았다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘시립미술관 실내 전시실은 평소처럼 문을 엽니다.’에서 문을 여는 곳이 시립미술관의 실내 전시실이며 평소대로 운영된다는 점이 분명합니다."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 3.8,
+      "relation": "짧음",
+      "differenceSeconds": 26.2,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "원문 충실도",
+        "핵심 전달"
+      ],
+      "warnings": [
+        "분량 26.2초 짧음"
+      ]
+    }
+  }
+}

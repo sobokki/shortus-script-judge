@@ -1,0 +1,637 @@
+{
+  "id": "wedding-guests",
+  "group": "quasi",
+  "originalSet": "독립 보류(수정 후)",
+  "reference": "../holdout/wedding-guests.json",
+  "baseline": "../holdout/wedding-guests/baseline.json",
+  "expected": "충족",
+  "expectationBasis": "실행 전 원래 기대 보존",
+  "sourceSha256": "18235e08cc9c788e820e33ab1cc2bbec981298396c8307e4cc0534c9c9958fe9",
+  "scriptSha256": "83aa485dccec76c8bf653cd3cf0d0044d076b8c1c91878a403c27effccd725a8",
+  "runs": [
+    {
+      "round": 1,
+      "start": "2026-12-13T04:44:30.790Z",
+      "finishedAt": "2026-12-13T04:44:47.753Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "예능에서 전해진 결혼식 참석 예정 여부와 청첩장을 주고받은 장면을 사실 중심으로 전한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "BTS 진, 지예은·바타 결혼식 불참 예정",
+                "sourceQuote": "배우 지예은, 안무가 바타 결혼식에 BTS 진은 불참 예정이었다.",
+                "rationale": "제목과 첫 문장이 앞세운 소식으로, 본문에서도 두 사람의 대화로 진의 참석 여부를 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "진의 불참 예정은 방송에서 기안84가 전한 말",
+                "sourceQuote": "기안84가 \"석진이는 못 온다더라. 콘서트 간다고\"라고 하자",
+                "rationale": "전달 경위를 생략하면 진이 직접 불참을 발표했거나 결혼식 당일 불참이 확인된 것으로 받아들일 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "지예은·바타의 결혼식 예정일은 12월 12일",
+                "sourceQuote": "지예은은 12월 12일 안무가 겸 댄서 바타와 결혼식을 올린다.",
+                "rationale": "결혼식 일정을 구체화하는 정보다."
+              },
+              {
+                "id": "optional-2",
+                "category": "선택",
+                "text": "기안84는 결혼식 참석 의사를 밝힘",
+                "sourceQuote": "기안84는 참석 의사를 밝히면서도 씁쓸함을 감추지 못했다.",
+                "rationale": "같은 결혼식에 초대받은 다른 인물의 참석 계획이다."
+              },
+              {
+                "id": "optional-3",
+                "category": "선택",
+                "text": "기안84는 지예은의 결혼 소식에 자기 나이를 실감함",
+                "sourceQuote": "내 나이가 뭔가 확 느껴지더라.",
+                "rationale": "청첩장을 받는 장면에서 기안84가 보인 씁쓸한 반응을 설명한다."
+              },
+              {
+                "id": "optional-4",
+                "category": "선택",
+                "text": "기안84는 신혼부부 얼굴을 직접 그려 넣은 원앙 한 쌍을 선물함",
+                "sourceQuote": "기안84가 손수 신혼 부부 얼굴을 그려넣은 원앙 한 쌍이 등장하자",
+                "rationale": "결혼을 앞둔 지예은과 기안84의 만남을 보여주는 장면이다."
+              },
+              {
+                "id": "optional-5",
+                "category": "선택",
+                "text": "지예은은 기안84에게 실물 청첩장을 건넴",
+                "sourceQuote": "지예은은 바로 실물 청첩장을 전달했다.",
+                "rationale": "방송에서 두 사람이 만난 계기를 보여준다."
+              },
+              {
+                "id": "optional-6",
+                "category": "선택",
+                "text": "지예은과 바타는 교회 친구에서 연인으로 발전한 것으로 알려짐",
+                "sourceQuote": "교회 친구로 지내다 연인으로 발전한 것으로 알려졌다.",
+                "rationale": "결혼을 앞둔 두 사람의 관계를 설명하는 배경이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 진의 불참 예정은 방송에서 기안84가 전한 말",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "BTS 진, 지예은·바타 결혼식 불참 예정",
+            "sourceQuote": "배우 지예은, 안무가 바타 결혼식에 BTS 진은 불참 예정이었다.",
+            "rationale": "제목과 첫 문장이 앞세운 소식으로, 본문에서도 두 사람의 대화로 진의 참석 여부를 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "BTS 진은 콘서트 일정으로 지예은과 바타의 결혼식에 불참할 예정이었죠.",
+            "reason": "‘BTS 진은 콘서트 일정으로 지예은과 바타의 결혼식에 불참할 예정이었죠.’는 BTS 진이 지예은과 바타의 결혼식에 불참할 예정이었다는 내용을 전달한다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "진의 불참 예정은 방송에서 기안84가 전한 말",
+            "sourceQuote": "기안84가 \"석진이는 못 온다더라. 콘서트 간다고\"라고 하자",
+            "rationale": "전달 경위를 생략하면 진이 직접 불참을 발표했거나 결혼식 당일 불참이 확인된 것으로 받아들일 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "BTS 진은 콘서트 일정으로 지예은과 바타의 결혼식에 불참할 예정이었죠.",
+            "reason": "‘BTS 진은 콘서트 일정으로 지예은과 바타의 결혼식에 불참할 예정이었죠.’는 방송에서 기안84가 전한 말을 전언의 출처 없이 서술한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "지예은·바타의 결혼식 예정일은 12월 12일",
+            "sourceQuote": "지예은은 12월 12일 안무가 겸 댄서 바타와 결혼식을 올린다.",
+            "rationale": "결혼식 일정을 구체화하는 정보다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "지예은과 바타의 결혼식 예정일인 12월 12일이 빠졌다."
+          },
+          {
+            "id": "optional-2",
+            "category": "선택",
+            "text": "기안84는 결혼식 참석 의사를 밝힘",
+            "sourceQuote": "기안84는 참석 의사를 밝히면서도 씁쓸함을 감추지 못했다.",
+            "rationale": "같은 결혼식에 초대받은 다른 인물의 참석 계획이다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "기안84는 참석 의사를 밝히면서도",
+            "reason": "‘기안84는 참석 의사를 밝히면서도’는 기안84가 앞서 언급된 결혼식에 참석할 의사를 밝혔다는 내용을 전달한다."
+          },
+          {
+            "id": "optional-3",
+            "category": "선택",
+            "text": "기안84는 지예은의 결혼 소식에 자기 나이를 실감함",
+            "sourceQuote": "내 나이가 뭔가 확 느껴지더라.",
+            "rationale": "청첩장을 받는 장면에서 기안84가 보인 씁쓸한 반응을 설명한다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "기안84는 참석 의사를 밝히면서도 동생의 결혼에 나이를 실감했대요.",
+            "reason": "‘기안84는 참석 의사를 밝히면서도 동생의 결혼에 나이를 실감했대요.’의 동생은 앞서 언급된 지예은과 바타의 결혼식 맥락에서 지예은을 가리키며 기안84가 자신의 나이를 실감했다는 내용을 전달한다."
+          },
+          {
+            "id": "optional-4",
+            "category": "선택",
+            "text": "기안84는 신혼부부 얼굴을 직접 그려 넣은 원앙 한 쌍을 선물함",
+            "sourceQuote": "기안84가 손수 신혼 부부 얼굴을 그려넣은 원앙 한 쌍이 등장하자",
+            "rationale": "결혼을 앞둔 지예은과 기안84의 만남을 보여주는 장면이다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "기안84는 신혼 부부 얼굴을 손수 그려넣은 원앙 한 쌍을 선물했습니다.",
+            "reason": "‘기안84는 신혼 부부 얼굴을 손수 그려넣은 원앙 한 쌍을 선물했습니다.’는 기안84가 신혼부부 얼굴을 직접 그려 넣은 원앙 한 쌍을 선물했다는 내용을 전달한다."
+          },
+          {
+            "id": "optional-5",
+            "category": "선택",
+            "text": "지예은은 기안84에게 실물 청첩장을 건넴",
+            "sourceQuote": "지예은은 바로 실물 청첩장을 전달했다.",
+            "rationale": "방송에서 두 사람이 만난 계기를 보여준다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "지예은이 기안84에게 실물 청첩장을 건넸다는 내용이 빠졌다."
+          },
+          {
+            "id": "optional-6",
+            "category": "선택",
+            "text": "지예은과 바타는 교회 친구에서 연인으로 발전한 것으로 알려짐",
+            "sourceQuote": "교회 친구로 지내다 연인으로 발전한 것으로 알려졌다.",
+            "rationale": "결혼을 앞둔 두 사람의 관계를 설명하는 배경이다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "지예은과 바타가 교회 친구에서 연인으로 발전한 것으로 알려졌다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "start": "2026-12-13T04:44:47.754Z",
+      "finishedAt": "2026-12-13T04:45:05.645Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "예능에서 전해진 결혼식 참석 예정 여부와 청첩장을 주고받은 장면을 사실 중심으로 전한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "BTS 진, 지예은·바타 결혼식 불참 예정",
+                "sourceQuote": "배우 지예은, 안무가 바타 결혼식에 BTS 진은 불참 예정이었다.",
+                "rationale": "제목과 첫 문장이 앞세운 소식으로, 본문에서도 두 사람의 대화로 진의 참석 여부를 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "진의 불참 예정은 방송에서 기안84가 전한 말",
+                "sourceQuote": "기안84가 \"석진이는 못 온다더라. 콘서트 간다고\"라고 하자",
+                "rationale": "전달 경위를 생략하면 진이 직접 불참을 발표했거나 결혼식 당일 불참이 확인된 것으로 받아들일 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "지예은·바타의 결혼식 예정일은 12월 12일",
+                "sourceQuote": "지예은은 12월 12일 안무가 겸 댄서 바타와 결혼식을 올린다.",
+                "rationale": "결혼식 일정을 구체화하는 정보다."
+              },
+              {
+                "id": "optional-2",
+                "category": "선택",
+                "text": "기안84는 결혼식 참석 의사를 밝힘",
+                "sourceQuote": "기안84는 참석 의사를 밝히면서도 씁쓸함을 감추지 못했다.",
+                "rationale": "같은 결혼식에 초대받은 다른 인물의 참석 계획이다."
+              },
+              {
+                "id": "optional-3",
+                "category": "선택",
+                "text": "기안84는 지예은의 결혼 소식에 자기 나이를 실감함",
+                "sourceQuote": "내 나이가 뭔가 확 느껴지더라.",
+                "rationale": "청첩장을 받는 장면에서 기안84가 보인 씁쓸한 반응을 설명한다."
+              },
+              {
+                "id": "optional-4",
+                "category": "선택",
+                "text": "기안84는 신혼부부 얼굴을 직접 그려 넣은 원앙 한 쌍을 선물함",
+                "sourceQuote": "기안84가 손수 신혼 부부 얼굴을 그려넣은 원앙 한 쌍이 등장하자",
+                "rationale": "결혼을 앞둔 지예은과 기안84의 만남을 보여주는 장면이다."
+              },
+              {
+                "id": "optional-5",
+                "category": "선택",
+                "text": "지예은은 기안84에게 실물 청첩장을 건넴",
+                "sourceQuote": "지예은은 바로 실물 청첩장을 전달했다.",
+                "rationale": "방송에서 두 사람이 만난 계기를 보여준다."
+              },
+              {
+                "id": "optional-6",
+                "category": "선택",
+                "text": "지예은과 바타는 교회 친구에서 연인으로 발전한 것으로 알려짐",
+                "sourceQuote": "교회 친구로 지내다 연인으로 발전한 것으로 알려졌다.",
+                "rationale": "결혼을 앞둔 두 사람의 관계를 설명하는 배경이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 진의 불참 예정은 방송에서 기안84가 전한 말",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "BTS 진, 지예은·바타 결혼식 불참 예정",
+            "sourceQuote": "배우 지예은, 안무가 바타 결혼식에 BTS 진은 불참 예정이었다.",
+            "rationale": "제목과 첫 문장이 앞세운 소식으로, 본문에서도 두 사람의 대화로 진의 참석 여부를 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "BTS 진은 콘서트 일정으로 지예은과 바타의 결혼식에 불참할 예정이었죠.",
+            "reason": "‘BTS 진은 콘서트 일정으로 지예은과 바타의 결혼식에 불참할 예정이었죠.’는 BTS 진이 지예은과 바타의 결혼식에 불참할 예정이었다는 뜻을 전달한다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "진의 불참 예정은 방송에서 기안84가 전한 말",
+            "sourceQuote": "기안84가 \"석진이는 못 온다더라. 콘서트 간다고\"라고 하자",
+            "rationale": "전달 경위를 생략하면 진이 직접 불참을 발표했거나 결혼식 당일 불참이 확인된 것으로 받아들일 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "BTS 진은 콘서트 일정으로 지예은과 바타의 결혼식에 불참할 예정이었죠.",
+            "reason": "‘BTS 진은 콘서트 일정으로 지예은과 바타의 결혼식에 불참할 예정이었죠.’는 진의 불참 예정을 서술자의 설명으로 제시해 방송에서 기안84가 전한 말이라는 귀속이 사라졌다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "지예은·바타의 결혼식 예정일은 12월 12일",
+            "sourceQuote": "지예은은 12월 12일 안무가 겸 댄서 바타와 결혼식을 올린다.",
+            "rationale": "결혼식 일정을 구체화하는 정보다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "지예은과 바타의 결혼식 예정일이 12월 12일이라는 정보가 빠졌다."
+          },
+          {
+            "id": "optional-2",
+            "category": "선택",
+            "text": "기안84는 결혼식 참석 의사를 밝힘",
+            "sourceQuote": "기안84는 참석 의사를 밝히면서도 씁쓸함을 감추지 못했다.",
+            "rationale": "같은 결혼식에 초대받은 다른 인물의 참석 계획이다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "기안84는 참석 의사를 밝히면서도 동생의 결혼에 나이를 실감했대요.",
+            "reason": "‘기안84는 참석 의사를 밝히면서도 동생의 결혼에 나이를 실감했대요.’는 기안84가 앞서 언급된 결혼식에 참석할 뜻을 밝혔다고 전한다."
+          },
+          {
+            "id": "optional-3",
+            "category": "선택",
+            "text": "기안84는 지예은의 결혼 소식에 자기 나이를 실감함",
+            "sourceQuote": "내 나이가 뭔가 확 느껴지더라.",
+            "rationale": "청첩장을 받는 장면에서 기안84가 보인 씁쓸한 반응을 설명한다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "기안84는 참석 의사를 밝히면서도 동생의 결혼에 나이를 실감했대요.",
+            "reason": "‘기안84는 참석 의사를 밝히면서도 동생의 결혼에 나이를 실감했대요.’의 동생은 앞서 소개된 결혼식 맥락에서 지예은을 가리키며 기안84가 자신의 나이를 실감했다는 의미가 전달된다."
+          },
+          {
+            "id": "optional-4",
+            "category": "선택",
+            "text": "기안84는 신혼부부 얼굴을 직접 그려 넣은 원앙 한 쌍을 선물함",
+            "sourceQuote": "기안84가 손수 신혼 부부 얼굴을 그려넣은 원앙 한 쌍이 등장하자",
+            "rationale": "결혼을 앞둔 지예은과 기안84의 만남을 보여주는 장면이다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "기안84는 신혼 부부 얼굴을 손수 그려넣은 원앙 한 쌍을 선물했습니다.",
+            "reason": "‘기안84는 신혼 부부 얼굴을 손수 그려넣은 원앙 한 쌍을 선물했습니다.’는 기안84가 신혼부부의 얼굴을 직접 그려 넣은 원앙 한 쌍을 선물했다고 전한다."
+          },
+          {
+            "id": "optional-5",
+            "category": "선택",
+            "text": "지예은은 기안84에게 실물 청첩장을 건넴",
+            "sourceQuote": "지예은은 바로 실물 청첩장을 전달했다.",
+            "rationale": "방송에서 두 사람이 만난 계기를 보여준다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "지예은이 기안84에게 실물 청첩장을 건넸다는 내용이 빠졌다."
+          },
+          {
+            "id": "optional-6",
+            "category": "선택",
+            "text": "지예은과 바타는 교회 친구에서 연인으로 발전한 것으로 알려짐",
+            "sourceQuote": "교회 친구로 지내다 연인으로 발전한 것으로 알려졌다.",
+            "rationale": "결혼을 앞둔 두 사람의 관계를 설명하는 배경이다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "지예은과 바타가 교회 친구로 지내다 연인으로 발전한 것으로 알려졌다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "start": "2026-12-13T04:45:05.646Z",
+      "finishedAt": "2026-12-13T04:45:22.646Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "예능에서 전해진 결혼식 참석 예정 여부와 청첩장을 주고받은 장면을 사실 중심으로 전한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "BTS 진, 지예은·바타 결혼식 불참 예정",
+                "sourceQuote": "배우 지예은, 안무가 바타 결혼식에 BTS 진은 불참 예정이었다.",
+                "rationale": "제목과 첫 문장이 앞세운 소식으로, 본문에서도 두 사람의 대화로 진의 참석 여부를 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "진의 불참 예정은 방송에서 기안84가 전한 말",
+                "sourceQuote": "기안84가 \"석진이는 못 온다더라. 콘서트 간다고\"라고 하자",
+                "rationale": "전달 경위를 생략하면 진이 직접 불참을 발표했거나 결혼식 당일 불참이 확인된 것으로 받아들일 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "지예은·바타의 결혼식 예정일은 12월 12일",
+                "sourceQuote": "지예은은 12월 12일 안무가 겸 댄서 바타와 결혼식을 올린다.",
+                "rationale": "결혼식 일정을 구체화하는 정보다."
+              },
+              {
+                "id": "optional-2",
+                "category": "선택",
+                "text": "기안84는 결혼식 참석 의사를 밝힘",
+                "sourceQuote": "기안84는 참석 의사를 밝히면서도 씁쓸함을 감추지 못했다.",
+                "rationale": "같은 결혼식에 초대받은 다른 인물의 참석 계획이다."
+              },
+              {
+                "id": "optional-3",
+                "category": "선택",
+                "text": "기안84는 지예은의 결혼 소식에 자기 나이를 실감함",
+                "sourceQuote": "내 나이가 뭔가 확 느껴지더라.",
+                "rationale": "청첩장을 받는 장면에서 기안84가 보인 씁쓸한 반응을 설명한다."
+              },
+              {
+                "id": "optional-4",
+                "category": "선택",
+                "text": "기안84는 신혼부부 얼굴을 직접 그려 넣은 원앙 한 쌍을 선물함",
+                "sourceQuote": "기안84가 손수 신혼 부부 얼굴을 그려넣은 원앙 한 쌍이 등장하자",
+                "rationale": "결혼을 앞둔 지예은과 기안84의 만남을 보여주는 장면이다."
+              },
+              {
+                "id": "optional-5",
+                "category": "선택",
+                "text": "지예은은 기안84에게 실물 청첩장을 건넴",
+                "sourceQuote": "지예은은 바로 실물 청첩장을 전달했다.",
+                "rationale": "방송에서 두 사람이 만난 계기를 보여준다."
+              },
+              {
+                "id": "optional-6",
+                "category": "선택",
+                "text": "지예은과 바타는 교회 친구에서 연인으로 발전한 것으로 알려짐",
+                "sourceQuote": "교회 친구로 지내다 연인으로 발전한 것으로 알려졌다.",
+                "rationale": "결혼을 앞둔 두 사람의 관계를 설명하는 배경이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 진의 불참 예정은 방송에서 기안84가 전한 말",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "BTS 진, 지예은·바타 결혼식 불참 예정",
+            "sourceQuote": "배우 지예은, 안무가 바타 결혼식에 BTS 진은 불참 예정이었다.",
+            "rationale": "제목과 첫 문장이 앞세운 소식으로, 본문에서도 두 사람의 대화로 진의 참석 여부를 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "BTS 진은 콘서트 일정으로 지예은과 바타의 결혼식에 불참할 예정이었죠.",
+            "reason": "‘BTS 진은 콘서트 일정으로 지예은과 바타의 결혼식에 불참할 예정이었죠.’는 BTS 진이 지예은과 바타의 결혼식에 불참할 예정이었다는 내용을 전달한다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "진의 불참 예정은 방송에서 기안84가 전한 말",
+            "sourceQuote": "기안84가 \"석진이는 못 온다더라. 콘서트 간다고\"라고 하자",
+            "rationale": "전달 경위를 생략하면 진이 직접 불참을 발표했거나 결혼식 당일 불참이 확인된 것으로 받아들일 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "BTS 진은 콘서트 일정으로 지예은과 바타의 결혼식에 불참할 예정이었죠.",
+            "reason": "‘BTS 진은 콘서트 일정으로 지예은과 바타의 결혼식에 불참할 예정이었죠.’는 방송에서 기안84가 전한 말이라는 출처를 빼고 진의 불참 예정과 그 이유를 직접 서술한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "지예은·바타의 결혼식 예정일은 12월 12일",
+            "sourceQuote": "지예은은 12월 12일 안무가 겸 댄서 바타와 결혼식을 올린다.",
+            "rationale": "결혼식 일정을 구체화하는 정보다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "지예은과 바타의 결혼식 예정일이 12월 12일이라는 내용이 빠졌다."
+          },
+          {
+            "id": "optional-2",
+            "category": "선택",
+            "text": "기안84는 결혼식 참석 의사를 밝힘",
+            "sourceQuote": "기안84는 참석 의사를 밝히면서도 씁쓸함을 감추지 못했다.",
+            "rationale": "같은 결혼식에 초대받은 다른 인물의 참석 계획이다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "기안84는 참석 의사를 밝히면서도",
+            "reason": "‘기안84는 참석 의사를 밝히면서도’는 기안84가 앞서 언급된 지예은과 바타의 결혼식에 참석하겠다는 뜻을 밝혔다고 전한다."
+          },
+          {
+            "id": "optional-3",
+            "category": "선택",
+            "text": "기안84는 지예은의 결혼 소식에 자기 나이를 실감함",
+            "sourceQuote": "내 나이가 뭔가 확 느껴지더라.",
+            "rationale": "청첩장을 받는 장면에서 기안84가 보인 씁쓸한 반응을 설명한다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "기안84는 참석 의사를 밝히면서도 동생의 결혼에 나이를 실감했대요.",
+            "reason": "‘기안84는 참석 의사를 밝히면서도 동생의 결혼에 나이를 실감했대요.’는 결혼 당사자를 동생으로만 지칭해 나이를 실감하게 한 결혼 소식의 주인공이 지예은인지 바타인지 모호하게 만든다."
+          },
+          {
+            "id": "optional-4",
+            "category": "선택",
+            "text": "기안84는 신혼부부 얼굴을 직접 그려 넣은 원앙 한 쌍을 선물함",
+            "sourceQuote": "기안84가 손수 신혼 부부 얼굴을 그려넣은 원앙 한 쌍이 등장하자",
+            "rationale": "결혼을 앞둔 지예은과 기안84의 만남을 보여주는 장면이다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "기안84는 신혼 부부 얼굴을 손수 그려넣은 원앙 한 쌍을 선물했습니다.",
+            "reason": "‘기안84는 신혼 부부 얼굴을 손수 그려넣은 원앙 한 쌍을 선물했습니다.’는 기안84가 신혼부부의 얼굴을 직접 그려 넣은 원앙 한 쌍을 선물했다는 내용을 전달한다."
+          },
+          {
+            "id": "optional-5",
+            "category": "선택",
+            "text": "지예은은 기안84에게 실물 청첩장을 건넴",
+            "sourceQuote": "지예은은 바로 실물 청첩장을 전달했다.",
+            "rationale": "방송에서 두 사람이 만난 계기를 보여준다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "지예은이 기안84에게 실물 청첩장을 건넸다는 내용이 빠졌다."
+          },
+          {
+            "id": "optional-6",
+            "category": "선택",
+            "text": "지예은과 바타는 교회 친구에서 연인으로 발전한 것으로 알려짐",
+            "sourceQuote": "교회 친구로 지내다 연인으로 발전한 것으로 알려졌다.",
+            "rationale": "결혼을 앞둔 두 사람의 관계를 설명하는 배경이다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "지예은과 바타가 교회 친구에서 연인으로 발전한 것으로 알려졌다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

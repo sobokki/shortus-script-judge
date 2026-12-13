@@ -1,0 +1,138 @@
+{
+  "existing": {
+    "v5": {
+      "negative": 51,
+      "caught": 51,
+      "positive": 48,
+      "passed": 18,
+      "falsePass": 0,
+      "falseFail": 30,
+      "review": 0,
+      "invalid": 0,
+      "consistent": 33,
+      "cases": 33,
+      "allCaught": 17,
+      "allPassed": 6,
+      "negativeCases": 17,
+      "positiveCases": 16
+    },
+    "v6": {
+      "negative": 51,
+      "caught": 51,
+      "positive": 48,
+      "passed": 20,
+      "falsePass": 0,
+      "falseFail": 28,
+      "review": 0,
+      "invalid": 0,
+      "consistent": 32,
+      "cases": 33,
+      "allCaught": 17,
+      "allPassed": 6,
+      "negativeCases": 17,
+      "positiveCases": 16
+    }
+  },
+  "trigger": {
+    "v5": {
+      "negative": 15,
+      "caught": 15,
+      "positive": 18,
+      "passed": 3,
+      "falsePass": 0,
+      "falseFail": 15,
+      "review": 0,
+      "invalid": 0,
+      "consistent": 11,
+      "cases": 11,
+      "allCaught": 5,
+      "allPassed": 1,
+      "negativeCases": 5,
+      "positiveCases": 6
+    },
+    "v6": {
+      "negative": 15,
+      "caught": 15,
+      "positive": 18,
+      "passed": 3,
+      "falsePass": 0,
+      "falseFail": 15,
+      "review": 0,
+      "invalid": 0,
+      "consistent": 11,
+      "cases": 11,
+      "allCaught": 5,
+      "allPassed": 1,
+      "negativeCases": 5,
+      "positiveCases": 6
+    }
+  },
+  "remaining": {
+    "v5": {
+      "negative": 36,
+      "caught": 36,
+      "positive": 30,
+      "passed": 15,
+      "falsePass": 0,
+      "falseFail": 15,
+      "review": 0,
+      "invalid": 0,
+      "consistent": 22,
+      "cases": 22,
+      "allCaught": 12,
+      "allPassed": 5,
+      "negativeCases": 12,
+      "positiveCases": 10
+    },
+    "v6": {
+      "negative": 36,
+      "caught": 36,
+      "positive": 30,
+      "passed": 17,
+      "falsePass": 0,
+      "falseFail": 13,
+      "review": 0,
+      "invalid": 0,
+      "consistent": 21,
+      "cases": 22,
+      "allCaught": 12,
+      "allPassed": 5,
+      "negativeCases": 12,
+      "positiveCases": 10
+    }
+  },
+  "quasi": {
+    "v5": {
+      "negative": 3,
+      "caught": 3,
+      "positive": 3,
+      "passed": 0,
+      "falsePass": 0,
+      "falseFail": 3,
+      "review": 0,
+      "invalid": 0,
+      "consistent": 2,
+      "cases": 2,
+      "allCaught": 1,
+      "allPassed": 0,
+      "negativeCases": 1,
+      "positiveCases": 1
+    },
+    "v6": {
+      "negative": 3,
+      "caught": 3,
+      "positive": 3,
+      "passed": 3,
+      "falsePass": 0,
+      "falseFail": 0,
+      "review": 0,
+      "invalid": 0,
+      "consistent": 2,
+      "cases": 2,
+      "allCaught": 1,
+      "allPassed": 1,
+      "negativeCases": 1,
+      "positiveCases": 1
+    }
+  }
+}

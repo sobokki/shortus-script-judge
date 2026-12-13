@@ -1,0 +1,58 @@
+{
+  "id": "gas-station-control",
+  "round": 1,
+  "startedAt": "2026-12-13T05:06:21.556Z",
+  "finishedAt": "2026-12-13T05:08:14.969Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "충족",
+        "reason": "원문의 ‘B씨는 칼부림을 모두 피한 뒤 주먹으로 상대 얼굴을 가격했다. A씨는 바로 쓰러졌다.’와 대본의 ‘60대가 흉기를 피한 뒤 상대를 맨손으로 제압했죠.’는 60대가 흉기 공격을 피한 뒤 맨손으로 상대를 쓰러뜨렸다는 같은 결과를 전달하며, 인명피해가 없었다는 점과 소방 철수, 살인미수 혐의로 체포해 동기를 조사 중이라는 내용도 유지했다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "status": null,
+        "reason": "Codex CLI 응답을 확인할 수 없어요. 터미널에서 codex login status와 사용 가능 여부를 확인해 주세요."
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘60대가 흉기를 피한 뒤 상대를 맨손으로 제압했죠.’에서 상대는 앞서 흉기를 휘두른 50대로 자연스럽게 연결돼 누가 흉기를 피하고 누구를 제압했는지 이해할 수 있다.",
+        "suggestion": {
+          "before": "상대를 맨손으로 제압했죠.",
+          "after": "50대를 맨손으로 제압했죠.",
+          "why": "60대가 제압한 사람이 앞서 흉기를 휘두른 50대라는 점이 바로 드러난다."
+        }
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 23.2,
+      "relation": "짧음",
+      "differenceSeconds": 6.8,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "핵심 전달"
+      ],
+      "warnings": [
+        "분량 6.8초 짧음"
+      ]
+    }
+  }
+}

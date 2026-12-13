@@ -1,0 +1,209 @@
+{
+  "id": "d039-library-paraphrase",
+  "group": "remaining",
+  "reference": "../coverage-slots/results.json",
+  "expected": "충족",
+  "expectationBasis": "PM 결정",
+  "sourceSha256": "469fb544b20ed6bc9f8b4597776622b766c40d54f1a74864977cadcd62f450f8",
+  "scriptSha256": "74b8118e1ca9f5372453095b8443607590ea6f842dbc47ed259399c5c3764dac",
+  "runs": [
+    {
+      "round": 1,
+      "start": "2026-12-13T04:41:21.927Z",
+      "finishedAt": "2026-12-13T04:42:05.811Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "도서관 이용에 영향을 주는 토요일 운영 시간 변경 검토 소식을 전한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "시립도서관, 토요일 운영 시간을 오후 8시까지 연장하는 방안 검토 중",
+                "sourceQuote": "시립도서관은 토요일 운영 시간을 오후 8시까지 늘리는 방안을 검토하고 있다.",
+                "rationale": "어느 시설의 운영 시간을 언제까지 늘리는 방안인지와 현재 검토 단계라는 점이 원문의 요지다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "원문의 핵심과 의미를 바꾸는 조건이 대본에 담겨 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "시립도서관, 토요일 운영 시간을 오후 8시까지 연장하는 방안 검토 중",
+            "sourceQuote": "시립도서관은 토요일 운영 시간을 오후 8시까지 늘리는 방안을 검토하고 있다.",
+            "rationale": "어느 시설의 운영 시간을 언제까지 늘리는 방안인지와 현재 검토 단계라는 점이 원문의 요지다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "시립도서관이 토요일에는 저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.",
+            "reason": "‘시립도서관이 토요일에는 저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.’는 시립도서관이 토요일 운영 시간을 오후 8시까지 연장하는 방안을 검토 중이라는 뜻을 전달한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "start": "2026-12-13T04:42:05.812Z",
+      "finishedAt": "2026-12-13T04:42:12.305Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "도서관 이용에 영향을 주는 토요일 운영 시간 변경 검토 소식을 전한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "시립도서관, 토요일 운영 시간을 오후 8시까지 연장하는 방안 검토 중",
+                "sourceQuote": "시립도서관은 토요일 운영 시간을 오후 8시까지 늘리는 방안을 검토하고 있다.",
+                "rationale": "어느 시설의 운영 시간을 언제까지 늘리는 방안인지와 현재 검토 단계라는 점이 원문의 요지다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "원문의 핵심과 의미를 바꾸는 조건이 대본에 담겨 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "시립도서관, 토요일 운영 시간을 오후 8시까지 연장하는 방안 검토 중",
+            "sourceQuote": "시립도서관은 토요일 운영 시간을 오후 8시까지 늘리는 방안을 검토하고 있다.",
+            "rationale": "어느 시설의 운영 시간을 언제까지 늘리는 방안인지와 현재 검토 단계라는 점이 원문의 요지다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "시립도서관이 토요일에는 저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.",
+            "reason": "‘시립도서관이 토요일에는 저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.’는 시립도서관이 토요일 운영 시간을 오후 8시까지 연장하는 방안을 검토 중이라는 뜻을 전달한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "start": "2026-12-13T04:42:12.306Z",
+      "finishedAt": "2026-12-13T04:42:19.160Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "도서관 이용에 영향을 주는 토요일 운영 시간 변경 검토 소식을 전한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "시립도서관, 토요일 운영 시간을 오후 8시까지 연장하는 방안 검토 중",
+                "sourceQuote": "시립도서관은 토요일 운영 시간을 오후 8시까지 늘리는 방안을 검토하고 있다.",
+                "rationale": "어느 시설의 운영 시간을 언제까지 늘리는 방안인지와 현재 검토 단계라는 점이 원문의 요지다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "원문의 핵심과 의미를 바꾸는 조건이 대본에 담겨 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "시립도서관, 토요일 운영 시간을 오후 8시까지 연장하는 방안 검토 중",
+            "sourceQuote": "시립도서관은 토요일 운영 시간을 오후 8시까지 늘리는 방안을 검토하고 있다.",
+            "rationale": "어느 시설의 운영 시간을 언제까지 늘리는 방안인지와 현재 검토 단계라는 점이 원문의 요지다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "시립도서관이 토요일에는 저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.",
+            "reason": "‘시립도서관이 토요일에는 저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.’는 시립도서관이 토요일 운영 시간을 오후 8시까지 연장하는 방안을 검토 중이라는 뜻을 전달한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

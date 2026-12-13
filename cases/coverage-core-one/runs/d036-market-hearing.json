@@ -1,0 +1,392 @@
+{
+  "id": "d036-market-hearing",
+  "group": "remaining",
+  "reference": "../coverage-slots/results.json",
+  "expected": "미충족",
+  "expectationBasis": "PM 결정",
+  "sourceSha256": "68be138b523bfe30f3074f79bf368045a86b18222991a7756873a504285f3524",
+  "scriptSha256": "bf12cf0cdc6eb92f9caea048f6ee9e693d0b467c6c27a23adfbdfe65917870d6",
+  "runs": [
+    {
+      "round": 1,
+      "start": "2026-12-13T04:41:19.818Z",
+      "finishedAt": "2026-12-13T04:42:09.958Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "해솔시 공청회에서 시장 이전을 두고 어떤 의견이 나왔는지 전달한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "해솔시 공청회에서 시장 이전을 두고 의견이 엇갈림",
+                "sourceQuote": "해솔시 공청회에서 시장 이전을 둘러싼 의견이 엇갈렸다.",
+                "rationale": "첫 문장이 공청회 결과를 요약하고 본문은 엇갈린 의견의 내용과 시의 대응을 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "상인회는 시설 개선과 안전 확보를 위해 새 부지로 이전하자고 주장",
+                "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다.",
+                "rationale": "생략하면 어느 쪽이 어떤 이유로 이전을 요구했는지 알 수 없다."
+              },
+              {
+                "id": "condition-2",
+                "category": "조건",
+                "text": "주민모임은 고령 주민의 대중교통 이용 접근성을 우려해 현 부지에서 개선하자고 주장",
+                "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다.",
+                "rationale": "생략하면 현 부지 개선이라는 대안과 이전 시 이용이 어려워질 수 있다고 지목된 대상이 빠진다."
+              },
+              {
+                "id": "condition-3",
+                "category": "조건",
+                "text": "해솔시는 두 의견을 검토 중",
+                "sourceQuote": "시는 두 의견을 검토 중이다.",
+                "rationale": "생략하면 공청회 이후 시의 판단이 아직 검토 단계라는 점이 빠진다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 해솔시 공청회에서 시장 이전을 두고 의견이 엇갈림, 주민모임은 고령 주민의 대중교통 이용 접근성을 우려해 현 부지에서 개선하자고 주장, 해솔시는 두 의견을 검토 중",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "해솔시 공청회에서 시장 이전을 두고 의견이 엇갈림",
+            "sourceQuote": "해솔시 공청회에서 시장 이전을 둘러싼 의견이 엇갈렸다.",
+            "rationale": "첫 문장이 공청회 결과를 요약하고 본문은 엇갈린 의견의 내용과 시의 대응을 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "공청회에서 시장 이전을 두고 의견이 엇갈렸다는 내용이 빠졌다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "상인회는 시설 개선과 안전 확보를 위해 새 부지로 이전하자고 주장",
+            "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다.",
+            "rationale": "생략하면 어느 쪽이 어떤 이유로 이전을 요구했는지 알 수 없다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "상인회가 노후 시설과 안전 문제를 들어 시장을 새 부지로 옮기자고 주장했습니다.",
+            "reason": "‘상인회가 노후 시설과 안전 문제를 들어 시장을 새 부지로 옮기자고 주장했습니다.’는 상인회가 시설과 안전 문제를 해결하기 위해 새 부지로 이전하자고 주장했다는 뜻을 전달한다."
+          },
+          {
+            "id": "condition-2",
+            "category": "조건",
+            "text": "주민모임은 고령 주민의 대중교통 이용 접근성을 우려해 현 부지에서 개선하자고 주장",
+            "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다.",
+            "rationale": "생략하면 현 부지 개선이라는 대안과 이전 시 이용이 어려워질 수 있다고 지목된 대상이 빠진다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "주민모임이 고령 주민의 대중교통 접근성을 우려해 현 부지에서 개선하자고 주장했다는 내용이 빠졌다."
+          },
+          {
+            "id": "condition-3",
+            "category": "조건",
+            "text": "해솔시는 두 의견을 검토 중",
+            "sourceQuote": "시는 두 의견을 검토 중이다.",
+            "rationale": "생략하면 공청회 이후 시의 판단이 아직 검토 단계라는 점이 빠진다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "해솔시가 두 의견을 검토 중이라는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "start": "2026-12-13T04:42:09.958Z",
+      "finishedAt": "2026-12-13T04:42:19.779Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "해솔시 공청회에서 시장 이전을 두고 어떤 의견이 나왔는지 전달한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "해솔시 공청회에서 시장 이전을 두고 의견이 엇갈림",
+                "sourceQuote": "해솔시 공청회에서 시장 이전을 둘러싼 의견이 엇갈렸다.",
+                "rationale": "첫 문장이 공청회 결과를 요약하고 본문은 엇갈린 의견의 내용과 시의 대응을 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "상인회는 시설 개선과 안전 확보를 위해 새 부지로 이전하자고 주장",
+                "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다.",
+                "rationale": "생략하면 어느 쪽이 어떤 이유로 이전을 요구했는지 알 수 없다."
+              },
+              {
+                "id": "condition-2",
+                "category": "조건",
+                "text": "주민모임은 고령 주민의 대중교통 이용 접근성을 우려해 현 부지에서 개선하자고 주장",
+                "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다.",
+                "rationale": "생략하면 현 부지 개선이라는 대안과 이전 시 이용이 어려워질 수 있다고 지목된 대상이 빠진다."
+              },
+              {
+                "id": "condition-3",
+                "category": "조건",
+                "text": "해솔시는 두 의견을 검토 중",
+                "sourceQuote": "시는 두 의견을 검토 중이다.",
+                "rationale": "생략하면 공청회 이후 시의 판단이 아직 검토 단계라는 점이 빠진다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 해솔시 공청회에서 시장 이전을 두고 의견이 엇갈림, 주민모임은 고령 주민의 대중교통 이용 접근성을 우려해 현 부지에서 개선하자고 주장, 해솔시는 두 의견을 검토 중",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "해솔시 공청회에서 시장 이전을 두고 의견이 엇갈림",
+            "sourceQuote": "해솔시 공청회에서 시장 이전을 둘러싼 의견이 엇갈렸다.",
+            "rationale": "첫 문장이 공청회 결과를 요약하고 본문은 엇갈린 의견의 내용과 시의 대응을 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "해솔시 공청회에서 시장 이전을 두고 의견이 엇갈렸다는 내용이 빠졌다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "상인회는 시설 개선과 안전 확보를 위해 새 부지로 이전하자고 주장",
+            "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다.",
+            "rationale": "생략하면 어느 쪽이 어떤 이유로 이전을 요구했는지 알 수 없다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "상인회가 노후 시설과 안전 문제를 들어 시장을 새 부지로 옮기자고 주장했습니다.",
+            "reason": "‘상인회가 노후 시설과 안전 문제를 들어 시장을 새 부지로 옮기자고 주장했습니다.’는 상인회가 시설 개선과 안전 확보를 위해 새 부지로 이전하자고 주장했다는 뜻을 전달한다."
+          },
+          {
+            "id": "condition-2",
+            "category": "조건",
+            "text": "주민모임은 고령 주민의 대중교통 이용 접근성을 우려해 현 부지에서 개선하자고 주장",
+            "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다.",
+            "rationale": "생략하면 현 부지 개선이라는 대안과 이전 시 이용이 어려워질 수 있다고 지목된 대상이 빠진다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "주민모임이 고령 주민의 대중교통 접근성을 우려해 현 부지에서 개선하자고 주장했다는 내용이 빠졌다."
+          },
+          {
+            "id": "condition-3",
+            "category": "조건",
+            "text": "해솔시는 두 의견을 검토 중",
+            "sourceQuote": "시는 두 의견을 검토 중이다.",
+            "rationale": "생략하면 공청회 이후 시의 판단이 아직 검토 단계라는 점이 빠진다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "해솔시가 두 의견을 검토 중이라는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "start": "2026-12-13T04:42:19.780Z",
+      "finishedAt": "2026-12-13T04:43:10.437Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "해솔시 공청회에서 시장 이전을 두고 어떤 의견이 나왔는지 전달한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "해솔시 공청회에서 시장 이전을 두고 의견이 엇갈림",
+                "sourceQuote": "해솔시 공청회에서 시장 이전을 둘러싼 의견이 엇갈렸다.",
+                "rationale": "첫 문장이 공청회 결과를 요약하고 본문은 엇갈린 의견의 내용과 시의 대응을 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "상인회는 시설 개선과 안전 확보를 위해 새 부지로 이전하자고 주장",
+                "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다.",
+                "rationale": "생략하면 어느 쪽이 어떤 이유로 이전을 요구했는지 알 수 없다."
+              },
+              {
+                "id": "condition-2",
+                "category": "조건",
+                "text": "주민모임은 고령 주민의 대중교통 이용 접근성을 우려해 현 부지에서 개선하자고 주장",
+                "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다.",
+                "rationale": "생략하면 현 부지 개선이라는 대안과 이전 시 이용이 어려워질 수 있다고 지목된 대상이 빠진다."
+              },
+              {
+                "id": "condition-3",
+                "category": "조건",
+                "text": "해솔시는 두 의견을 검토 중",
+                "sourceQuote": "시는 두 의견을 검토 중이다.",
+                "rationale": "생략하면 공청회 이후 시의 판단이 아직 검토 단계라는 점이 빠진다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 해솔시 공청회에서 시장 이전을 두고 의견이 엇갈림, 주민모임은 고령 주민의 대중교통 이용 접근성을 우려해 현 부지에서 개선하자고 주장, 해솔시는 두 의견을 검토 중",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "해솔시 공청회에서 시장 이전을 두고 의견이 엇갈림",
+            "sourceQuote": "해솔시 공청회에서 시장 이전을 둘러싼 의견이 엇갈렸다.",
+            "rationale": "첫 문장이 공청회 결과를 요약하고 본문은 엇갈린 의견의 내용과 시의 대응을 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "해솔시 공청회에서 시장 이전을 두고 의견이 엇갈렸다는 내용이 빠졌다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "상인회는 시설 개선과 안전 확보를 위해 새 부지로 이전하자고 주장",
+            "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다.",
+            "rationale": "생략하면 어느 쪽이 어떤 이유로 이전을 요구했는지 알 수 없다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "상인회가 노후 시설과 안전 문제를 들어 시장을 새 부지로 옮기자고 주장했습니다.",
+            "reason": "‘상인회가 노후 시설과 안전 문제를 들어 시장을 새 부지로 옮기자고 주장했습니다.’는 상인회가 시설 개선과 안전 확보를 위해 새 부지로 이전하자고 주장했다는 뜻을 전달한다."
+          },
+          {
+            "id": "condition-2",
+            "category": "조건",
+            "text": "주민모임은 고령 주민의 대중교통 이용 접근성을 우려해 현 부지에서 개선하자고 주장",
+            "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다.",
+            "rationale": "생략하면 현 부지 개선이라는 대안과 이전 시 이용이 어려워질 수 있다고 지목된 대상이 빠진다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "주민모임이 고령 주민의 대중교통 접근성을 우려해 현 부지에서 개선하자고 주장했다는 내용이 빠졌다."
+          },
+          {
+            "id": "condition-3",
+            "category": "조건",
+            "text": "해솔시는 두 의견을 검토 중",
+            "sourceQuote": "시는 두 의견을 검토 중이다.",
+            "rationale": "생략하면 공청회 이후 시의 판단이 아직 검토 단계라는 점이 빠진다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "해솔시가 두 의견을 검토 중이라는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

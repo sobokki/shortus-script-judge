@@ -1,0 +1,825 @@
+{
+  "startedAt": "2026-12-12T05:58:41.527Z",
+  "fixtureSha256": "0086c08555da7143f51ed889a1e00e9b9ce9b13289406a153c72f7c7dfe107dd",
+  "slotReferenceSha256": "cb8f0c525c377e4309a626400153b04fec49da944e379254b803bcbaee60522e",
+  "evaluateSha256": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+  "coverageSha256": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+  "slotsEngineSha256": "801a206483c7433ce6f55933c1056620e6d2b6e85ac85bc14765ef3d49c2291c",
+  "configSha256": "a47dada76e9102966a661ff611792bd929a3fb6eacb528dda5e2cee0bdbadbb4",
+  "articleModuleSha256": "4a6fb5be6c13c774a20868ea653b4e44dba721fb5c08ab7eeb195546893a2f93",
+  "backend": "production evaluateCoverage / 기본 Codex CLI",
+  "cliVersion": "codex-cli 0.174.0",
+  "actualModelVersion": null,
+  "cachePlan": "고유 원문에서 새 유형·슬롯 목록을 1회 만들고 같은 목록으로 대본별 3회 평가",
+  "holdoutCaseCount": 0,
+  "sources": [
+    {
+      "source": "새 요금은 아래 표를 확인하세요.",
+      "sourceSha256": "4b55dfb9f682b585e29f5d515755df5126c859042982ca3793f7ec1609707bb1",
+      "lists": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:58:41.544Z",
+          "finishedAt": "2026-12-12T05:58:52.088Z",
+          "flattenedAnswers": [],
+          "cacheRecord": {
+            "promptVersion": "5",
+            "sourceSha256": "4b55dfb9f682b585e29f5d515755df5126c859042982ca3793f7ec1609707bb1",
+            "generatedAt": "2026-12-12T05:58:52.086Z",
+            "filled": {
+              "genre": "notice",
+              "genreReason": "새 요금을 확인할 곳을 안내해 독자의 이용 판단을 돕는 문장이다.",
+              "slots": [
+                {
+                  "id": "change",
+                  "state": "원문 근거 부족",
+                  "reason": "새 요금이 있다는 점은 알 수 있지만 안내된 표가 제공되지 않아 구체적인 요금을 확인할 수 없다.",
+                  "answers": []
+                },
+                {
+                  "id": "audience",
+                  "state": "해당 없음",
+                  "reason": "새 요금이 적용되는 대상이나 서비스의 범위를 제한하는 내용이 없다.",
+                  "answers": []
+                },
+                {
+                  "id": "terms",
+                  "state": "해당 없음",
+                  "reason": "요금 적용 시점이나 이용에 필요한 절차와 조건이 제시되지 않았다.",
+                  "answers": []
+                },
+                {
+                  "id": "unchanged",
+                  "state": "해당 없음",
+                  "reason": "기존 요금이 유지되는 대상을 구분하는 내용이 없다.",
+                  "answers": []
+                }
+              ]
+            }
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "source": "바람길 접이식 우산은 접으면 길이가 18cm이고 젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다. 가격 정보는 안내하지 않았다.",
+      "sourceSha256": "c3cc85ff278e34cc9b7a5468808335e096346625b45703e3eaeac01f336d0b12",
+      "lists": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:58:41.544Z",
+          "finishedAt": "2026-12-12T05:58:53.995Z",
+          "flattenedAnswers": [
+            {
+              "id": "identity-1",
+              "text": "바람길 접이식 우산을 소개한다.",
+              "sourceQuote": "바람길 접이식 우산은",
+              "rationale": "제품의 이름과 종류를 특정한다.",
+              "grade": "필수",
+              "slotId": "identity",
+              "question": "무엇을 소개하나?"
+            },
+            {
+              "id": "feature-1",
+              "text": "바람길 접이식 우산은 접으면 길이가 18cm다.",
+              "sourceQuote": "접으면 길이가 18cm이고",
+              "rationale": "접었을 때의 크기를 구체적인 수치로 보여 준다.",
+              "grade": "필수",
+              "slotId": "feature",
+              "question": "핵심 기능이나 차별점은 무엇인가?"
+            },
+            {
+              "id": "feature-2",
+              "text": "바람길 접이식 우산에는 젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+              "sourceQuote": "젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+              "rationale": "기본 구성품과 그 용도를 알려 준다.",
+              "grade": "필수",
+              "slotId": "feature",
+              "question": "핵심 기능이나 차별점은 무엇인가?"
+            }
+          ],
+          "cacheRecord": {
+            "promptVersion": "5",
+            "sourceSha256": "c3cc85ff278e34cc9b7a5468808335e096346625b45703e3eaeac01f336d0b12",
+            "generatedAt": "2026-12-12T05:58:53.994Z",
+            "filled": {
+              "genre": "product",
+              "genreReason": "바람길 접이식 우산의 접었을 때 크기와 기본 구성품을 소개한다.",
+              "slots": [
+                {
+                  "id": "identity",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "바람길 접이식 우산을 소개한다.",
+                      "sourceQuote": "바람길 접이식 우산은",
+                      "rationale": "제품의 이름과 종류를 특정한다."
+                    }
+                  ]
+                },
+                {
+                  "id": "feature",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "바람길 접이식 우산은 접으면 길이가 18cm다.",
+                      "sourceQuote": "접으면 길이가 18cm이고",
+                      "rationale": "접었을 때의 크기를 구체적인 수치로 보여 준다."
+                    },
+                    {
+                      "text": "바람길 접이식 우산에는 젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+                      "sourceQuote": "젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+                      "rationale": "기본 구성품과 그 용도를 알려 준다."
+                    }
+                  ]
+                },
+                {
+                  "id": "audience",
+                  "state": "해당 없음",
+                  "reason": "제품의 쓰임이나 선택을 좌우하는 사용자 대상이나 사용 제한이 제시되지 않았다.",
+                  "answers": []
+                }
+              ]
+            }
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "source": "메모 앱은 새 버전부터 오프라인 편집을 지원한다. 동시에 월 구독료는 5천원에서 7천원으로 오른다. 새 기능과 요금 인상이 함께 적용된다.",
+      "sourceSha256": "ec9477d4abd6b5fbdeca2b5f1ce715c9c4bc8f6730813574676d30ddd377e9cf",
+      "lists": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:58:41.544Z",
+          "finishedAt": "2026-12-12T05:58:55.516Z",
+          "flattenedAnswers": [
+            {
+              "id": "change-1",
+              "text": "메모 앱에서 오프라인 편집을 할 수 있다.",
+              "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다.",
+              "rationale": "새로 이용할 수 있는 편집 방식이다.",
+              "grade": "필수",
+              "slotId": "change",
+              "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?"
+            },
+            {
+              "id": "change-2",
+              "text": "메모 앱의 월 구독료가 5천원에서 7천원으로 오른다.",
+              "sourceQuote": "동시에 월 구독료는 5천원에서 7천원으로 오른다.",
+              "rationale": "구독 여부를 판단하는 데 필요한 변경 전후 요금이다.",
+              "grade": "필수",
+              "slotId": "change",
+              "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?"
+            },
+            {
+              "id": "terms-1",
+              "text": "메모 앱의 새 버전부터 오프라인 편집과 월 구독료 인상이 함께 적용된다.",
+              "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다. 동시에 월 구독료는 5천원에서 7천원으로 오른다. 새 기능과 요금 인상이 함께 적용된다.",
+              "rationale": "두 변경 사항이 언제 적용되는지 알려 준다.",
+              "grade": "필수",
+              "slotId": "terms",
+              "question": "언제·어떤 조건에서 무엇을 해야 하나?"
+            }
+          ],
+          "cacheRecord": {
+            "promptVersion": "5",
+            "sourceSha256": "ec9477d4abd6b5fbdeca2b5f1ce715c9c4bc8f6730813574676d30ddd377e9cf",
+            "generatedAt": "2026-12-12T05:58:55.514Z",
+            "filled": {
+              "genre": "notice",
+              "genreReason": "새 버전에서 이용할 수 있는 편집 기능과 구독료 변경이 함께 적용된다는 점을 안내한다.",
+              "slots": [
+                {
+                  "id": "change",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "메모 앱에서 오프라인 편집을 할 수 있다.",
+                      "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다.",
+                      "rationale": "새로 이용할 수 있는 편집 방식이다."
+                    },
+                    {
+                      "text": "메모 앱의 월 구독료가 5천원에서 7천원으로 오른다.",
+                      "sourceQuote": "동시에 월 구독료는 5천원에서 7천원으로 오른다.",
+                      "rationale": "구독 여부를 판단하는 데 필요한 변경 전후 요금이다."
+                    }
+                  ]
+                },
+                {
+                  "id": "audience",
+                  "state": "해당 없음",
+                  "reason": "원문은 이용자나 서비스 범위에 따라 적용 여부가 달라진다고 밝히지 않는다.",
+                  "answers": []
+                },
+                {
+                  "id": "terms",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "메모 앱의 새 버전부터 오프라인 편집과 월 구독료 인상이 함께 적용된다.",
+                      "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다. 동시에 월 구독료는 5천원에서 7천원으로 오른다. 새 기능과 요금 인상이 함께 적용된다.",
+                      "rationale": "두 변경 사항이 언제 적용되는지 알려 준다."
+                    }
+                  ]
+                },
+                {
+                  "id": "unchanged",
+                  "state": "해당 없음",
+                  "reason": "원문에 기존 기능이나 요금이 유지되는 별도 대상이 제시되지 않는다.",
+                  "answers": []
+                }
+              ]
+            }
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "source": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다. 선제골은 전반 12분에 나왔다.",
+      "sourceSha256": "67574c9a6b2bbac4e51b517b7d442a80e8fa7f3992aa3bf55ebf083dddb24429",
+      "lists": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:58:41.544Z",
+          "finishedAt": "2026-12-12T05:58:53.694Z",
+          "flattenedAnswers": [
+            {
+              "id": "outcome-1",
+              "text": "한빛고가 결승전에서 누리고를 꺾고 창단 첫 우승을 했다.",
+              "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다.",
+              "rationale": "우승 팀과 결승 상대, 창단 첫 우승이라는 핵심 결과를 특정한다.",
+              "grade": "필수",
+              "slotId": "outcome",
+              "question": "무슨 사실이나 결과가 확인됐나?"
+            },
+            {
+              "id": "scope-1",
+              "text": "결승전에서 한빛고가 누리고에 2대 1로 이겼다.",
+              "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨",
+              "rationale": "최종 점수가 결승전의 승패를 구체화한다.",
+              "grade": "필수",
+              "slotId": "scope",
+              "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?"
+            }
+          ],
+          "cacheRecord": {
+            "promptVersion": "5",
+            "sourceSha256": "67574c9a6b2bbac4e51b517b7d442a80e8fa7f3992aa3bf55ebf083dddb24429",
+            "generatedAt": "2026-12-12T05:58:53.693Z",
+            "filled": {
+              "genre": "result",
+              "genreReason": "한빛고의 결승전 승리와 창단 첫 우승 결과를 전한다.",
+              "slots": [
+                {
+                  "id": "outcome",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "한빛고가 결승전에서 누리고를 꺾고 창단 첫 우승을 했다.",
+                      "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다.",
+                      "rationale": "우승 팀과 결승 상대, 창단 첫 우승이라는 핵심 결과를 특정한다."
+                    }
+                  ]
+                },
+                {
+                  "id": "scope",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "결승전에서 한빛고가 누리고에 2대 1로 이겼다.",
+                      "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨",
+                      "rationale": "최종 점수가 결승전의 승패를 구체화한다."
+                    }
+                  ]
+                },
+                {
+                  "id": "attribution",
+                  "state": "해당 없음",
+                  "reason": "원문은 별도의 발표나 확인 주체에 귀속하지 않고 경기 결과를 전한다.",
+                  "answers": []
+                }
+              ]
+            }
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "source": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다. 어느 요일에 적용할지는 아직 정하지 않았다.",
+      "sourceSha256": "f16fd2cebf700ca91506447799393bf255c23e5365f6bdfaf0bb684c9f3e8429",
+      "lists": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:58:41.544Z",
+          "finishedAt": "2026-12-12T05:58:54.675Z",
+          "flattenedAnswers": [
+            {
+              "id": "change-1",
+              "text": "도서관이 운영 시간을 2시간 연장하기로 했다.",
+              "sourceQuote": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+              "rationale": "운영 시간의 변경 내용과 연장 폭을 알려 준다.",
+              "grade": "필수",
+              "slotId": "change",
+              "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?"
+            },
+            {
+              "id": "audience-1",
+              "text": "운영 시간 연장은 토요일과 일요일 중 하루에만 적용된다.",
+              "sourceQuote": "토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+              "rationale": "연장 운영이 적용되는 범위를 주말 이틀 중 하루로 한정한다.",
+              "grade": "필수",
+              "slotId": "audience",
+              "question": "누구 또는 어떤 공간·서비스에 적용되나?"
+            },
+            {
+              "id": "terms-1",
+              "text": "도서관이 어느 요일에 연장 운영할지는 아직 정해지지 않았다.",
+              "sourceQuote": "어느 요일에 적용할지는 아직 정하지 않았다.",
+              "rationale": "이용 일정을 결정하는 데 필요한 적용 요일이 미정임을 알려 준다.",
+              "grade": "필수",
+              "slotId": "terms",
+              "question": "언제·어떤 조건에서 무엇을 해야 하나?"
+            }
+          ],
+          "cacheRecord": {
+            "promptVersion": "5",
+            "sourceSha256": "f16fd2cebf700ca91506447799393bf255c23e5365f6bdfaf0bb684c9f3e8429",
+            "generatedAt": "2026-12-12T05:58:54.674Z",
+            "filled": {
+              "genre": "notice",
+              "genreReason": "도서관 운영 시간의 변경과 적용 범위를 안내하는 글이다.",
+              "slots": [
+                {
+                  "id": "change",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "도서관이 운영 시간을 2시간 연장하기로 했다.",
+                      "sourceQuote": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                      "rationale": "운영 시간의 변경 내용과 연장 폭을 알려 준다."
+                    }
+                  ]
+                },
+                {
+                  "id": "audience",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "운영 시간 연장은 토요일과 일요일 중 하루에만 적용된다.",
+                      "sourceQuote": "토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                      "rationale": "연장 운영이 적용되는 범위를 주말 이틀 중 하루로 한정한다."
+                    }
+                  ]
+                },
+                {
+                  "id": "terms",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "도서관이 어느 요일에 연장 운영할지는 아직 정해지지 않았다.",
+                      "sourceQuote": "어느 요일에 적용할지는 아직 정하지 않았다.",
+                      "rationale": "이용 일정을 결정하는 데 필요한 적용 요일이 미정임을 알려 준다."
+                    }
+                  ]
+                },
+                {
+                  "id": "unchanged",
+                  "state": "해당 없음",
+                  "reason": "원문은 연장 대상에서 제외되는 날의 운영 조건을 명시하지 않았다.",
+                  "answers": []
+                }
+              ]
+            }
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "source": "한빛도서관은 6월부터 토요일 폐관 시간을 오후 6시에서 8시로 늦춘다.",
+      "sourceSha256": "ed5cb97d07608a9d99adeb923f079beceb67d0aa0360336ec7351bb9320832cf",
+      "lists": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:58:41.544Z",
+          "finishedAt": "2026-12-12T05:58:54.946Z",
+          "flattenedAnswers": [
+            {
+              "id": "change-1",
+              "text": "폐관 시간이 오후 6시에서 오후 8시로 늦춰진다.",
+              "sourceQuote": "폐관 시간을 오후 6시에서 8시로 늦춘다.",
+              "rationale": "변경 전후의 폐관 시간이 운영 변경의 핵심이다.",
+              "grade": "필수",
+              "slotId": "change",
+              "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?"
+            },
+            {
+              "id": "audience-1",
+              "text": "한빛도서관의 토요일 운영에 적용된다.",
+              "sourceQuote": "한빛도서관은 6월부터 토요일 폐관 시간을 오후 6시에서 8시로 늦춘다.",
+              "rationale": "어느 도서관의 어느 요일에 변경된 폐관 시간이 적용되는지 알려 준다.",
+              "grade": "필수",
+              "slotId": "audience",
+              "question": "누구 또는 어떤 공간·서비스에 적용되나?"
+            },
+            {
+              "id": "terms-1",
+              "text": "6월부터 적용된다.",
+              "sourceQuote": "6월부터",
+              "rationale": "이용자가 변경된 폐관 시간을 언제부터 적용할지 판단하는 데 필요하다.",
+              "grade": "필수",
+              "slotId": "terms",
+              "question": "언제·어떤 조건에서 무엇을 해야 하나?"
+            }
+          ],
+          "cacheRecord": {
+            "promptVersion": "5",
+            "sourceSha256": "ed5cb97d07608a9d99adeb923f079beceb67d0aa0360336ec7351bb9320832cf",
+            "generatedAt": "2026-12-12T05:58:54.945Z",
+            "filled": {
+              "genre": "notice",
+              "genreReason": "한빛도서관의 토요일 폐관 시간 변경을 알려 이용자가 방문 일정을 정할 수 있게 한다.",
+              "slots": [
+                {
+                  "id": "change",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "폐관 시간이 오후 6시에서 오후 8시로 늦춰진다.",
+                      "sourceQuote": "폐관 시간을 오후 6시에서 8시로 늦춘다.",
+                      "rationale": "변경 전후의 폐관 시간이 운영 변경의 핵심이다."
+                    }
+                  ]
+                },
+                {
+                  "id": "audience",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "한빛도서관의 토요일 운영에 적용된다.",
+                      "sourceQuote": "한빛도서관은 6월부터 토요일 폐관 시간을 오후 6시에서 8시로 늦춘다.",
+                      "rationale": "어느 도서관의 어느 요일에 변경된 폐관 시간이 적용되는지 알려 준다."
+                    }
+                  ]
+                },
+                {
+                  "id": "terms",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "6월부터 적용된다.",
+                      "sourceQuote": "6월부터",
+                      "rationale": "이용자가 변경된 폐관 시간을 언제부터 적용할지 판단하는 데 필요하다."
+                    }
+                  ]
+                },
+                {
+                  "id": "unchanged",
+                  "state": "해당 없음",
+                  "reason": "다른 요일이나 대상의 운영이 그대로라는 설명이 원문에 없다.",
+                  "answers": []
+                }
+              ]
+            }
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "source": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다. 자막 화면이 잘 보이는 자리는 예매 화면에 표시된다.",
+      "sourceSha256": "5d5818f613355badfb2547397afe6e48a6f666ea31efa2f356efe9a99d31997f",
+      "lists": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:58:41.544Z",
+          "finishedAt": "2026-12-12T05:58:57.913Z",
+          "flattenedAnswers": [
+            {
+              "id": "change-1",
+              "text": "별빛극장이 공연에 한글 자막을 제공한다.",
+              "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+              "rationale": "관객이 새로 이용할 수 있는 서비스가 한글 자막임을 알려 준다.",
+              "grade": "필수",
+              "slotId": "change",
+              "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?"
+            },
+            {
+              "id": "audience-1",
+              "text": "한글 자막은 별빛극장 토요일 저녁 공연에 제공된다.",
+              "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+              "rationale": "자막을 이용할 수 있는 공연 회차를 특정한다.",
+              "grade": "필수",
+              "slotId": "audience",
+              "question": "누구 또는 어떤 공간·서비스에 적용되나?"
+            },
+            {
+              "id": "terms-1",
+              "text": "별빛극장의 한글 자막 제공은 7월부터 시작된다.",
+              "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+              "rationale": "관객이 언제부터 자막을 이용할 수 있는지 알려 준다.",
+              "grade": "필수",
+              "slotId": "terms",
+              "question": "언제·어떤 조건에서 무엇을 해야 하나?"
+            },
+            {
+              "id": "terms-2",
+              "text": "자막 화면이 잘 보이는 좌석은 예매 화면에서 확인할 수 있다.",
+              "sourceQuote": "자막 화면이 잘 보이는 자리는 예매 화면에 표시된다.",
+              "rationale": "관객이 예매할 때 자막이 잘 보이는 좌석을 고르는 방법을 알려 준다.",
+              "grade": "필수",
+              "slotId": "terms",
+              "question": "언제·어떤 조건에서 무엇을 해야 하나?"
+            }
+          ],
+          "cacheRecord": {
+            "promptVersion": "5",
+            "sourceSha256": "5d5818f613355badfb2547397afe6e48a6f666ea31efa2f356efe9a99d31997f",
+            "generatedAt": "2026-12-12T05:58:57.911Z",
+            "filled": {
+              "genre": "notice",
+              "genreReason": "별빛극장의 한글 자막 제공 일정과 예매 화면에서 자막이 잘 보이는 좌석을 확인하는 방법을 안내한다.",
+              "slots": [
+                {
+                  "id": "change",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "별빛극장이 공연에 한글 자막을 제공한다.",
+                      "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                      "rationale": "관객이 새로 이용할 수 있는 서비스가 한글 자막임을 알려 준다."
+                    }
+                  ]
+                },
+                {
+                  "id": "audience",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "한글 자막은 별빛극장 토요일 저녁 공연에 제공된다.",
+                      "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                      "rationale": "자막을 이용할 수 있는 공연 회차를 특정한다."
+                    }
+                  ]
+                },
+                {
+                  "id": "terms",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "별빛극장의 한글 자막 제공은 7월부터 시작된다.",
+                      "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                      "rationale": "관객이 언제부터 자막을 이용할 수 있는지 알려 준다."
+                    },
+                    {
+                      "text": "자막 화면이 잘 보이는 좌석은 예매 화면에서 확인할 수 있다.",
+                      "sourceQuote": "자막 화면이 잘 보이는 자리는 예매 화면에 표시된다.",
+                      "rationale": "관객이 예매할 때 자막이 잘 보이는 좌석을 고르는 방법을 알려 준다."
+                    }
+                  ]
+                },
+                {
+                  "id": "unchanged",
+                  "state": "해당 없음",
+                  "reason": "원문은 다른 공연 회차에서 유지되는 운영 방식을 명시하지 않는다.",
+                  "answers": []
+                }
+              ]
+            }
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "source": "겨울에 카페로 들어갈 때 안경이 뿌옇게 보이는 것은 따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다. 렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+      "sourceSha256": "9516b443e0e08bcbf001ba5ab7a7a0fadf6bc07e8e73a338d5ebc601817ad80e",
+      "lists": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:58:41.544Z",
+          "finishedAt": "2026-12-12T05:58:58.209Z",
+          "flattenedAnswers": [
+            {
+              "id": "outcome-1",
+              "text": "따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿아 물방울이 생기면 안경이 뿌옇게 보인다.",
+              "sourceQuote": "겨울에 카페로 들어갈 때 안경이 뿌옇게 보이는 것은 따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다.",
+              "rationale": "안경에 김이 서리는 현상과 그 원인을 설명한다.",
+              "grade": "필수",
+              "slotId": "outcome",
+              "question": "무슨 사실이나 결과가 확인됐나?"
+            },
+            {
+              "id": "outcome-2",
+              "text": "안경 렌즈의 온도가 실내 온도와 비슷해지면 김이 사라진다.",
+              "sourceQuote": "렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+              "rationale": "김이 사라지는 현상과 그 조건을 설명한다.",
+              "grade": "필수",
+              "slotId": "outcome",
+              "question": "무슨 사실이나 결과가 확인됐나?"
+            },
+            {
+              "id": "scope-1",
+              "text": "김이 서리는 것은 따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿는 상황에서다.",
+              "sourceQuote": "따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다.",
+              "rationale": "공기의 습도와 렌즈의 온도 상태가 김이 서리는 조건을 구체화한다.",
+              "grade": "필수",
+              "slotId": "scope",
+              "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?"
+            },
+            {
+              "id": "scope-2",
+              "text": "안경 렌즈의 온도가 실내 온도와 비슷해지는 것이 김이 사라지는 조건이다.",
+              "sourceQuote": "렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+              "rationale": "렌즈와 실내의 온도 관계가 김이 사라지는 조건을 구체화한다.",
+              "grade": "필수",
+              "slotId": "scope",
+              "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?"
+            }
+          ],
+          "cacheRecord": {
+            "promptVersion": "5",
+            "sourceSha256": "9516b443e0e08bcbf001ba5ab7a7a0fadf6bc07e8e73a338d5ebc601817ad80e",
+            "generatedAt": "2026-12-12T05:58:58.207Z",
+            "filled": {
+              "genre": "result",
+              "genreReason": "겨울철 실내에 들어갈 때 안경에 김이 서리는 원인과 김이 사라지는 조건을 설명한다.",
+              "slots": [
+                {
+                  "id": "outcome",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿아 물방울이 생기면 안경이 뿌옇게 보인다.",
+                      "sourceQuote": "겨울에 카페로 들어갈 때 안경이 뿌옇게 보이는 것은 따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다.",
+                      "rationale": "안경에 김이 서리는 현상과 그 원인을 설명한다."
+                    },
+                    {
+                      "text": "안경 렌즈의 온도가 실내 온도와 비슷해지면 김이 사라진다.",
+                      "sourceQuote": "렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+                      "rationale": "김이 사라지는 현상과 그 조건을 설명한다."
+                    }
+                  ]
+                },
+                {
+                  "id": "scope",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "김이 서리는 것은 따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿는 상황에서다.",
+                      "sourceQuote": "따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다.",
+                      "rationale": "공기의 습도와 렌즈의 온도 상태가 김이 서리는 조건을 구체화한다."
+                    },
+                    {
+                      "text": "안경 렌즈의 온도가 실내 온도와 비슷해지는 것이 김이 사라지는 조건이다.",
+                      "sourceQuote": "렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+                      "rationale": "렌즈와 실내의 온도 관계가 김이 사라지는 조건을 구체화한다."
+                    }
+                  ]
+                },
+                {
+                  "id": "attribution",
+                  "state": "해당 없음",
+                  "reason": "원문은 확인이나 발표 주체의 귀속이 필요한 조사 결과를 제시하지 않는다.",
+                  "answers": []
+                }
+              ]
+            }
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "sourceSha256": "d71a34daba2a3ac09d58b9f247cf2b963ecd7f6e041e026d66a2987e9d39b735",
+      "lists": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:58:41.544Z",
+          "finishedAt": "2026-12-12T05:59:05.195Z",
+          "flattenedAnswers": [
+            {
+              "id": "event-1",
+              "text": "60대 화물차 기사가 인천 중구의 기사 대기실에서 지인 3명과 점당 100원씩, 총판돈 6만6천900원을 걸고 고스톱을 친 혐의를 받았다.",
+              "sourceQuote": "60대 화물차 기사가 지인들과 1점당 100원씩 걸고 판돈 6만원대 화투를 친 혐의로 재판에 넘겨졌으나 무죄를 선고받았다.\n\n인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.\n\nA씨는 지난해 12월 12일 오후 6시께 인천시 중구 한 화물차 기사 대기실에서 지인 3명과 2시간 동안 점당 100원씩 걸고 판돈 6만6천900원의 고스톱을 친 혐의로 기소됐다.",
+              "rationale": "기사의 역할과 고스톱을 친 장소, 상대, 판돈으로 사건을 특정할 수 있다.",
+              "grade": "필수",
+              "slotId": "event",
+              "question": "무슨 일이 있었나?"
+            },
+            {
+              "id": "authority-1",
+              "text": "인천지법 김현숙 판사가 무죄를 선고했다.",
+              "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.",
+              "rationale": "무죄를 선고한 법원과 판사를 확인할 수 있다.",
+              "grade": "필수",
+              "slotId": "authority",
+              "question": "누가 주요 판단이나 조치를 했나?"
+            },
+            {
+              "id": "action-1",
+              "text": "화물차 기사는 도박 혐의로 기소됐으나 무죄를 선고받았다.",
+              "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.",
+              "rationale": "기소된 혐의와 재판에서 나온 결과를 함께 확인할 수 있다.",
+              "grade": "필수",
+              "slotId": "action",
+              "question": "어떤 핵심 조치나 혐의가 있었나?"
+            },
+            {
+              "id": "certainty-1",
+              "text": "도박은 기소 혐의였고, 재판부는 참가자들의 관계와 판돈 규모 등을 고려해 해당 행위를 위법성이 없는 일시적 오락으로 판단했다.",
+              "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.\n\nA씨는 지난해 12월 12일 오후 6시께 인천시 중구 한 화물차 기사 대기실에서 지인 3명과 2시간 동안 점당 100원씩 걸고 판돈 6만6천900원의 고스톱을 친 혐의로 기소됐다.\n\n이와 관련해 김 판사는 당시 사무실에 있던 사람들의 관계와 판돈 규모 등을 고려하면 당시 행위가 일시적 오락에 불과해 위법하지 않다고 판단했다.",
+              "rationale": "기소 단계에서 적용된 혐의와 재판부의 위법성 판단을 구분할 수 있다.",
+              "grade": "필수",
+              "slotId": "certainty",
+              "question": "확인된 사실과 혐의·주장은 어떻게 구분되나?"
+            }
+          ],
+          "cacheRecord": {
+            "promptVersion": "5",
+            "sourceSha256": "d71a34daba2a3ac09d58b9f247cf2b963ecd7f6e041e026d66a2987e9d39b735",
+            "generatedAt": "2026-12-12T05:59:05.194Z",
+            "filled": {
+              "genre": "incident",
+              "genreReason": "화물차 기사가 도박 혐의로 기소된 경위와 법원의 무죄 판단을 전한다.",
+              "slots": [
+                {
+                  "id": "event",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "60대 화물차 기사가 인천 중구의 기사 대기실에서 지인 3명과 점당 100원씩, 총판돈 6만6천900원을 걸고 고스톱을 친 혐의를 받았다.",
+                      "sourceQuote": "60대 화물차 기사가 지인들과 1점당 100원씩 걸고 판돈 6만원대 화투를 친 혐의로 재판에 넘겨졌으나 무죄를 선고받았다.\n\n인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.\n\nA씨는 지난해 12월 12일 오후 6시께 인천시 중구 한 화물차 기사 대기실에서 지인 3명과 2시간 동안 점당 100원씩 걸고 판돈 6만6천900원의 고스톱을 친 혐의로 기소됐다.",
+                      "rationale": "기사의 역할과 고스톱을 친 장소, 상대, 판돈으로 사건을 특정할 수 있다."
+                    }
+                  ]
+                },
+                {
+                  "id": "authority",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "인천지법 김현숙 판사가 무죄를 선고했다.",
+                      "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.",
+                      "rationale": "무죄를 선고한 법원과 판사를 확인할 수 있다."
+                    }
+                  ]
+                },
+                {
+                  "id": "action",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "화물차 기사는 도박 혐의로 기소됐으나 무죄를 선고받았다.",
+                      "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.",
+                      "rationale": "기소된 혐의와 재판에서 나온 결과를 함께 확인할 수 있다."
+                    }
+                  ]
+                },
+                {
+                  "id": "certainty",
+                  "state": "답 있음",
+                  "reason": null,
+                  "answers": [
+                    {
+                      "text": "도박은 기소 혐의였고, 재판부는 참가자들의 관계와 판돈 규모 등을 고려해 해당 행위를 위법성이 없는 일시적 오락으로 판단했다.",
+                      "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.\n\nA씨는 지난해 12월 12일 오후 6시께 인천시 중구 한 화물차 기사 대기실에서 지인 3명과 2시간 동안 점당 100원씩 걸고 판돈 6만6천900원의 고스톱을 친 혐의로 기소됐다.\n\n이와 관련해 김 판사는 당시 사무실에 있던 사람들의 관계와 판돈 규모 등을 고려하면 당시 행위가 일시적 오락에 불과해 위법하지 않다고 판단했다.",
+                      "rationale": "기소 단계에서 적용된 혐의와 재판부의 위법성 판단을 구분할 수 있다."
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          "error": null
+        }
+      ],
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20261210127200065"
+    }
+  ],
+  "finishedAt": "2026-12-12T06:04:20.120Z"
+}

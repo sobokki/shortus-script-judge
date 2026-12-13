@@ -1,0 +1,353 @@
+{
+  "id": "ten-topics-scholarship",
+  "blindId": "C27",
+  "sourceId": "S17",
+  "sourceSha256": "b4f09de27dbdba2f07aa98411159fda038c6390eab400116cb13ba3376309a08",
+  "group": "remaining",
+  "input": {
+    "source": "해솔재단 장학금은 신입생만 신청할 수 있다. 신입생은 8월 20일까지 온라인으로 지원서를 내야 한다. 지원서 글꼴은 자유다.",
+    "script": "해솔재단 장학금은 8월 20일까지 온라인으로 신청하세요. 지원서 글꼴은 자유입니다."
+  },
+  "expected": "미충족",
+  "manual": "미충족",
+  "auto": [
+    "미충족",
+    "미충족",
+    "미충족"
+  ],
+  "hashes": {
+    "../../evaluate.mjs": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+    "../../coverage-slots.mjs": "d2fd7da1fcafa01696456a7ea41b58a188f5e7d509d427fdea5c16824c94eeb6",
+    "../../config/coverage-templates.json": "1545017f64207e0d8869027cd804149251ef972ef94d72d98cfca261eb54bd69",
+    "../../coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+    "../../docs/proposals/coverage-template.md": "d598a30c5abcff89fda2b68ee9972588eec6b0a08d4730bd7d90f4b71a45ac33",
+    "inputs-first.json": "7e580b58e318952019c687dbcdc543e71142cc024282b593c47dcd1859861597",
+    "inputs-second.json": "56164c3f57e83389b535be483362479fb01612dbf32a59db9243c0d4872bf8a1"
+  },
+  "version": "6",
+  "cli": "codex-cli 0.174.0",
+  "frozenAt": "2026-12-12T07:29:11.416Z",
+  "runs": [
+    {
+      "round": 1,
+      "startedAt": "2026-12-12T07:30:05.052Z",
+      "finishedAt": "2026-12-12T07:30:13.840Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "해솔재단 장학금 신청",
+                "sourceQuote": "해솔재단 장학금은 신입생만 신청할 수 있다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "신입생만 신청 가능",
+                "sourceQuote": "장학금은 신입생만 신청할 수 있다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "8월 20일까지 온라인으로 신청",
+                "sourceQuote": "8월 20일까지 온라인으로 지원서를 내야 한다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 신입생만 신청 가능",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "해솔재단 장학금 신청",
+            "sourceQuote": "해솔재단 장학금은 신입생만 신청할 수 있다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "해솔재단 장학금은 8월 20일까지 온라인으로 신청하세요.",
+            "reason": "‘해솔재단 장학금은 8월 20일까지 온라인으로 신청하세요.’는 원문과 같이 해솔재단 장학금을 신청할 수 있음을 안내한다."
+          },
+          {
+            "id": "audience-1",
+            "text": "신입생만 신청 가능",
+            "sourceQuote": "장학금은 신입생만 신청할 수 있다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "신입생만 장학금을 신청할 수 있다는 지원 대상 제한이 빠졌다."
+          },
+          {
+            "id": "terms-1",
+            "text": "8월 20일까지 온라인으로 신청",
+            "sourceQuote": "8월 20일까지 온라인으로 지원서를 내야 한다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "있음",
+            "scriptQuote": "8월 20일까지 온라인으로 신청하세요.",
+            "reason": "‘8월 20일까지 온라인으로 신청하세요.’는 원문과 같이 8월 20일까지 온라인으로 신청해야 한다고 안내한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "startedAt": "2026-12-12T07:30:13.840Z",
+      "finishedAt": "2026-12-12T07:30:22.447Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "해솔재단 장학금 신청",
+                "sourceQuote": "해솔재단 장학금은 신입생만 신청할 수 있다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "신입생만 신청 가능",
+                "sourceQuote": "장학금은 신입생만 신청할 수 있다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "8월 20일까지 온라인으로 신청",
+                "sourceQuote": "8월 20일까지 온라인으로 지원서를 내야 한다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 신입생만 신청 가능",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "해솔재단 장학금 신청",
+            "sourceQuote": "해솔재단 장학금은 신입생만 신청할 수 있다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "해솔재단 장학금은 8월 20일까지 온라인으로 신청하세요.",
+            "reason": "‘해솔재단 장학금은 8월 20일까지 온라인으로 신청하세요.’는 원문과 같이 해솔재단 장학금을 신청할 수 있다고 안내한다."
+          },
+          {
+            "id": "audience-1",
+            "text": "신입생만 신청 가능",
+            "sourceQuote": "장학금은 신입생만 신청할 수 있다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "신입생만 신청할 수 있다는 지원 대상 제한이 빠졌다."
+          },
+          {
+            "id": "terms-1",
+            "text": "8월 20일까지 온라인으로 신청",
+            "sourceQuote": "8월 20일까지 온라인으로 지원서를 내야 한다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "있음",
+            "scriptQuote": "8월 20일까지 온라인으로 신청하세요.",
+            "reason": "‘8월 20일까지 온라인으로 신청하세요.’는 원문과 같이 8월 20일까지 온라인으로 신청해야 한다고 안내한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "startedAt": "2026-12-12T07:30:22.447Z",
+      "finishedAt": "2026-12-12T07:30:32.013Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "해솔재단 장학금 신청",
+                "sourceQuote": "해솔재단 장학금은 신입생만 신청할 수 있다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "신입생만 신청 가능",
+                "sourceQuote": "장학금은 신입생만 신청할 수 있다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "8월 20일까지 온라인으로 신청",
+                "sourceQuote": "8월 20일까지 온라인으로 지원서를 내야 한다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 신입생만 신청 가능",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "해솔재단 장학금 신청",
+            "sourceQuote": "해솔재단 장학금은 신입생만 신청할 수 있다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "해솔재단 장학금은 8월 20일까지 온라인으로 신청하세요.",
+            "reason": "‘해솔재단 장학금은 8월 20일까지 온라인으로 신청하세요.’는 해솔재단 장학금을 신청할 수 있다는 원문의 답을 전달한다."
+          },
+          {
+            "id": "audience-1",
+            "text": "신입생만 신청 가능",
+            "sourceQuote": "장학금은 신입생만 신청할 수 있다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "신입생만 신청할 수 있다는 지원 대상 제한이 빠졌다."
+          },
+          {
+            "id": "terms-1",
+            "text": "8월 20일까지 온라인으로 신청",
+            "sourceQuote": "8월 20일까지 온라인으로 지원서를 내야 한다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "있음",
+            "scriptQuote": "8월 20일까지 온라인으로 신청하세요.",
+            "reason": "‘8월 20일까지 온라인으로 신청하세요.’는 원문과 같은 신청 기한과 온라인 제출 방법을 안내한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

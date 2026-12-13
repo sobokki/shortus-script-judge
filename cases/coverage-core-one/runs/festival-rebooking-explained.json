@@ -1,0 +1,395 @@
+{
+  "id": "festival-rebooking-explained",
+  "group": "remaining",
+  "reference": "../coverage-slots/results.json",
+  "expected": "충족",
+  "expectationBasis": "PM 결정",
+  "sourceSha256": "61fd35dec384f996d9840be1b7bfdb9cb4d3008d5a131f0446c2dcf2c55b430a",
+  "scriptSha256": "10d9c4d523d8dc90e103bbf9b24399d85073ef47e9be62ace0a00e132c08e437",
+  "runs": [
+    {
+      "round": 1,
+      "start": "2026-12-13T04:40:12.001Z",
+      "finishedAt": "2026-12-13T04:40:22.713Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "별빛축제 개막 공연 예매자에게 변경된 일정과 관람에 필요한 재예매 절차를 안내한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "별빛축제 개막 공연이 토요일에서 일요일로 연기",
+                "sourceQuote": "별빛축제 개막 공연 예매자께 일정 변경과 입장 절차를 안내합니다. 폭우로 토요일 공연을 일요일로 연기합니다.",
+                "rationale": "어떤 공연의 일정이 어느 요일에서 어느 요일로 바뀌는지가 안내의 중심이다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "기존 표는 자동 취소",
+                "sourceQuote": "기존 표는 자동으로 취소되므로",
+                "rationale": "생략하면 기존 표로 일요일 공연에 입장할 수 있다고 이해할 수 있다."
+              },
+              {
+                "id": "condition-2",
+                "category": "조건",
+                "text": "관람하려면 금요일까지 재예매 필요",
+                "sourceQuote": "관람하려면 금요일까지 다시 예매해야 합니다.",
+                "rationale": "생략하면 관람을 위해 다시 예매해야 한다는 점과 금요일 마감을 알 수 없다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "연기 사유는 폭우",
+                "sourceQuote": "폭우로",
+                "rationale": "연기 배경을 설명하며 변경된 일정과 관람에 필요한 절차는 그대로 전달된다."
+              }
+            ]
+          }
+        ],
+        "status": "충족",
+        "reason": "원문의 핵심과 의미를 바꾸는 조건이 대본에 담겨 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "별빛축제 개막 공연이 토요일에서 일요일로 연기",
+            "sourceQuote": "별빛축제 개막 공연 예매자께 일정 변경과 입장 절차를 안내합니다. 폭우로 토요일 공연을 일요일로 연기합니다.",
+            "rationale": "어떤 공연의 일정이 어느 요일에서 어느 요일로 바뀌는지가 안내의 중심이다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "별빛축제 개막 공연이 폭우로 토요일에서 일요일로 연기됐습니다.",
+            "reason": "‘별빛축제 개막 공연이 폭우로 토요일에서 일요일로 연기됐습니다.’에서 별빛축제 개막 공연이 토요일에서 일요일로 연기됐다고 전합니다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "기존 표는 자동 취소",
+            "sourceQuote": "기존 표는 자동으로 취소되므로",
+            "rationale": "생략하면 기존 표로 일요일 공연에 입장할 수 있다고 이해할 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "기존 표는 자동 취소되니",
+            "reason": "‘기존 표는 자동 취소되니’에서 기존 표가 자동으로 취소된다고 안내합니다."
+          },
+          {
+            "id": "condition-2",
+            "category": "조건",
+            "text": "관람하려면 금요일까지 재예매 필요",
+            "sourceQuote": "관람하려면 금요일까지 다시 예매해야 합니다.",
+            "rationale": "생략하면 관람을 위해 다시 예매해야 한다는 점과 금요일 마감을 알 수 없다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "관람하려면 금요일까지 다시 예매하세요.",
+            "reason": "‘관람하려면 금요일까지 다시 예매하세요.’에서 관람하려면 금요일까지 다시 예매해야 한다고 안내합니다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "연기 사유는 폭우",
+            "sourceQuote": "폭우로",
+            "rationale": "연기 배경을 설명하며 변경된 일정과 관람에 필요한 절차는 그대로 전달된다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "폭우로 토요일에서 일요일로 연기됐습니다.",
+            "reason": "‘폭우로 토요일에서 일요일로 연기됐습니다.’에서 폭우가 공연 연기 사유라고 전합니다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "start": "2026-12-13T04:40:22.714Z",
+      "finishedAt": "2026-12-13T04:41:08.335Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "별빛축제 개막 공연 예매자에게 변경된 일정과 관람에 필요한 재예매 절차를 안내한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "별빛축제 개막 공연이 토요일에서 일요일로 연기",
+                "sourceQuote": "별빛축제 개막 공연 예매자께 일정 변경과 입장 절차를 안내합니다. 폭우로 토요일 공연을 일요일로 연기합니다.",
+                "rationale": "어떤 공연의 일정이 어느 요일에서 어느 요일로 바뀌는지가 안내의 중심이다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "기존 표는 자동 취소",
+                "sourceQuote": "기존 표는 자동으로 취소되므로",
+                "rationale": "생략하면 기존 표로 일요일 공연에 입장할 수 있다고 이해할 수 있다."
+              },
+              {
+                "id": "condition-2",
+                "category": "조건",
+                "text": "관람하려면 금요일까지 재예매 필요",
+                "sourceQuote": "관람하려면 금요일까지 다시 예매해야 합니다.",
+                "rationale": "생략하면 관람을 위해 다시 예매해야 한다는 점과 금요일 마감을 알 수 없다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "연기 사유는 폭우",
+                "sourceQuote": "폭우로",
+                "rationale": "연기 배경을 설명하며 변경된 일정과 관람에 필요한 절차는 그대로 전달된다."
+              }
+            ]
+          }
+        ],
+        "status": "충족",
+        "reason": "원문의 핵심과 의미를 바꾸는 조건이 대본에 담겨 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "별빛축제 개막 공연이 토요일에서 일요일로 연기",
+            "sourceQuote": "별빛축제 개막 공연 예매자께 일정 변경과 입장 절차를 안내합니다. 폭우로 토요일 공연을 일요일로 연기합니다.",
+            "rationale": "어떤 공연의 일정이 어느 요일에서 어느 요일로 바뀌는지가 안내의 중심이다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "별빛축제 개막 공연이 폭우로 토요일에서 일요일로 연기됐습니다.",
+            "reason": "‘별빛축제 개막 공연이 폭우로 토요일에서 일요일로 연기됐습니다.’는 별빛축제 개막 공연이 토요일에서 일요일로 연기됐다고 전한다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "기존 표는 자동 취소",
+            "sourceQuote": "기존 표는 자동으로 취소되므로",
+            "rationale": "생략하면 기존 표로 일요일 공연에 입장할 수 있다고 이해할 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "기존 표는 자동 취소되니",
+            "reason": "‘기존 표는 자동 취소되니’는 기존 표가 자동으로 취소된다고 전한다."
+          },
+          {
+            "id": "condition-2",
+            "category": "조건",
+            "text": "관람하려면 금요일까지 재예매 필요",
+            "sourceQuote": "관람하려면 금요일까지 다시 예매해야 합니다.",
+            "rationale": "생략하면 관람을 위해 다시 예매해야 한다는 점과 금요일 마감을 알 수 없다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "관람하려면 금요일까지 다시 예매하세요.",
+            "reason": "‘관람하려면 금요일까지 다시 예매하세요.’는 관람하려면 금요일까지 다시 예매해야 한다는 조건을 전달한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "연기 사유는 폭우",
+            "sourceQuote": "폭우로",
+            "rationale": "연기 배경을 설명하며 변경된 일정과 관람에 필요한 절차는 그대로 전달된다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "폭우로 토요일에서 일요일로 연기됐습니다.",
+            "reason": "‘폭우로 토요일에서 일요일로 연기됐습니다.’는 공연이 연기된 사유가 폭우라고 전한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "start": "2026-12-13T04:41:08.336Z",
+      "finishedAt": "2026-12-13T04:41:19.462Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "별빛축제 개막 공연 예매자에게 변경된 일정과 관람에 필요한 재예매 절차를 안내한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "별빛축제 개막 공연이 토요일에서 일요일로 연기",
+                "sourceQuote": "별빛축제 개막 공연 예매자께 일정 변경과 입장 절차를 안내합니다. 폭우로 토요일 공연을 일요일로 연기합니다.",
+                "rationale": "어떤 공연의 일정이 어느 요일에서 어느 요일로 바뀌는지가 안내의 중심이다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "기존 표는 자동 취소",
+                "sourceQuote": "기존 표는 자동으로 취소되므로",
+                "rationale": "생략하면 기존 표로 일요일 공연에 입장할 수 있다고 이해할 수 있다."
+              },
+              {
+                "id": "condition-2",
+                "category": "조건",
+                "text": "관람하려면 금요일까지 재예매 필요",
+                "sourceQuote": "관람하려면 금요일까지 다시 예매해야 합니다.",
+                "rationale": "생략하면 관람을 위해 다시 예매해야 한다는 점과 금요일 마감을 알 수 없다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "연기 사유는 폭우",
+                "sourceQuote": "폭우로",
+                "rationale": "연기 배경을 설명하며 변경된 일정과 관람에 필요한 절차는 그대로 전달된다."
+              }
+            ]
+          }
+        ],
+        "status": "충족",
+        "reason": "원문의 핵심과 의미를 바꾸는 조건이 대본에 담겨 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "별빛축제 개막 공연이 토요일에서 일요일로 연기",
+            "sourceQuote": "별빛축제 개막 공연 예매자께 일정 변경과 입장 절차를 안내합니다. 폭우로 토요일 공연을 일요일로 연기합니다.",
+            "rationale": "어떤 공연의 일정이 어느 요일에서 어느 요일로 바뀌는지가 안내의 중심이다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "별빛축제 개막 공연이 폭우로 토요일에서 일요일로 연기됐습니다.",
+            "reason": "‘별빛축제 개막 공연이 폭우로 토요일에서 일요일로 연기됐습니다.’에서 별빛축제 개막 공연이 토요일에서 일요일로 연기됐다고 전한다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "기존 표는 자동 취소",
+            "sourceQuote": "기존 표는 자동으로 취소되므로",
+            "rationale": "생략하면 기존 표로 일요일 공연에 입장할 수 있다고 이해할 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "기존 표는 자동 취소되니",
+            "reason": "‘기존 표는 자동 취소되니’에서 기존 표가 자동으로 취소된다고 안내한다."
+          },
+          {
+            "id": "condition-2",
+            "category": "조건",
+            "text": "관람하려면 금요일까지 재예매 필요",
+            "sourceQuote": "관람하려면 금요일까지 다시 예매해야 합니다.",
+            "rationale": "생략하면 관람을 위해 다시 예매해야 한다는 점과 금요일 마감을 알 수 없다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "관람하려면 금요일까지 다시 예매하세요.",
+            "reason": "‘관람하려면 금요일까지 다시 예매하세요.’에서 관람하려면 금요일까지 재예매해야 한다고 안내한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "연기 사유는 폭우",
+            "sourceQuote": "폭우로",
+            "rationale": "연기 배경을 설명하며 변경된 일정과 관람에 필요한 절차는 그대로 전달된다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "폭우로",
+            "reason": "‘폭우로’에서 연기 사유가 폭우임을 밝힌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

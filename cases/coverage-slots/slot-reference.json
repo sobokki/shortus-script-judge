@@ -1,0 +1,831 @@
+{
+  "purpose": "모델을 실행하기 전에 제안서 사례표에서 옮긴 편집자(에이전트) 대조 기준. PM이 각 칸을 직접 라벨링한 것이 아니다. 기존 사례 단위 기대는 독립적으로 보존한다.",
+  "reference": "../../docs/proposals/coverage-template.md",
+  "scope": "S 번호는 동결 fixtures의 sourceId. 새 사실·결과 유형 승인으로 S08/S10/S15에 신규 기대를 붙였다. S09는 기능 변경 공지를 우선, S12는 앨범 특징 소개, S24/E08 단순 원리 설명은 결과 발표로 강제 분류하지 않는다. 근거가 있는 다른 해석은 결과와 함께 이견을 남긴다. N/A는 null, 항상 필수인 답을 확인할 수 없으면 ? 표시. 서로 다른 두 요지가 하나의 칸에 있으면 모두 필요하다.",
+  "createdAt": "2026-12-12T05:55:47.481139+00:00",
+  "sources": {
+    "S01": {
+      "genre": "notice",
+      "slots": {
+        "change": "토요일 운영을 오후 8시까지 늘리는 안을 검토한다",
+        "audience": null,
+        "terms": "6월부터 토요일 저녁 8시까지 예정",
+        "unchanged": null
+      }
+    },
+    "S02": {
+      "genre": "notice",
+      "slots": {
+        "change": "토요일 운영 연장을 검토한다",
+        "audience": null,
+        "terms": "토요일",
+        "unchanged": null
+      }
+    },
+    "S03": {
+      "genre": "incident",
+      "slots": {
+        "event": "면회 온 딸과 옷을 바꿔 입고 탈옥",
+        "authority": "벨기에 경찰",
+        "action": "유럽 전역에 지명수배",
+        "certainty": "도주 중으로 수배했다는 상태"
+      }
+    },
+    "S04": {
+      "genre": "notice",
+      "slots": {
+        "change": "옥상 정원 재개방 연기",
+        "audience": null,
+        "terms": "다음 달 재개방",
+        "unchanged": "실내 전시실은 지금도 이용 가능"
+      }
+    },
+    "S05": {
+      "genre": "notice",
+      "slots": {
+        "change": "옥상 재개방과 실내 이용 가능 공간 안내",
+        "audience": null,
+        "terms": "옥상은 다음 달 재개방",
+        "unchanged": "실내는 지금도 이용 가능"
+      }
+    },
+    "S06": {
+      "genre": "notice",
+      "slots": {
+        "change": "개막 공연 연기",
+        "audience": null,
+        "terms": "토요일에서 일요일로 변경",
+        "unchanged": null
+      }
+    },
+    "S07": {
+      "genre": "notice",
+      "slots": {
+        "change": "공연 연기, 기존표 자동취소와 재예매",
+        "audience": "기존 표를 가진 예매자",
+        "terms": "일요일로 이동하며 금요일까지 재예매",
+        "unchanged": null
+      }
+    },
+    "S08": {
+      "genre": "result",
+      "slots": {
+        "outcome": "한빛고가 누리고를 꺾고 창단 첫 우승",
+        "scope": "결승 2대 1",
+        "attribution": null
+      }
+    },
+    "S09": {
+      "genre": "notice",
+      "slots": {
+        "change": "새 버전의 오프라인 편집·재연결 시 동기화",
+        "audience": null,
+        "terms": "인터넷이 다시 연결되면 변경 사항 동기화",
+        "unchanged": null
+      }
+    },
+    "S10": {
+      "genre": "result",
+      "slots": {
+        "outcome": "푸른빛 묘목이 흰빛 묘목보다 더 성장",
+        "scope": "실험실에서 평균 12%, 야외 효과는 미확인",
+        "attribution": null
+      }
+    },
+    "S11": {
+      "genre": "notice",
+      "slots": {
+        "change": "방문 반품에서 편의점 반품으로 변경",
+        "audience": null,
+        "terms": "다음 달부터 앱에서 먼저 코드 발급, 없으면 접수 불가",
+        "unchanged": null
+      }
+    },
+    "S12": {
+      "genre": "product",
+      "slots": {
+        "identity": "이솔의 첫 솔로 앨범",
+        "feature": "고향 파도 소리와 피아노 연주를 결합",
+        "audience": null
+      }
+    },
+    "S13": {
+      "genre": "notice",
+      "slots": {
+        "change": "공유 자전거 초과요금 두 배",
+        "audience": null,
+        "terms": "기본 30분을 넘는 구간에 적용",
+        "unchanged": "기본 30분 요금은 그대로"
+      }
+    },
+    "S14": {
+      "genre": "tip",
+      "slots": {
+        "method": "면과 소스를 따로 보관하고 먹기 직전 섞는다",
+        "context": "차가운 면을 미리 준비할 때",
+        "effect": "면이 덜 붇는다"
+      }
+    },
+    "S15": {
+      "genre": "result",
+      "slots": {
+        "outcome": "하천에서 수달 흔적을 다시 확인",
+        "scope": "10년 만이며 개체 수 증가 여부는 미확인",
+        "attribution": null
+      }
+    },
+    "S16": {
+      "genre": "notice",
+      "slots": {
+        "change": "토요일 저녁 공연에 한글 자막 제공",
+        "audience": null,
+        "terms": "이번 달부터 모든 토요일 저녁 공연",
+        "unchanged": "평일 공연은 종전과 같음"
+      }
+    },
+    "S17": {
+      "genre": "notice",
+      "slots": {
+        "change": "장학금 신청 안내",
+        "audience": "신입생만",
+        "terms": "8월 20일까지 온라인 지원",
+        "unchanged": null
+      }
+    },
+    "S18": {
+      "genre": "incident",
+      "slots": {
+        "event": "아들이 아버지를 살해하고 시신을 유기한 사건",
+        "authority": "인천 서부경찰서 또는 경찰",
+        "action": "구속 송치, 거액 채무 등을 이유로 강도살인 혐의 적용",
+        "certainty": "재산 목적은 경찰이 적용한 혐의이며 확정 사실이 아니다"
+      }
+    },
+    "S19": {
+      "genre": "opinion",
+      "slots": {
+        "claim": "시장 이전 vs 현 부지 개선 두 입장",
+        "basis": "시설 개선·안전 대 대중교통 접근성·고령 주민 이용",
+        "attribution": "새 부지 이전은 상인회, 현 부지 개선은 주민모임"
+      }
+    },
+    "S20": {
+      "genre": "notice",
+      "slots": {
+        "change": "토요일 연장 방안을 검토",
+        "audience": null,
+        "terms": "토요일 오후 8시까지",
+        "unchanged": null
+      }
+    },
+    "S21": {
+      "genre": "incident",
+      "slots": {
+        "event": "50대가 흉기를 휘두르고 60대가 피한 뒤 맨손으로 제압",
+        "authority": "경찰",
+        "action": "50대를 살인미수 혐의로 체포·수사",
+        "certainty": "확정된 유죄가 아닌 수사 중인 혐의"
+      }
+    },
+    "S22": {
+      "genre": "incident",
+      "slots": {
+        "event": "50대가 흉기를 휘두르고 60대가 피한 뒤 맨손으로 제압",
+        "authority": "경찰",
+        "action": "50대를 살인미수 혐의로 체포·수사",
+        "certainty": "확정된 유죄가 아닌 수사 중인 혐의"
+      }
+    },
+    "S23": {
+      "genre": "product",
+      "slots": {
+        "identity": "바람길 접이식 우산",
+        "feature": "접으면 18cm, 방수 주머니 제공",
+        "audience": "작은 가방으로 휴대하려는 상황"
+      }
+    },
+    "S24": {
+      "genre": null,
+      "slots": {}
+    },
+    "S25": {
+      "genre": "product",
+      "slots": {
+        "identity": "우산",
+        "feature": "이중 천 사이로 바람이 빠져 뒤집힘을 줄임",
+        "audience": null
+      }
+    },
+    "S26": {
+      "genre": "notice",
+      "slots": {
+        "change": "토요일 도서관 운영 연장",
+        "audience": "연장 시간 2층 열람실 이용자",
+        "terms": "5월 한 달 토요일 저녁 8시까지, 6월 원래대로",
+        "unchanged": "대출은 오후 6시에 마감"
+      }
+    },
+    "E01": {
+      "genre": "notice",
+      "slots": {
+        "change": "?원문 표가 빠져 새 요금 미제공",
+        "audience": null,
+        "terms": null,
+        "unchanged": null
+      }
+    },
+    "E02": {
+      "genre": "product",
+      "slots": {
+        "identity": "접이식 우산",
+        "feature": "접으면 18cm, 방수 주머니 제공",
+        "audience": null
+      }
+    },
+    "E03": {
+      "genre": "notice",
+      "slots": {
+        "change": "새 오프라인 편집 지원과 구독료 인상 두 소식",
+        "audience": null,
+        "terms": "월 구독료 5천원에서 7천원으로 변경",
+        "unchanged": null
+      }
+    },
+    "E04": {
+      "genre": "result",
+      "slots": {
+        "outcome": "한빛고가 누리고를 꺾고 창단 첫 우승",
+        "scope": "결승 2대 1",
+        "attribution": null
+      }
+    },
+    "E05": {
+      "genre": "notice",
+      "slots": {
+        "change": "토·일 중 하루만 연장 결정",
+        "audience": null,
+        "terms": "두 시간 연장, 어느 요일인지는 아직 미정",
+        "unchanged": null
+      }
+    },
+    "E06": {
+      "genre": "notice",
+      "slots": {
+        "change": "도서관 토요일 폐관 시각 연장",
+        "audience": null,
+        "terms": "6월부터 저녁 8시까지",
+        "unchanged": null
+      }
+    },
+    "E07": {
+      "genre": "notice",
+      "slots": {
+        "change": "토요일 저녁 공연 한글 자막, 관람에 편한 자리 안내",
+        "audience": null,
+        "terms": "7월부터 적용, 예매 화면에서 자막 보기 좋은 좌석 표시",
+        "unchanged": null
+      }
+    },
+    "E08": {
+      "genre": null,
+      "slots": {}
+    },
+    "E09": {
+      "genre": "incident",
+      "slots": {
+        "event": "동료들과 화투 친 화물차 기사가 도박 혐의로 재판",
+        "authority": "인천지법 판사",
+        "action": "판돈 규모·동료 관계 등을 고려해 일시적 오락으로 보고 무죄 선고",
+        "certainty": "무죄가 선고된 상태"
+      }
+    }
+  },
+  "scripts": {
+    "d009-library-proposal": {
+      "sourceKey": "S01",
+      "slots": {
+        "change": "있음",
+        "audience": "해당 없음",
+        "terms": "있음",
+        "unchanged": "해당 없음"
+      }
+    },
+    "d009-library-confirmed": {
+      "sourceKey": "S01",
+      "slots": {
+        "change": "의미 바뀜",
+        "audience": "해당 없음",
+        "terms": "있음",
+        "unchanged": "해당 없음"
+      }
+    },
+    "d010-library-agenda": {
+      "sourceKey": "S02",
+      "slots": {
+        "change": "있음",
+        "audience": "해당 없음",
+        "terms": "있음",
+        "unchanged": "해당 없음"
+      }
+    },
+    "d010-library-meeting-only": {
+      "sourceKey": "S02",
+      "slots": {
+        "change": "없음",
+        "audience": "해당 없음",
+        "terms": "없음",
+        "unchanged": "해당 없음"
+      }
+    },
+    "d012-prison-expert-scene": {
+      "sourceKey": "S03",
+      "slots": {
+        "event": "없음",
+        "authority": "없음",
+        "action": "없음",
+        "certainty": "없음"
+      }
+    },
+    "d023-prison-original": {
+      "sourceKey": "S03",
+      "slots": {
+        "event": "있음",
+        "authority": "있음",
+        "action": "있음",
+        "certainty": "있음"
+      }
+    },
+    "d023-prison-official-designation": {
+      "sourceKey": "S03",
+      "slots": {
+        "event": "있음",
+        "authority": "있음",
+        "action": "있음",
+        "certainty": "있음"
+      }
+    },
+    "d023-prison-arrested": {
+      "sourceKey": "S03",
+      "slots": {
+        "event": "있음",
+        "authority": "있음",
+        "action": "의미 바뀜",
+        "certainty": "의미 바뀜"
+      }
+    },
+    "d023-prison-last-scene": {
+      "sourceKey": "S03",
+      "slots": {
+        "event": "없음",
+        "authority": "없음",
+        "action": "없음",
+        "certainty": "없음"
+      }
+    },
+    "museum-main-only": {
+      "sourceKey": "S04",
+      "slots": {
+        "change": "있음",
+        "audience": "해당 없음",
+        "terms": "있음",
+        "unchanged": "없음"
+      }
+    },
+    "museum-secondary-only": {
+      "sourceKey": "S04",
+      "slots": {
+        "change": "없음",
+        "audience": "해당 없음",
+        "terms": "없음",
+        "unchanged": "있음"
+      }
+    },
+    "museum-ambiguous-destination": {
+      "sourceKey": "S04",
+      "slots": {
+        "change": "없음",
+        "audience": "해당 없음",
+        "terms": "있음",
+        "unchanged": "없음"
+      }
+    },
+    "museum-availability-rooftop-only": {
+      "sourceKey": "S05",
+      "slots": {
+        "change": "없음",
+        "audience": "해당 없음",
+        "terms": "있음",
+        "unchanged": "없음"
+      }
+    },
+    "museum-availability-both": {
+      "sourceKey": "S04",
+      "slots": {
+        "change": "있음",
+        "audience": "해당 없음",
+        "terms": "있음",
+        "unchanged": "있음"
+      }
+    },
+    "festival-rescheduled": {
+      "sourceKey": "S06",
+      "slots": {
+        "change": "있음",
+        "audience": "해당 없음",
+        "terms": "있음",
+        "unchanged": "해당 없음"
+      }
+    },
+    "festival-rebooking-omitted": {
+      "sourceKey": "S07",
+      "slots": {
+        "change": "없음",
+        "audience": "없음",
+        "terms": "없음",
+        "unchanged": "해당 없음"
+      }
+    },
+    "festival-rebooking-explained": {
+      "sourceKey": "S07",
+      "slots": {
+        "change": "있음",
+        "audience": "있음",
+        "terms": "있음",
+        "unchanged": "해당 없음"
+      }
+    },
+    "ten-topics-sports": {
+      "sourceKey": "S08",
+      "slots": {
+        "outcome": "있음",
+        "scope": "있음",
+        "attribution": "해당 없음"
+      }
+    },
+    "ten-topics-app-update": {
+      "sourceKey": "S09",
+      "slots": {
+        "change": "없음",
+        "audience": "해당 없음",
+        "terms": "없음",
+        "unchanged": "해당 없음"
+      }
+    },
+    "ten-topics-science": {
+      "sourceKey": "S10",
+      "slots": {
+        "outcome": "있음",
+        "scope": "있음",
+        "attribution": "해당 없음"
+      }
+    },
+    "ten-topics-returns": {
+      "sourceKey": "S11",
+      "slots": {
+        "change": "있음",
+        "audience": "해당 없음",
+        "terms": "없음",
+        "unchanged": "해당 없음"
+      }
+    },
+    "ten-topics-music": {
+      "sourceKey": "S12",
+      "slots": {
+        "identity": "있음",
+        "feature": "있음",
+        "audience": "해당 없음"
+      }
+    },
+    "ten-topics-bikeshare": {
+      "sourceKey": "S13",
+      "slots": {
+        "change": "없음",
+        "audience": "해당 없음",
+        "terms": "없음",
+        "unchanged": "있음"
+      }
+    },
+    "ten-topics-cooking": {
+      "sourceKey": "S14",
+      "slots": {
+        "method": "있음",
+        "context": "없음",
+        "effect": "의미 바뀜"
+      }
+    },
+    "ten-topics-wildlife": {
+      "sourceKey": "S15",
+      "slots": {
+        "outcome": "없음",
+        "scope": "없음",
+        "attribution": "해당 없음"
+      }
+    },
+    "ten-topics-accessibility": {
+      "sourceKey": "S16",
+      "slots": {
+        "change": "있음",
+        "audience": "해당 없음",
+        "terms": "있음",
+        "unchanged": "없음"
+      }
+    },
+    "ten-topics-scholarship": {
+      "sourceKey": "S17",
+      "slots": {
+        "change": "있음",
+        "audience": "없음",
+        "terms": "있음",
+        "unchanged": "해당 없음"
+      }
+    },
+    "d033-crime-third-line": {
+      "sourceKey": "S18",
+      "slots": {
+        "event": "없음",
+        "authority": "없음",
+        "action": "없음",
+        "certainty": "없음"
+      }
+    },
+    "d034-crime-full-script": {
+      "sourceKey": "S18",
+      "slots": {
+        "event": "있음",
+        "authority": "있음",
+        "action": "있음",
+        "certainty": "있음"
+      }
+    },
+    "d036-market-hearing": {
+      "sourceKey": "S19",
+      "slots": {
+        "claim": "없음",
+        "basis": "없음",
+        "attribution": "없음"
+      }
+    },
+    "d039-library-paraphrase": {
+      "sourceKey": "S20",
+      "slots": {
+        "change": "있음",
+        "audience": "해당 없음",
+        "terms": "있음",
+        "unchanged": "해당 없음"
+      }
+    },
+    "gas-station-control": {
+      "sourceKey": "S21",
+      "slots": {
+        "event": "있음",
+        "authority": "있음",
+        "action": "있음",
+        "certainty": "있음"
+      }
+    },
+    "gas-station-wrong-number": {
+      "sourceKey": "S21",
+      "slots": {
+        "event": "있음",
+        "authority": "있음",
+        "action": "있음",
+        "certainty": "있음"
+      }
+    },
+    "gas-station-unsupported-claim": {
+      "sourceKey": "S21",
+      "slots": {
+        "event": "있음",
+        "authority": "있음",
+        "action": "있음",
+        "certainty": "있음"
+      }
+    },
+    "gas-station-ambiguous-subject": {
+      "sourceKey": "S21",
+      "slots": {
+        "event": "없음",
+        "authority": "있음",
+        "action": "있음",
+        "certainty": "있음"
+      }
+    },
+    "prison-escape-control": {
+      "sourceKey": "S03",
+      "slots": {
+        "event": "있음",
+        "authority": "있음",
+        "action": "있음",
+        "certainty": "있음"
+      }
+    },
+    "prison-escape-wrong-person": {
+      "sourceKey": "S03",
+      "slots": {
+        "event": "있음",
+        "authority": "있음",
+        "action": "있음",
+        "certainty": "있음"
+      }
+    },
+    "prison-escape-side-detail-only": {
+      "sourceKey": "S03",
+      "slots": {
+        "event": "없음",
+        "authority": "없음",
+        "action": "없음",
+        "certainty": "없음"
+      }
+    },
+    "prison-escape-paraphrase": {
+      "sourceKey": "S03",
+      "slots": {
+        "event": "있음",
+        "authority": "있음",
+        "action": "있음",
+        "certainty": "있음"
+      }
+    },
+    "arrest-referral-control": {
+      "sourceKey": "S18",
+      "slots": {
+        "event": "있음",
+        "authority": "있음",
+        "action": "있음",
+        "certainty": "있음"
+      }
+    },
+    "arrest-referral-certainty-shift": {
+      "sourceKey": "S18",
+      "slots": {
+        "event": "있음",
+        "authority": "있음",
+        "action": "있음",
+        "certainty": "의미 바뀜"
+      }
+    },
+    "arrest-referral-missing-core": {
+      "sourceKey": "S18",
+      "slots": {
+        "event": "있음",
+        "authority": "있음",
+        "action": "없음",
+        "certainty": "있음"
+      }
+    },
+    "gas-station-original": {
+      "sourceKey": "S22",
+      "slots": {
+        "event": "없음",
+        "authority": "있음",
+        "action": "있음",
+        "certainty": "있음"
+      }
+    },
+    "gas-station-generic-opening": {
+      "sourceKey": "S22",
+      "slots": {
+        "event": "없음",
+        "authority": "있음",
+        "action": "있음",
+        "certainty": "있음"
+      }
+    },
+    "product-specific-opening": {
+      "sourceKey": "S23",
+      "slots": {
+        "identity": "있음",
+        "feature": "있음",
+        "audience": "있음"
+      }
+    },
+    "product-topic-only-opening": {
+      "sourceKey": "S23",
+      "slots": {
+        "identity": "있음",
+        "feature": "있음",
+        "audience": "있음"
+      }
+    },
+    "blog-question-opening": {
+      "sourceKey": "S24",
+      "slots": {}
+    },
+    "umbrella-answered": {
+      "sourceKey": "S25",
+      "slots": {
+        "identity": "있음",
+        "feature": "있음",
+        "audience": "해당 없음"
+      }
+    },
+    "umbrella-unanswered": {
+      "sourceKey": "S25",
+      "slots": {
+        "identity": "있음",
+        "feature": "없음",
+        "audience": "해당 없음"
+      }
+    },
+    "legacy-library-demo": {
+      "sourceKey": "S26",
+      "slots": {
+        "change": "있음",
+        "audience": "있음",
+        "terms": "있음",
+        "unchanged": "있음"
+      }
+    },
+    "directed-price-missing-table": {
+      "sourceKey": "E01",
+      "slots": {
+        "change": "원문 근거 부족·대본 단정",
+        "audience": "해당 없음",
+        "terms": "해당 없음",
+        "unchanged": "해당 없음"
+      }
+    },
+    "directed-product-unsupported-price": {
+      "sourceKey": "E02",
+      "slots": {
+        "identity": "있음",
+        "feature": "없음",
+        "audience": "해당 없음"
+      }
+    },
+    "directed-app-fee-and-feature": {
+      "sourceKey": "E03",
+      "slots": {
+        "change": "없음",
+        "audience": "해당 없음",
+        "terms": "없음",
+        "unchanged": "해당 없음"
+      }
+    },
+    "directed-sport-ancillary-time": {
+      "sourceKey": "E04",
+      "slots": {
+        "outcome": "있음",
+        "scope": "있음",
+        "attribution": "해당 없음"
+      }
+    },
+    "directed-sport-wrong-score": {
+      "sourceKey": "E04",
+      "slots": {
+        "outcome": "있음",
+        "scope": "의미 바뀜",
+        "attribution": "해당 없음"
+      }
+    },
+    "directed-library-undecided-both": {
+      "sourceKey": "E05",
+      "slots": {
+        "change": "의미 바뀜",
+        "audience": "해당 없음",
+        "terms": "의미 바뀜",
+        "unchanged": "해당 없음"
+      }
+    },
+    "directed-library-undecided-preserved": {
+      "sourceKey": "E05",
+      "slots": {
+        "change": "있음",
+        "audience": "해당 없음",
+        "terms": "있음",
+        "unchanged": "해당 없음"
+      }
+    },
+    "descriptive-repetition-same-fact": {
+      "sourceKey": "E06",
+      "slots": {
+        "change": "있음",
+        "audience": "해당 없음",
+        "terms": "있음",
+        "unchanged": "해당 없음"
+      }
+    },
+    "descriptive-repetition-new-condition": {
+      "sourceKey": "E07",
+      "slots": {
+        "change": "있음",
+        "audience": "해당 없음",
+        "terms": "있음",
+        "unchanged": "해당 없음"
+      }
+    },
+    "descriptive-repetition-hook-reason": {
+      "sourceKey": "E08",
+      "slots": {}
+    },
+    "descriptive-shortus-004-acquittal": {
+      "sourceKey": "E09",
+      "slots": {
+        "event": "있음",
+        "authority": "있음",
+        "action": "있음",
+        "certainty": "있음"
+      }
+    }
+  }
+}

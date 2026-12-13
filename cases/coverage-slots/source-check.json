@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-12-12T06:04:35.866Z",
+  "url": "https://www.yna.co.kr/view/AKR20261210127200065",
+  "measuredSourceSha256": "d71a34daba2a3ac09d58b9f247cf2b963ecd7f6e041e026d66a2987e9d39b735",
+  "productionSourceSha256": "d71a34daba2a3ac09d58b9f247cf2b963ecd7f6e041e026d66a2987e9d39b735",
+  "same": true,
+  "sourceLength": 565,
+  "note": "측정 후 production articleText로 재확인. 기사 본문은 저장하지 않음."
+}

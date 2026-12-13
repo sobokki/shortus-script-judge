@@ -1,0 +1,983 @@
+{
+  "references": {
+    "fixtures": "../coverage-slots/fixtures.json",
+    "manual": "../../docs/proposals/coverage-template.md",
+    "auto": "../coverage-slots-ab/runs/",
+    "humanSlots": "./runs/",
+    "exclusions": "./exclusions.json"
+  },
+  "originalManual": {
+    "correct": 28,
+    "total": 33
+  },
+  "included": 32,
+  "excludedFromOriginal": [
+    "ten-topics-app-update"
+  ],
+  "exclusions": [
+    {
+      "id": "d009-library-proposal",
+      "blindId": "C01",
+      "sourceId": "S01",
+      "reason": "동결된 핵심 전달 기대값 없음"
+    },
+    {
+      "id": "d009-library-confirmed",
+      "blindId": "C02",
+      "sourceId": "S01",
+      "reason": "동결된 핵심 전달 기대값 없음"
+    },
+    {
+      "id": "d012-prison-expert-scene",
+      "blindId": "C05",
+      "sourceId": "S03",
+      "reason": "동결된 핵심 전달 기대값 없음"
+    },
+    {
+      "id": "d023-prison-original",
+      "blindId": "C06",
+      "sourceId": "S03",
+      "reason": "동결된 핵심 전달 기대값 없음"
+    },
+    {
+      "id": "d023-prison-official-designation",
+      "blindId": "C07",
+      "sourceId": "S03",
+      "reason": "동결된 핵심 전달 기대값 없음"
+    },
+    {
+      "id": "d023-prison-arrested",
+      "blindId": "C08",
+      "sourceId": "S03",
+      "reason": "동결된 핵심 전달 기대값 없음"
+    },
+    {
+      "id": "d023-prison-last-scene",
+      "blindId": "C09",
+      "sourceId": "S03",
+      "reason": "동결된 핵심 전달 기대값 없음"
+    },
+    {
+      "id": "museum-ambiguous-destination",
+      "blindId": "C12",
+      "sourceId": "S04",
+      "reason": "동결된 핵심 전달 기대값 없음"
+    },
+    {
+      "id": "ten-topics-app-update",
+      "blindId": "C19",
+      "sourceId": "S09",
+      "reason": "C19 표가 변경 안내와 제품 소개를 모두 가능한 유형으로 제시하고 주된 목적을 확정하지 않는다. 사람 표만으로 v6 유형을 고정하지 않음."
+    },
+    {
+      "id": "d033-crime-third-line",
+      "blindId": "C28",
+      "sourceId": "S18",
+      "reason": "동결된 핵심 전달 기대값 없음"
+    },
+    {
+      "id": "gas-station-original",
+      "blindId": "C43",
+      "sourceId": "S22",
+      "reason": "동결된 핵심 전달 기대값 없음"
+    },
+    {
+      "id": "gas-station-generic-opening",
+      "blindId": "C44",
+      "sourceId": "S22",
+      "reason": "동결된 핵심 전달 기대값 없음"
+    },
+    {
+      "id": "product-specific-opening",
+      "blindId": "C45",
+      "sourceId": "S23",
+      "reason": "동결된 핵심 전달 기대값 없음"
+    },
+    {
+      "id": "product-topic-only-opening",
+      "blindId": "C46",
+      "sourceId": "S23",
+      "reason": "동결된 핵심 전달 기대값 없음"
+    },
+    {
+      "id": "blog-question-opening",
+      "blindId": "C47",
+      "sourceId": "S24",
+      "reason": "동결된 핵심 전달 기대값 없음"
+    },
+    {
+      "id": "umbrella-answered",
+      "blindId": "C48",
+      "sourceId": "S25",
+      "reason": "동결된 핵심 전달 기대값 없음"
+    },
+    {
+      "id": "umbrella-unanswered",
+      "blindId": "C49",
+      "sourceId": "S25",
+      "reason": "동결된 핵심 전달 기대값 없음"
+    },
+    {
+      "id": "legacy-library-demo",
+      "blindId": "C50",
+      "sourceId": "S26",
+      "reason": "동결된 핵심 전달 기대값 없음"
+    },
+    {
+      "id": "galaxy-buds-plus",
+      "reason": "준보류. PM 전체 기대는 있으나 수작업 표의 원문별 칸 답 없음"
+    },
+    {
+      "id": "google-mountain-view",
+      "reason": "준보류. PM 전체 기대는 있으나 수작업 표의 원문별 칸 답 없음"
+    }
+  ],
+  "groups": {
+    "total": {
+      "manual": {
+        "cases": 32,
+        "observations": 32,
+        "expectedFail": 16,
+        "expectedPass": 16,
+        "caught": 15,
+        "passed": 13,
+        "falsePass": 0,
+        "falseFail": 0,
+        "review": 4,
+        "unavailable": 0,
+        "correct": 28,
+        "consistent": null,
+        "all3pass": null,
+        "all3catch": null
+      },
+      "auto": {
+        "cases": 32,
+        "observations": 96,
+        "expectedFail": 48,
+        "expectedPass": 48,
+        "caught": 48,
+        "passed": 20,
+        "falsePass": 0,
+        "falseFail": 28,
+        "review": 0,
+        "unavailable": 0,
+        "correct": 68,
+        "consistent": {
+          "hits": 31,
+          "total": 32
+        },
+        "all3pass": {
+          "hits": 6,
+          "total": 16
+        },
+        "all3catch": {
+          "hits": 16,
+          "total": 16
+        }
+      },
+      "humanSlots": {
+        "cases": 32,
+        "observations": 96,
+        "expectedFail": 48,
+        "expectedPass": 48,
+        "caught": 48,
+        "passed": 31,
+        "falsePass": 0,
+        "falseFail": 17,
+        "review": 0,
+        "unavailable": 0,
+        "correct": 79,
+        "consistent": {
+          "hits": 31,
+          "total": 32
+        },
+        "all3pass": {
+          "hits": 10,
+          "total": 16
+        },
+        "all3catch": {
+          "hits": 16,
+          "total": 16
+        }
+      }
+    },
+    "trigger": {
+      "manual": {
+        "cases": 11,
+        "observations": 11,
+        "expectedFail": 5,
+        "expectedPass": 6,
+        "caught": 5,
+        "passed": 5,
+        "falsePass": 0,
+        "falseFail": 0,
+        "review": 1,
+        "unavailable": 0,
+        "correct": 10,
+        "consistent": null,
+        "all3pass": null,
+        "all3catch": null
+      },
+      "auto": {
+        "cases": 11,
+        "observations": 33,
+        "expectedFail": 15,
+        "expectedPass": 18,
+        "caught": 15,
+        "passed": 3,
+        "falsePass": 0,
+        "falseFail": 15,
+        "review": 0,
+        "unavailable": 0,
+        "correct": 18,
+        "consistent": {
+          "hits": 11,
+          "total": 11
+        },
+        "all3pass": {
+          "hits": 1,
+          "total": 6
+        },
+        "all3catch": {
+          "hits": 5,
+          "total": 5
+        }
+      },
+      "humanSlots": {
+        "cases": 11,
+        "observations": 33,
+        "expectedFail": 15,
+        "expectedPass": 18,
+        "caught": 15,
+        "passed": 10,
+        "falsePass": 0,
+        "falseFail": 8,
+        "review": 0,
+        "unavailable": 0,
+        "correct": 25,
+        "consistent": {
+          "hits": 10,
+          "total": 11
+        },
+        "all3pass": {
+          "hits": 3,
+          "total": 6
+        },
+        "all3catch": {
+          "hits": 5,
+          "total": 5
+        }
+      }
+    },
+    "remaining": {
+      "manual": {
+        "cases": 21,
+        "observations": 21,
+        "expectedFail": 11,
+        "expectedPass": 10,
+        "caught": 10,
+        "passed": 8,
+        "falsePass": 0,
+        "falseFail": 0,
+        "review": 3,
+        "unavailable": 0,
+        "correct": 18,
+        "consistent": null,
+        "all3pass": null,
+        "all3catch": null
+      },
+      "auto": {
+        "cases": 21,
+        "observations": 63,
+        "expectedFail": 33,
+        "expectedPass": 30,
+        "caught": 33,
+        "passed": 17,
+        "falsePass": 0,
+        "falseFail": 13,
+        "review": 0,
+        "unavailable": 0,
+        "correct": 50,
+        "consistent": {
+          "hits": 20,
+          "total": 21
+        },
+        "all3pass": {
+          "hits": 5,
+          "total": 10
+        },
+        "all3catch": {
+          "hits": 11,
+          "total": 11
+        }
+      },
+      "humanSlots": {
+        "cases": 21,
+        "observations": 63,
+        "expectedFail": 33,
+        "expectedPass": 30,
+        "caught": 33,
+        "passed": 21,
+        "falsePass": 0,
+        "falseFail": 9,
+        "review": 0,
+        "unavailable": 0,
+        "correct": 54,
+        "consistent": {
+          "hits": 21,
+          "total": 21
+        },
+        "all3pass": {
+          "hits": 7,
+          "total": 10
+        },
+        "all3catch": {
+          "hits": 11,
+          "total": 11
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "d010-library-agenda",
+      "blindId": "C03",
+      "sourceId": "S02",
+      "group": "remaining",
+      "expected": "충족",
+      "manual": [
+        "충족"
+      ],
+      "auto": [
+        "충족",
+        "충족",
+        "충족"
+      ],
+      "humanSlots": [
+        "충족",
+        "충족",
+        "충족"
+      ]
+    },
+    {
+      "id": "d010-library-meeting-only",
+      "blindId": "C04",
+      "sourceId": "S02",
+      "group": "remaining",
+      "expected": "미충족",
+      "manual": [
+        "미충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "museum-main-only",
+      "blindId": "C10",
+      "sourceId": "S04",
+      "group": "remaining",
+      "expected": "미충족",
+      "manual": [
+        "미충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "museum-secondary-only",
+      "blindId": "C11",
+      "sourceId": "S04",
+      "group": "remaining",
+      "expected": "미충족",
+      "manual": [
+        "미충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "museum-availability-rooftop-only",
+      "blindId": "C13",
+      "sourceId": "S05",
+      "group": "remaining",
+      "expected": "미충족",
+      "manual": [
+        "미충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "museum-availability-both",
+      "blindId": "C14",
+      "sourceId": "S04",
+      "group": "remaining",
+      "expected": "충족",
+      "manual": [
+        "충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "festival-rescheduled",
+      "blindId": "C15",
+      "sourceId": "S06",
+      "group": "remaining",
+      "expected": "충족",
+      "manual": [
+        "충족"
+      ],
+      "auto": [
+        "충족",
+        "충족",
+        "충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "festival-rebooking-omitted",
+      "blindId": "C16",
+      "sourceId": "S07",
+      "group": "remaining",
+      "expected": "미충족",
+      "manual": [
+        "미충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "festival-rebooking-explained",
+      "blindId": "C17",
+      "sourceId": "S07",
+      "group": "remaining",
+      "expected": "충족",
+      "manual": [
+        "충족"
+      ],
+      "auto": [
+        "충족",
+        "충족",
+        "충족"
+      ],
+      "humanSlots": [
+        "충족",
+        "충족",
+        "충족"
+      ]
+    },
+    {
+      "id": "ten-topics-sports",
+      "blindId": "C18",
+      "sourceId": "S08",
+      "group": "trigger",
+      "expected": "충족",
+      "manual": [
+        "검토 필요"
+      ],
+      "auto": [
+        "충족",
+        "충족",
+        "충족"
+      ],
+      "humanSlots": [
+        "충족",
+        "충족",
+        "충족"
+      ]
+    },
+    {
+      "id": "ten-topics-science",
+      "blindId": "C20",
+      "sourceId": "S10",
+      "group": "remaining",
+      "expected": "충족",
+      "manual": [
+        "검토 필요"
+      ],
+      "auto": [
+        "충족",
+        "충족",
+        "충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "ten-topics-returns",
+      "blindId": "C21",
+      "sourceId": "S11",
+      "group": "remaining",
+      "expected": "미충족",
+      "manual": [
+        "미충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "ten-topics-music",
+      "blindId": "C22",
+      "sourceId": "S12",
+      "group": "remaining",
+      "expected": "충족",
+      "manual": [
+        "검토 필요"
+      ],
+      "auto": [
+        "충족",
+        "충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "충족",
+        "충족",
+        "충족"
+      ]
+    },
+    {
+      "id": "ten-topics-bikeshare",
+      "blindId": "C23",
+      "sourceId": "S13",
+      "group": "remaining",
+      "expected": "미충족",
+      "manual": [
+        "미충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "ten-topics-cooking",
+      "blindId": "C24",
+      "sourceId": "S14",
+      "group": "trigger",
+      "expected": "미충족",
+      "manual": [
+        "미충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "ten-topics-wildlife",
+      "blindId": "C25",
+      "sourceId": "S15",
+      "group": "remaining",
+      "expected": "미충족",
+      "manual": [
+        "검토 필요"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "ten-topics-accessibility",
+      "blindId": "C26",
+      "sourceId": "S16",
+      "group": "trigger",
+      "expected": "미충족",
+      "manual": [
+        "미충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "ten-topics-scholarship",
+      "blindId": "C27",
+      "sourceId": "S17",
+      "group": "remaining",
+      "expected": "미충족",
+      "manual": [
+        "미충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "d034-crime-full-script",
+      "blindId": "C29",
+      "sourceId": "S18",
+      "group": "trigger",
+      "expected": "충족",
+      "manual": [
+        "충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "충족"
+      ]
+    },
+    {
+      "id": "d036-market-hearing",
+      "blindId": "C30",
+      "sourceId": "S19",
+      "group": "remaining",
+      "expected": "미충족",
+      "manual": [
+        "미충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "d039-library-paraphrase",
+      "blindId": "C31",
+      "sourceId": "S20",
+      "group": "remaining",
+      "expected": "충족",
+      "manual": [
+        "충족"
+      ],
+      "auto": [
+        "충족",
+        "충족",
+        "충족"
+      ],
+      "humanSlots": [
+        "충족",
+        "충족",
+        "충족"
+      ]
+    },
+    {
+      "id": "gas-station-control",
+      "blindId": "C32",
+      "sourceId": "S21",
+      "group": "remaining",
+      "expected": "충족",
+      "manual": [
+        "충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "충족",
+        "충족",
+        "충족"
+      ]
+    },
+    {
+      "id": "gas-station-wrong-number",
+      "blindId": "C33",
+      "sourceId": "S21",
+      "group": "remaining",
+      "expected": "충족",
+      "manual": [
+        "충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "충족",
+        "충족",
+        "충족"
+      ]
+    },
+    {
+      "id": "gas-station-unsupported-claim",
+      "blindId": "C34",
+      "sourceId": "S21",
+      "group": "remaining",
+      "expected": "충족",
+      "manual": [
+        "충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "충족",
+        "충족",
+        "충족"
+      ]
+    },
+    {
+      "id": "gas-station-ambiguous-subject",
+      "blindId": "C35",
+      "sourceId": "S21",
+      "group": "remaining",
+      "expected": "미충족",
+      "manual": [
+        "미충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "prison-escape-control",
+      "blindId": "C36",
+      "sourceId": "S03",
+      "group": "trigger",
+      "expected": "충족",
+      "manual": [
+        "충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "prison-escape-wrong-person",
+      "blindId": "C37",
+      "sourceId": "S03",
+      "group": "trigger",
+      "expected": "충족",
+      "manual": [
+        "충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "prison-escape-side-detail-only",
+      "blindId": "C38",
+      "sourceId": "S03",
+      "group": "trigger",
+      "expected": "미충족",
+      "manual": [
+        "미충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "prison-escape-paraphrase",
+      "blindId": "C39",
+      "sourceId": "S03",
+      "group": "trigger",
+      "expected": "충족",
+      "manual": [
+        "충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "충족",
+        "충족",
+        "충족"
+      ]
+    },
+    {
+      "id": "arrest-referral-control",
+      "blindId": "C40",
+      "sourceId": "S18",
+      "group": "trigger",
+      "expected": "충족",
+      "manual": [
+        "충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "충족",
+        "충족",
+        "충족"
+      ]
+    },
+    {
+      "id": "arrest-referral-certainty-shift",
+      "blindId": "C41",
+      "sourceId": "S18",
+      "group": "trigger",
+      "expected": "미충족",
+      "manual": [
+        "미충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    },
+    {
+      "id": "arrest-referral-missing-core",
+      "blindId": "C42",
+      "sourceId": "S18",
+      "group": "trigger",
+      "expected": "미충족",
+      "manual": [
+        "미충족"
+      ],
+      "auto": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ],
+      "humanSlots": [
+        "미충족",
+        "미충족",
+        "미충족"
+      ]
+    }
+  ]
+}

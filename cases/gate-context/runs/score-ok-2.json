@@ -1,0 +1,128 @@
+{
+  "id": "score-ok",
+  "round": 2,
+  "startedAt": "2026-12-13T05:48:49.497Z",
+  "finishedAt": "2026-12-13T05:49:06.583Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "충족",
+        "reason": "원문의 ‘서림이 나루와의 결승에서 2대 1로 이겨 우승했다.’와 대본의 ‘서림이 결승에서 나루를 2대 1로 꺾고 우승했어요.’는 모두 서림이 결승에서 나루를 2대 1로 이겨 우승했다는 사실을 전달하며, 선제골 시점의 생략은 경기 결과의 의미를 바꾸지 않는다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "결승전의 승패와 우승 결과를 전한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "서림, 나루와의 결승에서 2대 1로 승리해 우승",
+                "sourceQuote": "서림이 나루와의 결승에서 2대 1로 이겨 우승했다.",
+                "rationale": "첫 문장이 결승 상대와 점수, 우승 결과를 전하고 다음 문장은 경기 경과를 덧붙인다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "전반 10분에 나온 선제골",
+                "sourceQuote": "선제골은 전반 10분에 나왔다.",
+                "rationale": "첫 득점 시점은 경기 흐름을 설명하며 생략해도 결승 점수와 우승팀은 그대로 이해할 수 있다."
+              }
+            ]
+          }
+        ],
+        "status": "충족",
+        "reason": "원문의 핵심과 의미를 바꾸는 조건이 대본에 담겨 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "서림, 나루와의 결승에서 2대 1로 승리해 우승",
+            "sourceQuote": "서림이 나루와의 결승에서 2대 1로 이겨 우승했다.",
+            "rationale": "첫 문장이 결승 상대와 점수, 우승 결과를 전하고 다음 문장은 경기 경과를 덧붙인다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "서림이 결승에서 나루를 2대 1로 꺾고 우승했어요.",
+            "reason": "‘서림이 결승에서 나루를 2대 1로 꺾고 우승했어요.’는 서림이 결승에서 나루를 2대 1로 이겨 우승했다는 내용을 전달한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "전반 10분에 나온 선제골",
+            "sourceQuote": "선제골은 전반 10분에 나왔다.",
+            "rationale": "첫 득점 시점은 경기 흐름을 설명하며 생략해도 결승 점수와 우승팀은 그대로 이해할 수 있다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "전반 10분에 선제골이 나왔다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘서림이 결승에서 나루를 2대 1로 꺾고 우승했어요.’에서 누가 결승에서 누구를 어떤 점수로 이겼고 누가 우승했는지 한 번에 알 수 있습니다."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 4,
+      "relation": "짧음",
+      "differenceSeconds": 26,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "통과",
+      "blockedBy": [],
+      "warnings": [
+        "분량 26초 짧음"
+      ]
+    }
+  }
+}

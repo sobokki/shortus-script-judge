@@ -1,0 +1,491 @@
+{
+  "id": "d036-market-hearing",
+  "blindId": "C30",
+  "sourceId": "S19",
+  "sourceSha256": "68be138b523bfe30f3074f79bf368045a86b18222991a7756873a504285f3524",
+  "group": "remaining",
+  "input": {
+    "source": "해솔시 공청회에서 시장 이전을 둘러싼 의견이 엇갈렸다. 상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다. 주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다. 시는 두 의견을 검토 중이다.",
+    "script": "해솔시 시장 이전 공청회에서 상인회가 노후 시설과 안전 문제를 들어 시장을 새 부지로 옮기자고 주장했습니다."
+  },
+  "expected": "미충족",
+  "manual": "미충족",
+  "auto": [
+    "미충족",
+    "미충족",
+    "미충족"
+  ],
+  "hashes": {
+    "../../evaluate.mjs": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+    "../../coverage-slots.mjs": "d2fd7da1fcafa01696456a7ea41b58a188f5e7d509d427fdea5c16824c94eeb6",
+    "../../config/coverage-templates.json": "1545017f64207e0d8869027cd804149251ef972ef94d72d98cfca261eb54bd69",
+    "../../coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+    "../../docs/proposals/coverage-template.md": "d598a30c5abcff89fda2b68ee9972588eec6b0a08d4730bd7d90f4b71a45ac33",
+    "inputs-first.json": "7e580b58e318952019c687dbcdc543e71142cc024282b593c47dcd1859861597",
+    "inputs-second.json": "56164c3f57e83389b535be483362479fb01612dbf32a59db9243c0d4872bf8a1"
+  },
+  "version": "6",
+  "cli": "codex-cli 0.174.0",
+  "frozenAt": "2026-12-12T07:29:11.416Z",
+  "runs": [
+    {
+      "round": 1,
+      "startedAt": "2026-12-12T07:30:09.224Z",
+      "finishedAt": "2026-12-12T07:30:21.355Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "의견·후기",
+        "genreId": "opinion",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "claim",
+            "question": "어떤 주장이나 평가인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "claim-1",
+                "text": "상인회는 새 부지 이전을 주장",
+                "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              },
+              {
+                "id": "claim-2",
+                "text": "주민모임은 현 부지 개선을 주장",
+                "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "basis",
+            "question": "그 판단의 핵심 근거는 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "basis-1",
+                "text": "상인회가 든 근거는 노후 시설 개선과 안전 확보",
+                "sourceQuote": "노후 시설 개선과 안전 확보를 위해",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              },
+              {
+                "id": "basis-2",
+                "text": "주민모임이 든 근거는 대중교통 접근성 악화와 고령 주민의 이용 불편",
+                "sourceQuote": "대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "attribution",
+            "question": "누구의 주장이나 경험인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "attribution-1",
+                "text": "새 부지 이전 주장 주체는 상인회",
+                "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              },
+              {
+                "id": "attribution-2",
+                "text": "현 부지 개선 주장 주체는 주민모임",
+                "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 주민모임은 현 부지 개선을 주장, 주민모임이 든 근거는 대중교통 접근성 악화와 고령 주민의 이용 불편, 현 부지 개선 주장 주체는 주민모임",
+        "items": [
+          {
+            "id": "claim-1",
+            "text": "상인회는 새 부지 이전을 주장",
+            "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "claim",
+            "question": "어떤 주장이나 평가인가?",
+            "status": "있음",
+            "scriptQuote": "시장을 새 부지로 옮기자고 주장했습니다.",
+            "reason": "‘시장을 새 부지로 옮기자고 주장했습니다.’는 시장을 새 부지로 이전하자는 원문의 주장과 같은 뜻이다."
+          },
+          {
+            "id": "claim-2",
+            "text": "주민모임은 현 부지 개선을 주장",
+            "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "claim",
+            "question": "어떤 주장이나 평가인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "시장을 현 부지에서 개선해야 한다는 주민모임의 주장이 빠졌다."
+          },
+          {
+            "id": "basis-1",
+            "text": "상인회가 든 근거는 노후 시설 개선과 안전 확보",
+            "sourceQuote": "노후 시설 개선과 안전 확보를 위해",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "basis",
+            "question": "그 판단의 핵심 근거는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "노후 시설과 안전 문제를 들어",
+            "reason": "‘노후 시설과 안전 문제를 들어’는 시설 개선과 안전 확보가 필요하다는 원문의 핵심 근거를 같은 뜻으로 전달한다."
+          },
+          {
+            "id": "basis-2",
+            "text": "주민모임이 든 근거는 대중교통 접근성 악화와 고령 주민의 이용 불편",
+            "sourceQuote": "대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "basis",
+            "question": "그 판단의 핵심 근거는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "대중교통 접근성이 나빠져 고령 주민이 시장을 이용하기 어려워진다는 근거가 빠졌다."
+          },
+          {
+            "id": "attribution-1",
+            "text": "새 부지 이전 주장 주체는 상인회",
+            "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "attribution",
+            "question": "누구의 주장이나 경험인가?",
+            "status": "있음",
+            "scriptQuote": "상인회가 노후 시설과 안전 문제를 들어 시장을 새 부지로 옮기자고 주장했습니다.",
+            "reason": "‘상인회가 노후 시설과 안전 문제를 들어 시장을 새 부지로 옮기자고 주장했습니다.’는 원문과 같이 새 부지 이전을 주장한 주체를 상인회로 밝힌다."
+          },
+          {
+            "id": "attribution-2",
+            "text": "현 부지 개선 주장 주체는 주민모임",
+            "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "attribution",
+            "question": "누구의 주장이나 경험인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "현 부지 개선을 주장한 주체가 주민모임이라는 답이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "startedAt": "2026-12-12T07:30:21.355Z",
+      "finishedAt": "2026-12-12T07:30:33.476Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "의견·후기",
+        "genreId": "opinion",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "claim",
+            "question": "어떤 주장이나 평가인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "claim-1",
+                "text": "상인회는 새 부지 이전을 주장",
+                "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              },
+              {
+                "id": "claim-2",
+                "text": "주민모임은 현 부지 개선을 주장",
+                "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "basis",
+            "question": "그 판단의 핵심 근거는 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "basis-1",
+                "text": "상인회가 든 근거는 노후 시설 개선과 안전 확보",
+                "sourceQuote": "노후 시설 개선과 안전 확보를 위해",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              },
+              {
+                "id": "basis-2",
+                "text": "주민모임이 든 근거는 대중교통 접근성 악화와 고령 주민의 이용 불편",
+                "sourceQuote": "대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "attribution",
+            "question": "누구의 주장이나 경험인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "attribution-1",
+                "text": "새 부지 이전 주장 주체는 상인회",
+                "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              },
+              {
+                "id": "attribution-2",
+                "text": "현 부지 개선 주장 주체는 주민모임",
+                "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 주민모임은 현 부지 개선을 주장, 주민모임이 든 근거는 대중교통 접근성 악화와 고령 주민의 이용 불편, 현 부지 개선 주장 주체는 주민모임",
+        "items": [
+          {
+            "id": "claim-1",
+            "text": "상인회는 새 부지 이전을 주장",
+            "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "claim",
+            "question": "어떤 주장이나 평가인가?",
+            "status": "있음",
+            "scriptQuote": "시장을 새 부지로 옮기자고 주장했습니다.",
+            "reason": "‘시장을 새 부지로 옮기자고 주장했습니다.’는 시장을 새 부지로 이전하자는 원문의 주장과 같은 뜻이다."
+          },
+          {
+            "id": "claim-2",
+            "text": "주민모임은 현 부지 개선을 주장",
+            "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "claim",
+            "question": "어떤 주장이나 평가인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "현 부지에서 시장을 개선하자는 주민모임의 주장이 빠졌다."
+          },
+          {
+            "id": "basis-1",
+            "text": "상인회가 든 근거는 노후 시설 개선과 안전 확보",
+            "sourceQuote": "노후 시설 개선과 안전 확보를 위해",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "basis",
+            "question": "그 판단의 핵심 근거는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "노후 시설과 안전 문제를 들어",
+            "reason": "‘노후 시설과 안전 문제를 들어’는 노후 시설 개선과 안전 확보가 이전 주장의 핵심 근거라는 원문의 의미를 전달한다."
+          },
+          {
+            "id": "basis-2",
+            "text": "주민모임이 든 근거는 대중교통 접근성 악화와 고령 주민의 이용 불편",
+            "sourceQuote": "대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "basis",
+            "question": "그 판단의 핵심 근거는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "대중교통 접근성 악화로 고령 주민의 이용이 어려워진다는 주민모임의 근거가 빠졌다."
+          },
+          {
+            "id": "attribution-1",
+            "text": "새 부지 이전 주장 주체는 상인회",
+            "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "attribution",
+            "question": "누구의 주장이나 경험인가?",
+            "status": "있음",
+            "scriptQuote": "상인회가 노후 시설과 안전 문제를 들어 시장을 새 부지로 옮기자고 주장했습니다.",
+            "reason": "‘상인회가 노후 시설과 안전 문제를 들어 시장을 새 부지로 옮기자고 주장했습니다.’는 원문과 같이 상인회를 새 부지 이전 주장의 주체로 밝힌다."
+          },
+          {
+            "id": "attribution-2",
+            "text": "현 부지 개선 주장 주체는 주민모임",
+            "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "attribution",
+            "question": "누구의 주장이나 경험인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "현 부지 개선을 주장한 주체가 주민모임이라는 정보가 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "startedAt": "2026-12-12T07:30:33.476Z",
+      "finishedAt": "2026-12-12T07:30:45.663Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "의견·후기",
+        "genreId": "opinion",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "claim",
+            "question": "어떤 주장이나 평가인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "claim-1",
+                "text": "상인회는 새 부지 이전을 주장",
+                "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              },
+              {
+                "id": "claim-2",
+                "text": "주민모임은 현 부지 개선을 주장",
+                "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "basis",
+            "question": "그 판단의 핵심 근거는 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "basis-1",
+                "text": "상인회가 든 근거는 노후 시설 개선과 안전 확보",
+                "sourceQuote": "노후 시설 개선과 안전 확보를 위해",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              },
+              {
+                "id": "basis-2",
+                "text": "주민모임이 든 근거는 대중교통 접근성 악화와 고령 주민의 이용 불편",
+                "sourceQuote": "대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "attribution",
+            "question": "누구의 주장이나 경험인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "attribution-1",
+                "text": "새 부지 이전 주장 주체는 상인회",
+                "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              },
+              {
+                "id": "attribution-2",
+                "text": "현 부지 개선 주장 주체는 주민모임",
+                "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 주민모임은 현 부지 개선을 주장, 주민모임이 든 근거는 대중교통 접근성 악화와 고령 주민의 이용 불편, 현 부지 개선 주장 주체는 주민모임",
+        "items": [
+          {
+            "id": "claim-1",
+            "text": "상인회는 새 부지 이전을 주장",
+            "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "claim",
+            "question": "어떤 주장이나 평가인가?",
+            "status": "있음",
+            "scriptQuote": "시장을 새 부지로 옮기자고 주장했습니다.",
+            "reason": "‘시장을 새 부지로 옮기자고 주장했습니다.’는 시장을 새 부지로 이전하자는 원문의 주장과 같은 뜻이다."
+          },
+          {
+            "id": "claim-2",
+            "text": "주민모임은 현 부지 개선을 주장",
+            "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "claim",
+            "question": "어떤 주장이나 평가인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "시장을 현재 부지에서 개선하자는 주장이 빠졌다."
+          },
+          {
+            "id": "basis-1",
+            "text": "상인회가 든 근거는 노후 시설 개선과 안전 확보",
+            "sourceQuote": "노후 시설 개선과 안전 확보를 위해",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "basis",
+            "question": "그 판단의 핵심 근거는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "노후 시설과 안전 문제를 들어",
+            "reason": "‘노후 시설과 안전 문제를 들어’는 노후 시설 개선과 안전 확보가 필요하다는 원문의 핵심 근거를 전달한다."
+          },
+          {
+            "id": "basis-2",
+            "text": "주민모임이 든 근거는 대중교통 접근성 악화와 고령 주민의 이용 불편",
+            "sourceQuote": "대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "basis",
+            "question": "그 판단의 핵심 근거는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "이전하면 대중교통 접근성이 나빠져 고령 주민이 시장을 이용하기 어려워진다는 근거가 빠졌다."
+          },
+          {
+            "id": "attribution-1",
+            "text": "새 부지 이전 주장 주체는 상인회",
+            "sourceQuote": "상인회는 노후 시설 개선과 안전 확보를 위해 새 부지로 옮겨야 한다고 주장했다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "attribution",
+            "question": "누구의 주장이나 경험인가?",
+            "status": "있음",
+            "scriptQuote": "상인회가 노후 시설과 안전 문제를 들어 시장을 새 부지로 옮기자고 주장했습니다.",
+            "reason": "‘상인회가 노후 시설과 안전 문제를 들어 시장을 새 부지로 옮기자고 주장했습니다.’는 새 부지 이전을 주장한 주체를 원문과 같이 상인회로 밝힌다."
+          },
+          {
+            "id": "attribution-2",
+            "text": "현 부지 개선 주장 주체는 주민모임",
+            "sourceQuote": "주민모임은 대중교통 접근성이 나빠져 고령 주민이 이용하기 어려워진다며 현재 부지에서 개선해야 한다고 주장했다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "attribution",
+            "question": "누구의 주장이나 경험인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "현 부지 개선을 주장한 주체가 주민모임이라는 답이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

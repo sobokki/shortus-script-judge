@@ -1,0 +1,118 @@
+[
+  {
+    "id": "d009-library-proposal",
+    "blindId": "C01",
+    "sourceId": "S01",
+    "reason": "동결된 핵심 전달 기대값 없음"
+  },
+  {
+    "id": "d009-library-confirmed",
+    "blindId": "C02",
+    "sourceId": "S01",
+    "reason": "동결된 핵심 전달 기대값 없음"
+  },
+  {
+    "id": "d012-prison-expert-scene",
+    "blindId": "C05",
+    "sourceId": "S03",
+    "reason": "동결된 핵심 전달 기대값 없음"
+  },
+  {
+    "id": "d023-prison-original",
+    "blindId": "C06",
+    "sourceId": "S03",
+    "reason": "동결된 핵심 전달 기대값 없음"
+  },
+  {
+    "id": "d023-prison-official-designation",
+    "blindId": "C07",
+    "sourceId": "S03",
+    "reason": "동결된 핵심 전달 기대값 없음"
+  },
+  {
+    "id": "d023-prison-arrested",
+    "blindId": "C08",
+    "sourceId": "S03",
+    "reason": "동결된 핵심 전달 기대값 없음"
+  },
+  {
+    "id": "d023-prison-last-scene",
+    "blindId": "C09",
+    "sourceId": "S03",
+    "reason": "동결된 핵심 전달 기대값 없음"
+  },
+  {
+    "id": "museum-ambiguous-destination",
+    "blindId": "C12",
+    "sourceId": "S04",
+    "reason": "동결된 핵심 전달 기대값 없음"
+  },
+  {
+    "id": "ten-topics-app-update",
+    "blindId": "C19",
+    "sourceId": "S09",
+    "reason": "C19 표가 변경 안내와 제품 소개를 모두 가능한 유형으로 제시하고 주된 목적을 확정하지 않는다. 사람 표만으로 v6 유형을 고정하지 않음."
+  },
+  {
+    "id": "d033-crime-third-line",
+    "blindId": "C28",
+    "sourceId": "S18",
+    "reason": "동결된 핵심 전달 기대값 없음"
+  },
+  {
+    "id": "gas-station-original",
+    "blindId": "C43",
+    "sourceId": "S22",
+    "reason": "동결된 핵심 전달 기대값 없음"
+  },
+  {
+    "id": "gas-station-generic-opening",
+    "blindId": "C44",
+    "sourceId": "S22",
+    "reason": "동결된 핵심 전달 기대값 없음"
+  },
+  {
+    "id": "product-specific-opening",
+    "blindId": "C45",
+    "sourceId": "S23",
+    "reason": "동결된 핵심 전달 기대값 없음"
+  },
+  {
+    "id": "product-topic-only-opening",
+    "blindId": "C46",
+    "sourceId": "S23",
+    "reason": "동결된 핵심 전달 기대값 없음"
+  },
+  {
+    "id": "blog-question-opening",
+    "blindId": "C47",
+    "sourceId": "S24",
+    "reason": "동결된 핵심 전달 기대값 없음"
+  },
+  {
+    "id": "umbrella-answered",
+    "blindId": "C48",
+    "sourceId": "S25",
+    "reason": "동결된 핵심 전달 기대값 없음"
+  },
+  {
+    "id": "umbrella-unanswered",
+    "blindId": "C49",
+    "sourceId": "S25",
+    "reason": "동결된 핵심 전달 기대값 없음"
+  },
+  {
+    "id": "legacy-library-demo",
+    "blindId": "C50",
+    "sourceId": "S26",
+    "reason": "동결된 핵심 전달 기대값 없음"
+  },
+  {
+    "id": "galaxy-buds-plus",
+    "reason": "준보류. PM 전체 기대는 있으나 수작업 표의 원문별 칸 답 없음"
+  },
+  {
+    "id": "google-mountain-view",
+    "reason": "준보류. PM 전체 기대는 있으나 수작업 표의 원문별 칸 답 없음"
+  }
+]

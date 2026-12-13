@@ -1,0 +1,170 @@
+{
+  "id": "two-news-ok",
+  "round": 1,
+  "startedAt": "2026-12-13T05:11:43.755Z",
+  "finishedAt": "2026-12-13T05:13:39.506Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "충족",
+        "reason": "원문의 ‘두 변경 모두 같은 날 적용된다.’에서 검색 기능 추가와 요금 인상이 같은 날 적용된다는 세부 사항은 대본의 ‘다음 달엔 음성 메모를 검색할 수 있어요. 월 요금도 4천 원에서 6천 원으로 올라요.’에서 생략됐지만, 대본은 두 변경을 다음 달 소식으로 묶고 인상 전후 요금을 정확히 전달한다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "음성 메모 앱의 기능과 월 요금이 어떻게 바뀌고 언제 적용되는지 알리는 내용이다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "음성 메모 앱에 검색 기능 추가",
+                "sourceQuote": "음성 메모 앱에 검색 기능이 추가되고",
+                "rationale": "이용자가 새로 쓸 수 있는 기능을 알리는 주요 변경 사항이다."
+              },
+              {
+                "id": "core-2",
+                "category": "핵심",
+                "text": "음성 메모 앱 월 요금 4천 원에서 6천 원으로 인상",
+                "sourceQuote": "월 요금은 4천 원에서 6천 원으로 오른다.",
+                "rationale": "첫 문장에서 검색 기능 추가와 나란히 제시되며, 이용 비용이 어떻게 바뀌는지 독립적으로 알린다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "두 변경은 다음 달부터 적용",
+                "sourceQuote": "다음 달부터",
+                "rationale": "생략하면 검색 기능을 쓸 수 있고 인상된 월 요금이 적용되는 달을 알 수 없다."
+              },
+              {
+                "id": "condition-2",
+                "category": "조건",
+                "text": "두 변경은 같은 날 적용",
+                "sourceQuote": "두 변경 모두 같은 날 적용된다.",
+                "rationale": "생략하면 다음 달 중 검색 기능이 먼저 추가되거나 요금이 먼저 오를 수 있다고 이해할 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 두 변경은 같은 날 적용",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "음성 메모 앱에 검색 기능 추가",
+            "sourceQuote": "음성 메모 앱에 검색 기능이 추가되고",
+            "rationale": "이용자가 새로 쓸 수 있는 기능을 알리는 주요 변경 사항이다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "다음 달엔 음성 메모를 검색할 수 있어요.",
+            "reason": "‘다음 달엔 음성 메모를 검색할 수 있어요.’는 음성 메모에 검색 기능이 추가된다는 뜻을 전달합니다."
+          },
+          {
+            "id": "core-2",
+            "category": "핵심",
+            "text": "음성 메모 앱 월 요금 4천 원에서 6천 원으로 인상",
+            "sourceQuote": "월 요금은 4천 원에서 6천 원으로 오른다.",
+            "rationale": "첫 문장에서 검색 기능 추가와 나란히 제시되며, 이용 비용이 어떻게 바뀌는지 독립적으로 알린다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "월 요금도 4천 원에서 6천 원으로 올라요.",
+            "reason": "‘월 요금도 4천 원에서 6천 원으로 올라요.’는 앞 문장에서 다룬 음성 메모 서비스의 월 요금이 4천 원에서 6천 원으로 인상된다고 전합니다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "두 변경은 다음 달부터 적용",
+            "sourceQuote": "다음 달부터",
+            "rationale": "생략하면 검색 기능을 쓸 수 있고 인상된 월 요금이 적용되는 달을 알 수 없다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "다음 달엔 음성 메모를 검색할 수 있어요. 월 요금도 4천 원에서 6천 원으로 올라요.",
+            "reason": "‘다음 달엔 음성 메모를 검색할 수 있어요. 월 요금도 4천 원에서 6천 원으로 올라요.’는 첫 문장에서 제시한 다음 달이라는 시점을 이어지는 요금 인상에도 적용합니다."
+          },
+          {
+            "id": "condition-2",
+            "category": "조건",
+            "text": "두 변경은 같은 날 적용",
+            "sourceQuote": "두 변경 모두 같은 날 적용된다.",
+            "rationale": "생략하면 다음 달 중 검색 기능이 먼저 추가되거나 요금이 먼저 오를 수 있다고 이해할 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "검색 기능 추가와 요금 인상이 같은 날 적용된다는 내용이 빠졌습니다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘다음 달엔 음성 메모를 검색할 수 있어요.’에서 검색할 수 있게 되는 대상과 그 시점이 분명하며, 이어지는 문장에서 월 요금이 얼마에서 얼마로 오르는지도 바로 알 수 있어요."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 6.3,
+      "relation": "짧음",
+      "differenceSeconds": 23.7,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "핵심 전달"
+      ],
+      "warnings": [
+        "분량 23.7초 짧음"
+      ]
+    }
+  }
+}

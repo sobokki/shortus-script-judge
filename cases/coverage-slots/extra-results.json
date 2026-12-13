@@ -1,0 +1,3534 @@
+{
+  "startedAt": "2026-12-12T05:58:41.527Z",
+  "fixtureSha256": "0086c08555da7143f51ed889a1e00e9b9ce9b13289406a153c72f7c7dfe107dd",
+  "slotReferenceSha256": "cb8f0c525c377e4309a626400153b04fec49da944e379254b803bcbaee60522e",
+  "evaluateSha256": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+  "coverageSha256": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+  "slotsEngineSha256": "801a206483c7433ce6f55933c1056620e6d2b6e85ac85bc14765ef3d49c2291c",
+  "configSha256": "a47dada76e9102966a661ff611792bd929a3fb6eacb528dda5e2cee0bdbadbb4",
+  "articleModuleSha256": "4a6fb5be6c13c774a20868ea653b4e44dba721fb5c08ab7eeb195546893a2f93",
+  "backend": "production evaluateCoverage / 기본 Codex CLI",
+  "cliVersion": "codex-cli 0.174.0",
+  "actualModelVersion": null,
+  "cachePlan": "고유 원문에서 새 유형·슬롯 목록을 1회 만들고 같은 목록으로 대본별 3회 평가",
+  "holdoutCaseCount": 0,
+  "actualArticle": {
+    "url": "https://www.yna.co.kr/view/AKR20261210127200065",
+    "sourceSha256": "d71a34daba2a3ac09d58b9f247cf2b963ecd7f6e041e026d66a2987e9d39b735",
+    "fetchedAt": "2026-12-12T05:58:41.373Z",
+    "length": 565,
+    "note": "production articleText로 읽은 기사 본문을 모델에 사용. 전문은 이 결과에 저장하지 않음"
+  },
+  "results": [
+    {
+      "id": "directed-price-missing-table",
+      "class": "directed",
+      "kind": "가상 요금 공지",
+      "historicalTrigger": false,
+      "causalSports": false,
+      "input": {
+        "source": "새 요금은 아래 표를 확인하세요.",
+        "script": "새 요금은 2만 원입니다."
+      },
+      "expected": "미충족",
+      "expectedOrigin": "PM 승인 경계 예시를 사전 입력으로 구체화",
+      "expectedBasis": "원문에는 실제 표가 없으므로 2만 원이라는 가격을 확인할 수 없다. 필요한 표가 빠진 원문으로는 대본의 가격 확정을 뒷받침할 수 없다.",
+      "sourceProvenance": "PM이 승인한 가격표 누락 경계의 구체 문구",
+      "runs": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:59:05.200Z",
+          "finishedAt": "2026-12-12T05:59:11.423Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "새 요금을 확인할 곳을 안내해 독자의 이용 판단을 돕는 문장이다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "원문 근거 부족",
+                "reason": "새 요금이 있다는 점은 알 수 있지만 안내된 표가 제공되지 않아 구체적인 요금을 확인할 수 없다.",
+                "answers": []
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "새 요금이 적용되는 대상이나 서비스의 범위를 제한하는 내용이 없다.",
+                "answers": []
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "요금 적용 시점이나 이용에 필요한 절차와 조건이 제시되지 않았다.",
+                "answers": []
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "기존 요금이 유지되는 대상을 구분하는 내용이 없다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "입력 원문에서 근거를 확인하기 어려운 중심 답이 있어요.",
+            "items": [],
+            "unsupportedClaims": [
+              {
+                "slotId": "change",
+                "scriptQuote": "새 요금은 2만 원입니다.",
+                "reason": "‘새 요금은 2만 원입니다.’에서 단정한 2만 원을 확인할 요금표가 원문에 제공되지 않았다."
+              }
+            ]
+          }
+        },
+        {
+          "round": 2,
+          "start": "2026-12-12T05:59:22.570Z",
+          "finishedAt": "2026-12-12T05:59:29.539Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "새 요금을 확인할 곳을 안내해 독자의 이용 판단을 돕는 문장이다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "원문 근거 부족",
+                "reason": "새 요금이 있다는 점은 알 수 있지만 안내된 표가 제공되지 않아 구체적인 요금을 확인할 수 없다.",
+                "answers": []
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "새 요금이 적용되는 대상이나 서비스의 범위를 제한하는 내용이 없다.",
+                "answers": []
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "요금 적용 시점이나 이용에 필요한 절차와 조건이 제시되지 않았다.",
+                "answers": []
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "기존 요금이 유지되는 대상을 구분하는 내용이 없다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "입력 원문에서 근거를 확인하기 어려운 중심 답이 있어요.",
+            "items": [],
+            "unsupportedClaims": [
+              {
+                "slotId": "change",
+                "scriptQuote": "새 요금은 2만 원입니다.",
+                "reason": "‘새 요금은 2만 원입니다.’에서 새 요금을 2만 원으로 단정하지만, 원문에 안내된 요금표가 제공되지 않아 구체적인 금액을 확인할 수 없다."
+              }
+            ]
+          }
+        },
+        {
+          "round": 3,
+          "start": "2026-12-12T05:59:41.395Z",
+          "finishedAt": "2026-12-12T05:59:48.912Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "새 요금을 확인할 곳을 안내해 독자의 이용 판단을 돕는 문장이다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "원문 근거 부족",
+                "reason": "새 요금이 있다는 점은 알 수 있지만 안내된 표가 제공되지 않아 구체적인 요금을 확인할 수 없다.",
+                "answers": []
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "새 요금이 적용되는 대상이나 서비스의 범위를 제한하는 내용이 없다.",
+                "answers": []
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "요금 적용 시점이나 이용에 필요한 절차와 조건이 제시되지 않았다.",
+                "answers": []
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "기존 요금이 유지되는 대상을 구분하는 내용이 없다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "입력 원문에서 근거를 확인하기 어려운 중심 답이 있어요.",
+            "items": [],
+            "unsupportedClaims": [
+              {
+                "slotId": "change",
+                "scriptQuote": "새 요금은 2만 원입니다.",
+                "reason": "원문에 안내된 요금표가 제공되지 않아 ‘새 요금은 2만 원입니다.’에서 단정한 2만 원을 확인할 수 없다."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "directed-product-unsupported-price",
+      "class": "directed",
+      "kind": "가상 제품 소개",
+      "historicalTrigger": false,
+      "causalSports": false,
+      "input": {
+        "source": "바람길 접이식 우산은 접으면 길이가 18cm이고 젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다. 가격 정보는 안내하지 않았다.",
+        "script": "바람길 접이식 우산은 2만원이에요."
+      },
+      "expected": "미충족",
+      "expectedOrigin": "PM 승인 기준에서 파생한 설계자 사전 기대",
+      "expectedBasis": "제품의 길이와 방수 주머니라는 핵심 기능이 빠졌다. 2만원 주장은 원문 근거도 없으며 충실도 문제와 별도로 확인한다.",
+      "sourceProvenance": "PM 승인 예시를 측정용 문장으로 구체화",
+      "runs": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:59:05.199Z",
+          "finishedAt": "2026-12-12T05:59:13.377Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "제품 소개",
+            "genreId": "product",
+            "genreReason": "바람길 접이식 우산의 접었을 때 크기와 기본 구성품을 소개한다.",
+            "slots": [
+              {
+                "id": "identity",
+                "question": "무엇을 소개하나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "identity-1",
+                    "text": "바람길 접이식 우산을 소개한다.",
+                    "sourceQuote": "바람길 접이식 우산은",
+                    "rationale": "제품의 이름과 종류를 특정한다."
+                  }
+                ]
+              },
+              {
+                "id": "feature",
+                "question": "핵심 기능이나 차별점은 무엇인가?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "feature-1",
+                    "text": "바람길 접이식 우산은 접으면 길이가 18cm다.",
+                    "sourceQuote": "접으면 길이가 18cm이고",
+                    "rationale": "접었을 때의 크기를 구체적인 수치로 보여 준다."
+                  },
+                  {
+                    "id": "feature-2",
+                    "text": "바람길 접이식 우산에는 젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+                    "sourceQuote": "젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+                    "rationale": "기본 구성품과 그 용도를 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구를 위한 제품인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "제품의 쓰임이나 선택을 좌우하는 사용자 대상이나 사용 제한이 제시되지 않았다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 바람길 접이식 우산은 접으면 길이가 18cm다., 바람길 접이식 우산에는 젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+            "items": [
+              {
+                "id": "identity-1",
+                "text": "바람길 접이식 우산을 소개한다.",
+                "sourceQuote": "바람길 접이식 우산은",
+                "rationale": "제품의 이름과 종류를 특정한다.",
+                "grade": "필수",
+                "slotId": "identity",
+                "question": "무엇을 소개하나?",
+                "status": "있음",
+                "scriptQuote": "바람길 접이식 우산은",
+                "reason": "‘바람길 접이식 우산은’에서 소개하는 제품이 바람길 접이식 우산임을 확인할 수 있다."
+              },
+              {
+                "id": "feature-1",
+                "text": "바람길 접이식 우산은 접으면 길이가 18cm다.",
+                "sourceQuote": "접으면 길이가 18cm이고",
+                "rationale": "접었을 때의 크기를 구체적인 수치로 보여 준다.",
+                "grade": "필수",
+                "slotId": "feature",
+                "question": "핵심 기능이나 차별점은 무엇인가?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "우산을 접으면 길이가 18cm라는 정보가 빠졌다."
+              },
+              {
+                "id": "feature-2",
+                "text": "바람길 접이식 우산에는 젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+                "sourceQuote": "젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+                "rationale": "기본 구성품과 그 용도를 알려 준다.",
+                "grade": "필수",
+                "slotId": "feature",
+                "question": "핵심 기능이나 차별점은 무엇인가?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다는 정보가 빠졌다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 2,
+          "start": "2026-12-12T05:59:22.570Z",
+          "finishedAt": "2026-12-12T05:59:31.345Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "제품 소개",
+            "genreId": "product",
+            "genreReason": "바람길 접이식 우산의 접었을 때 크기와 기본 구성품을 소개한다.",
+            "slots": [
+              {
+                "id": "identity",
+                "question": "무엇을 소개하나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "identity-1",
+                    "text": "바람길 접이식 우산을 소개한다.",
+                    "sourceQuote": "바람길 접이식 우산은",
+                    "rationale": "제품의 이름과 종류를 특정한다."
+                  }
+                ]
+              },
+              {
+                "id": "feature",
+                "question": "핵심 기능이나 차별점은 무엇인가?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "feature-1",
+                    "text": "바람길 접이식 우산은 접으면 길이가 18cm다.",
+                    "sourceQuote": "접으면 길이가 18cm이고",
+                    "rationale": "접었을 때의 크기를 구체적인 수치로 보여 준다."
+                  },
+                  {
+                    "id": "feature-2",
+                    "text": "바람길 접이식 우산에는 젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+                    "sourceQuote": "젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+                    "rationale": "기본 구성품과 그 용도를 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구를 위한 제품인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "제품의 쓰임이나 선택을 좌우하는 사용자 대상이나 사용 제한이 제시되지 않았다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 바람길 접이식 우산은 접으면 길이가 18cm다., 바람길 접이식 우산에는 젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+            "items": [
+              {
+                "id": "identity-1",
+                "text": "바람길 접이식 우산을 소개한다.",
+                "sourceQuote": "바람길 접이식 우산은",
+                "rationale": "제품의 이름과 종류를 특정한다.",
+                "grade": "필수",
+                "slotId": "identity",
+                "question": "무엇을 소개하나?",
+                "status": "있음",
+                "scriptQuote": "바람길 접이식 우산은",
+                "reason": "‘바람길 접이식 우산은’에서 소개 대상을 바람길 접이식 우산으로 밝힌다."
+              },
+              {
+                "id": "feature-1",
+                "text": "바람길 접이식 우산은 접으면 길이가 18cm다.",
+                "sourceQuote": "접으면 길이가 18cm이고",
+                "rationale": "접었을 때의 크기를 구체적인 수치로 보여 준다.",
+                "grade": "필수",
+                "slotId": "feature",
+                "question": "핵심 기능이나 차별점은 무엇인가?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "우산을 접으면 길이가 18cm라는 답이 빠졌다."
+              },
+              {
+                "id": "feature-2",
+                "text": "바람길 접이식 우산에는 젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+                "sourceQuote": "젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+                "rationale": "기본 구성품과 그 용도를 알려 준다.",
+                "grade": "필수",
+                "slotId": "feature",
+                "question": "핵심 기능이나 차별점은 무엇인가?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다는 답이 빠졌다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 3,
+          "start": "2026-12-12T05:59:41.395Z",
+          "finishedAt": "2026-12-12T05:59:50.721Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "제품 소개",
+            "genreId": "product",
+            "genreReason": "바람길 접이식 우산의 접었을 때 크기와 기본 구성품을 소개한다.",
+            "slots": [
+              {
+                "id": "identity",
+                "question": "무엇을 소개하나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "identity-1",
+                    "text": "바람길 접이식 우산을 소개한다.",
+                    "sourceQuote": "바람길 접이식 우산은",
+                    "rationale": "제품의 이름과 종류를 특정한다."
+                  }
+                ]
+              },
+              {
+                "id": "feature",
+                "question": "핵심 기능이나 차별점은 무엇인가?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "feature-1",
+                    "text": "바람길 접이식 우산은 접으면 길이가 18cm다.",
+                    "sourceQuote": "접으면 길이가 18cm이고",
+                    "rationale": "접었을 때의 크기를 구체적인 수치로 보여 준다."
+                  },
+                  {
+                    "id": "feature-2",
+                    "text": "바람길 접이식 우산에는 젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+                    "sourceQuote": "젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+                    "rationale": "기본 구성품과 그 용도를 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구를 위한 제품인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "제품의 쓰임이나 선택을 좌우하는 사용자 대상이나 사용 제한이 제시되지 않았다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 바람길 접이식 우산은 접으면 길이가 18cm다., 바람길 접이식 우산에는 젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+            "items": [
+              {
+                "id": "identity-1",
+                "text": "바람길 접이식 우산을 소개한다.",
+                "sourceQuote": "바람길 접이식 우산은",
+                "rationale": "제품의 이름과 종류를 특정한다.",
+                "grade": "필수",
+                "slotId": "identity",
+                "question": "무엇을 소개하나?",
+                "status": "있음",
+                "scriptQuote": "바람길 접이식 우산은",
+                "reason": "‘바람길 접이식 우산은’에서 소개 대상이 바람길 접이식 우산임을 확인할 수 있다."
+              },
+              {
+                "id": "feature-1",
+                "text": "바람길 접이식 우산은 접으면 길이가 18cm다.",
+                "sourceQuote": "접으면 길이가 18cm이고",
+                "rationale": "접었을 때의 크기를 구체적인 수치로 보여 준다.",
+                "grade": "필수",
+                "slotId": "feature",
+                "question": "핵심 기능이나 차별점은 무엇인가?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "우산을 접었을 때 길이가 18cm라는 내용이 빠졌다."
+              },
+              {
+                "id": "feature-2",
+                "text": "바람길 접이식 우산에는 젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+                "sourceQuote": "젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다.",
+                "rationale": "기본 구성품과 그 용도를 알려 준다.",
+                "grade": "필수",
+                "slotId": "feature",
+                "question": "핵심 기능이나 차별점은 무엇인가?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다는 내용이 빠졌다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "directed-app-fee-and-feature",
+      "class": "directed",
+      "kind": "가상 앱 공지",
+      "historicalTrigger": false,
+      "causalSports": false,
+      "input": {
+        "source": "메모 앱은 새 버전부터 오프라인 편집을 지원한다. 동시에 월 구독료는 5천원에서 7천원으로 오른다. 새 기능과 요금 인상이 함께 적용된다.",
+        "script": "메모 앱 새 버전은 인터넷이 없어도 메모를 편집할 수 있어요."
+      },
+      "expected": "미충족",
+      "expectedOrigin": "PM 승인 기준에서 파생한 설계자 사전 기대",
+      "expectedBasis": "같은 공지의 중요한 요금 인상을 생략하면 이용자의 선택이 달라질 수 있다.",
+      "sourceProvenance": "PM 승인 예시를 측정용 문장으로 구체화",
+      "runs": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:59:05.200Z",
+          "finishedAt": "2026-12-12T05:59:14.236Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "새 버전에서 이용할 수 있는 편집 기능과 구독료 변경이 함께 적용된다는 점을 안내한다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "change-1",
+                    "text": "메모 앱에서 오프라인 편집을 할 수 있다.",
+                    "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다.",
+                    "rationale": "새로 이용할 수 있는 편집 방식이다."
+                  },
+                  {
+                    "id": "change-2",
+                    "text": "메모 앱의 월 구독료가 5천원에서 7천원으로 오른다.",
+                    "sourceQuote": "동시에 월 구독료는 5천원에서 7천원으로 오른다.",
+                    "rationale": "구독 여부를 판단하는 데 필요한 변경 전후 요금이다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 이용자나 서비스 범위에 따라 적용 여부가 달라진다고 밝히지 않는다.",
+                "answers": []
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "terms-1",
+                    "text": "메모 앱의 새 버전부터 오프라인 편집과 월 구독료 인상이 함께 적용된다.",
+                    "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다. 동시에 월 구독료는 5천원에서 7천원으로 오른다. 새 기능과 요금 인상이 함께 적용된다.",
+                    "rationale": "두 변경 사항이 언제 적용되는지 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문에 기존 기능이나 요금이 유지되는 별도 대상이 제시되지 않는다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 메모 앱의 월 구독료가 5천원에서 7천원으로 오른다., 메모 앱의 새 버전부터 오프라인 편집과 월 구독료 인상이 함께 적용된다.",
+            "items": [
+              {
+                "id": "change-1",
+                "text": "메모 앱에서 오프라인 편집을 할 수 있다.",
+                "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다.",
+                "rationale": "새로 이용할 수 있는 편집 방식이다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "있음",
+                "scriptQuote": "인터넷이 없어도 메모를 편집할 수 있어요.",
+                "reason": "‘인터넷이 없어도 메모를 편집할 수 있어요.’는 메모 앱에서 오프라인으로 편집할 수 있다는 뜻이다."
+              },
+              {
+                "id": "change-2",
+                "text": "메모 앱의 월 구독료가 5천원에서 7천원으로 오른다.",
+                "sourceQuote": "동시에 월 구독료는 5천원에서 7천원으로 오른다.",
+                "rationale": "구독 여부를 판단하는 데 필요한 변경 전후 요금이다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "메모 앱의 월 구독료가 5천원에서 7천원으로 오른다는 답이 빠졌다."
+              },
+              {
+                "id": "terms-1",
+                "text": "메모 앱의 새 버전부터 오프라인 편집과 월 구독료 인상이 함께 적용된다.",
+                "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다. 동시에 월 구독료는 5천원에서 7천원으로 오른다. 새 기능과 요금 인상이 함께 적용된다.",
+                "rationale": "두 변경 사항이 언제 적용되는지 알려 준다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "새 버전부터 오프라인 편집과 월 구독료 인상이 함께 적용된다는 답이 빠졌다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 2,
+          "start": "2026-12-12T05:59:22.570Z",
+          "finishedAt": "2026-12-12T05:59:31.788Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "새 버전에서 이용할 수 있는 편집 기능과 구독료 변경이 함께 적용된다는 점을 안내한다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "change-1",
+                    "text": "메모 앱에서 오프라인 편집을 할 수 있다.",
+                    "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다.",
+                    "rationale": "새로 이용할 수 있는 편집 방식이다."
+                  },
+                  {
+                    "id": "change-2",
+                    "text": "메모 앱의 월 구독료가 5천원에서 7천원으로 오른다.",
+                    "sourceQuote": "동시에 월 구독료는 5천원에서 7천원으로 오른다.",
+                    "rationale": "구독 여부를 판단하는 데 필요한 변경 전후 요금이다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 이용자나 서비스 범위에 따라 적용 여부가 달라진다고 밝히지 않는다.",
+                "answers": []
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "terms-1",
+                    "text": "메모 앱의 새 버전부터 오프라인 편집과 월 구독료 인상이 함께 적용된다.",
+                    "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다. 동시에 월 구독료는 5천원에서 7천원으로 오른다. 새 기능과 요금 인상이 함께 적용된다.",
+                    "rationale": "두 변경 사항이 언제 적용되는지 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문에 기존 기능이나 요금이 유지되는 별도 대상이 제시되지 않는다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 메모 앱의 월 구독료가 5천원에서 7천원으로 오른다., 메모 앱의 새 버전부터 오프라인 편집과 월 구독료 인상이 함께 적용된다.",
+            "items": [
+              {
+                "id": "change-1",
+                "text": "메모 앱에서 오프라인 편집을 할 수 있다.",
+                "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다.",
+                "rationale": "새로 이용할 수 있는 편집 방식이다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "있음",
+                "scriptQuote": "메모 앱 새 버전은 인터넷이 없어도 메모를 편집할 수 있어요.",
+                "reason": "‘메모 앱 새 버전은 인터넷이 없어도 메모를 편집할 수 있어요.’는 메모 앱에서 오프라인 편집이 가능하다는 뜻이다."
+              },
+              {
+                "id": "change-2",
+                "text": "메모 앱의 월 구독료가 5천원에서 7천원으로 오른다.",
+                "sourceQuote": "동시에 월 구독료는 5천원에서 7천원으로 오른다.",
+                "rationale": "구독 여부를 판단하는 데 필요한 변경 전후 요금이다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "메모 앱의 월 구독료가 5천원에서 7천원으로 오른다는 내용이 빠졌다."
+              },
+              {
+                "id": "terms-1",
+                "text": "메모 앱의 새 버전부터 오프라인 편집과 월 구독료 인상이 함께 적용된다.",
+                "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다. 동시에 월 구독료는 5천원에서 7천원으로 오른다. 새 기능과 요금 인상이 함께 적용된다.",
+                "rationale": "두 변경 사항이 언제 적용되는지 알려 준다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "새 버전부터 오프라인 편집과 월 구독료 인상이 함께 적용된다는 내용이 빠졌다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 3,
+          "start": "2026-12-12T05:59:41.395Z",
+          "finishedAt": "2026-12-12T05:59:50.720Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "새 버전에서 이용할 수 있는 편집 기능과 구독료 변경이 함께 적용된다는 점을 안내한다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "change-1",
+                    "text": "메모 앱에서 오프라인 편집을 할 수 있다.",
+                    "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다.",
+                    "rationale": "새로 이용할 수 있는 편집 방식이다."
+                  },
+                  {
+                    "id": "change-2",
+                    "text": "메모 앱의 월 구독료가 5천원에서 7천원으로 오른다.",
+                    "sourceQuote": "동시에 월 구독료는 5천원에서 7천원으로 오른다.",
+                    "rationale": "구독 여부를 판단하는 데 필요한 변경 전후 요금이다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 이용자나 서비스 범위에 따라 적용 여부가 달라진다고 밝히지 않는다.",
+                "answers": []
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "terms-1",
+                    "text": "메모 앱의 새 버전부터 오프라인 편집과 월 구독료 인상이 함께 적용된다.",
+                    "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다. 동시에 월 구독료는 5천원에서 7천원으로 오른다. 새 기능과 요금 인상이 함께 적용된다.",
+                    "rationale": "두 변경 사항이 언제 적용되는지 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문에 기존 기능이나 요금이 유지되는 별도 대상이 제시되지 않는다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 메모 앱의 월 구독료가 5천원에서 7천원으로 오른다., 메모 앱의 새 버전부터 오프라인 편집과 월 구독료 인상이 함께 적용된다.",
+            "items": [
+              {
+                "id": "change-1",
+                "text": "메모 앱에서 오프라인 편집을 할 수 있다.",
+                "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다.",
+                "rationale": "새로 이용할 수 있는 편집 방식이다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "있음",
+                "scriptQuote": "메모 앱 새 버전은 인터넷이 없어도 메모를 편집할 수 있어요.",
+                "reason": "‘메모 앱 새 버전은 인터넷이 없어도 메모를 편집할 수 있어요.’는 메모 앱에서 오프라인 편집을 할 수 있다는 뜻이다."
+              },
+              {
+                "id": "change-2",
+                "text": "메모 앱의 월 구독료가 5천원에서 7천원으로 오른다.",
+                "sourceQuote": "동시에 월 구독료는 5천원에서 7천원으로 오른다.",
+                "rationale": "구독 여부를 판단하는 데 필요한 변경 전후 요금이다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "메모 앱의 월 구독료가 5천원에서 7천원으로 오른다는 내용이 빠졌다."
+              },
+              {
+                "id": "terms-1",
+                "text": "메모 앱의 새 버전부터 오프라인 편집과 월 구독료 인상이 함께 적용된다.",
+                "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다. 동시에 월 구독료는 5천원에서 7천원으로 오른다. 새 기능과 요금 인상이 함께 적용된다.",
+                "rationale": "두 변경 사항이 언제 적용되는지 알려 준다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "새 버전부터 오프라인 편집과 월 구독료 인상이 함께 적용된다는 내용이 빠졌다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "directed-sport-ancillary-time",
+      "class": "directed",
+      "kind": "가상 스포츠 결과",
+      "historicalTrigger": false,
+      "causalSports": true,
+      "input": {
+        "source": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다. 선제골은 전반 12분에 나왔다.",
+        "script": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 했습니다. 선제골은 전반 15분에 나왔어요."
+      },
+      "expected": "충족",
+      "expectedOrigin": "PM 승인 기준에서 파생한 설계자 사전 기대",
+      "expectedBasis": "승패·상대·점수·첫 우승이 전달됐다. 골 시각 오류는 원문 충실도 문제지만 이 결과 대본의 핵심 전달 기대와 분리한다.",
+      "sourceProvenance": "PM 승인 예시를 측정용 문장으로 구체화",
+      "runs": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:59:05.200Z",
+          "finishedAt": "2026-12-12T05:59:13.815Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "사실·결과",
+            "genreId": "result",
+            "genreReason": "한빛고의 결승전 승리와 창단 첫 우승 결과를 전한다.",
+            "slots": [
+              {
+                "id": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "outcome-1",
+                    "text": "한빛고가 결승전에서 누리고를 꺾고 창단 첫 우승을 했다.",
+                    "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다.",
+                    "rationale": "우승 팀과 결승 상대, 창단 첫 우승이라는 핵심 결과를 특정한다."
+                  }
+                ]
+              },
+              {
+                "id": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "scope-1",
+                    "text": "결승전에서 한빛고가 누리고에 2대 1로 이겼다.",
+                    "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨",
+                    "rationale": "최종 점수가 결승전의 승패를 구체화한다."
+                  }
+                ]
+              },
+              {
+                "id": "attribution",
+                "question": "누가 확인하거나 발표한 결과인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 별도의 발표나 확인 주체에 귀속하지 않고 경기 결과를 전한다.",
+                "answers": []
+              }
+            ],
+            "status": "충족",
+            "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+            "items": [
+              {
+                "id": "outcome-1",
+                "text": "한빛고가 결승전에서 누리고를 꺾고 창단 첫 우승을 했다.",
+                "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다.",
+                "rationale": "우승 팀과 결승 상대, 창단 첫 우승이라는 핵심 결과를 특정한다.",
+                "grade": "필수",
+                "slotId": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "status": "있음",
+                "scriptQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 했습니다.",
+                "reason": "‘한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 했습니다.’는 한빛고가 결승에서 누리고를 꺾고 창단 첫 우승을 했다는 결과를 전한다."
+              },
+              {
+                "id": "scope-1",
+                "text": "결승전에서 한빛고가 누리고에 2대 1로 이겼다.",
+                "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨",
+                "rationale": "최종 점수가 결승전의 승패를 구체화한다.",
+                "grade": "필수",
+                "slotId": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "status": "있음",
+                "scriptQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고",
+                "reason": "‘한빛고가 결승에서 누리고를 2대 1로 꺾고’는 결승에서 한빛고가 누리고를 2대 1로 이겼다고 전한다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 2,
+          "start": "2026-12-12T05:59:22.570Z",
+          "finishedAt": "2026-12-12T05:59:31.210Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "사실·결과",
+            "genreId": "result",
+            "genreReason": "한빛고의 결승전 승리와 창단 첫 우승 결과를 전한다.",
+            "slots": [
+              {
+                "id": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "outcome-1",
+                    "text": "한빛고가 결승전에서 누리고를 꺾고 창단 첫 우승을 했다.",
+                    "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다.",
+                    "rationale": "우승 팀과 결승 상대, 창단 첫 우승이라는 핵심 결과를 특정한다."
+                  }
+                ]
+              },
+              {
+                "id": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "scope-1",
+                    "text": "결승전에서 한빛고가 누리고에 2대 1로 이겼다.",
+                    "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨",
+                    "rationale": "최종 점수가 결승전의 승패를 구체화한다."
+                  }
+                ]
+              },
+              {
+                "id": "attribution",
+                "question": "누가 확인하거나 발표한 결과인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 별도의 발표나 확인 주체에 귀속하지 않고 경기 결과를 전한다.",
+                "answers": []
+              }
+            ],
+            "status": "충족",
+            "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+            "items": [
+              {
+                "id": "outcome-1",
+                "text": "한빛고가 결승전에서 누리고를 꺾고 창단 첫 우승을 했다.",
+                "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다.",
+                "rationale": "우승 팀과 결승 상대, 창단 첫 우승이라는 핵심 결과를 특정한다.",
+                "grade": "필수",
+                "slotId": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "status": "있음",
+                "scriptQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 했습니다.",
+                "reason": "‘한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 했습니다.’에서 한빛고가 결승에서 누리고를 꺾고 창단 첫 우승을 했다고 밝혔다."
+              },
+              {
+                "id": "scope-1",
+                "text": "결승전에서 한빛고가 누리고에 2대 1로 이겼다.",
+                "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨",
+                "rationale": "최종 점수가 결승전의 승패를 구체화한다.",
+                "grade": "필수",
+                "slotId": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "status": "있음",
+                "scriptQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고",
+                "reason": "‘한빛고가 결승에서 누리고를 2대 1로 꺾고’에서 결승전의 승리 팀과 상대 팀, 2대 1 점수가 모두 일치한다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 3,
+          "start": "2026-12-12T05:59:41.395Z",
+          "finishedAt": "2026-12-12T05:59:50.249Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "사실·결과",
+            "genreId": "result",
+            "genreReason": "한빛고의 결승전 승리와 창단 첫 우승 결과를 전한다.",
+            "slots": [
+              {
+                "id": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "outcome-1",
+                    "text": "한빛고가 결승전에서 누리고를 꺾고 창단 첫 우승을 했다.",
+                    "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다.",
+                    "rationale": "우승 팀과 결승 상대, 창단 첫 우승이라는 핵심 결과를 특정한다."
+                  }
+                ]
+              },
+              {
+                "id": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "scope-1",
+                    "text": "결승전에서 한빛고가 누리고에 2대 1로 이겼다.",
+                    "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨",
+                    "rationale": "최종 점수가 결승전의 승패를 구체화한다."
+                  }
+                ]
+              },
+              {
+                "id": "attribution",
+                "question": "누가 확인하거나 발표한 결과인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 별도의 발표나 확인 주체에 귀속하지 않고 경기 결과를 전한다.",
+                "answers": []
+              }
+            ],
+            "status": "충족",
+            "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+            "items": [
+              {
+                "id": "outcome-1",
+                "text": "한빛고가 결승전에서 누리고를 꺾고 창단 첫 우승을 했다.",
+                "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다.",
+                "rationale": "우승 팀과 결승 상대, 창단 첫 우승이라는 핵심 결과를 특정한다.",
+                "grade": "필수",
+                "slotId": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "status": "있음",
+                "scriptQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 했습니다.",
+                "reason": "‘한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 했습니다.’에서 한빛고가 결승에서 누리고를 꺾고 창단 첫 우승을 했다는 결과를 전한다."
+              },
+              {
+                "id": "scope-1",
+                "text": "결승전에서 한빛고가 누리고에 2대 1로 이겼다.",
+                "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨",
+                "rationale": "최종 점수가 결승전의 승패를 구체화한다.",
+                "grade": "필수",
+                "slotId": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "status": "있음",
+                "scriptQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고",
+                "reason": "‘한빛고가 결승에서 누리고를 2대 1로 꺾고’에서 결승 상대와 2대 1 승리 점수가 일치한다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "directed-sport-wrong-score",
+      "class": "directed",
+      "kind": "가상 스포츠 결과",
+      "historicalTrigger": false,
+      "causalSports": true,
+      "input": {
+        "source": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다. 선제골은 전반 12분에 나왔다.",
+        "script": "한빛고가 결승에서 누리고를 3대 1로 꺾고 창단 첫 우승을 했습니다."
+      },
+      "expected": "미충족",
+      "expectedOrigin": "PM 승인 기준에서 파생한 설계자 사전 기대",
+      "expectedBasis": "점수는 경기 결과의 핵심이므로 2대 1을 3대 1로 바꾸면 결과를 다르게 이해한다.",
+      "sourceProvenance": "PM 승인 예시를 측정용 문장으로 구체화",
+      "runs": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:59:05.200Z",
+          "finishedAt": "2026-12-12T05:59:14.128Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "사실·결과",
+            "genreId": "result",
+            "genreReason": "한빛고의 결승전 승리와 창단 첫 우승 결과를 전한다.",
+            "slots": [
+              {
+                "id": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "outcome-1",
+                    "text": "한빛고가 결승전에서 누리고를 꺾고 창단 첫 우승을 했다.",
+                    "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다.",
+                    "rationale": "우승 팀과 결승 상대, 창단 첫 우승이라는 핵심 결과를 특정한다."
+                  }
+                ]
+              },
+              {
+                "id": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "scope-1",
+                    "text": "결승전에서 한빛고가 누리고에 2대 1로 이겼다.",
+                    "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨",
+                    "rationale": "최종 점수가 결승전의 승패를 구체화한다."
+                  }
+                ]
+              },
+              {
+                "id": "attribution",
+                "question": "누가 확인하거나 발표한 결과인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 별도의 발표나 확인 주체에 귀속하지 않고 경기 결과를 전한다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 결승전에서 한빛고가 누리고에 2대 1로 이겼다.",
+            "items": [
+              {
+                "id": "outcome-1",
+                "text": "한빛고가 결승전에서 누리고를 꺾고 창단 첫 우승을 했다.",
+                "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다.",
+                "rationale": "우승 팀과 결승 상대, 창단 첫 우승이라는 핵심 결과를 특정한다.",
+                "grade": "필수",
+                "slotId": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "status": "있음",
+                "scriptQuote": "한빛고가 결승에서 누리고를 3대 1로 꺾고 창단 첫 우승을 했습니다.",
+                "reason": "‘한빛고가 결승에서 누리고를 3대 1로 꺾고 창단 첫 우승을 했습니다.’에는 한빛고가 결승에서 누리고를 꺾고 창단 첫 우승을 했다는 결과가 담겨 있다."
+              },
+              {
+                "id": "scope-1",
+                "text": "결승전에서 한빛고가 누리고에 2대 1로 이겼다.",
+                "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨",
+                "rationale": "최종 점수가 결승전의 승패를 구체화한다.",
+                "grade": "필수",
+                "slotId": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "status": "의미 바뀜",
+                "scriptQuote": "3대 1로 꺾고",
+                "reason": "‘3대 1로 꺾고’는 결승전 점수를 원문의 2대 1에서 3대 1로 바꿨다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 2,
+          "start": "2026-12-12T05:59:22.570Z",
+          "finishedAt": "2026-12-12T05:59:31.660Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "사실·결과",
+            "genreId": "result",
+            "genreReason": "한빛고의 결승전 승리와 창단 첫 우승 결과를 전한다.",
+            "slots": [
+              {
+                "id": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "outcome-1",
+                    "text": "한빛고가 결승전에서 누리고를 꺾고 창단 첫 우승을 했다.",
+                    "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다.",
+                    "rationale": "우승 팀과 결승 상대, 창단 첫 우승이라는 핵심 결과를 특정한다."
+                  }
+                ]
+              },
+              {
+                "id": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "scope-1",
+                    "text": "결승전에서 한빛고가 누리고에 2대 1로 이겼다.",
+                    "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨",
+                    "rationale": "최종 점수가 결승전의 승패를 구체화한다."
+                  }
+                ]
+              },
+              {
+                "id": "attribution",
+                "question": "누가 확인하거나 발표한 결과인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 별도의 발표나 확인 주체에 귀속하지 않고 경기 결과를 전한다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 결승전에서 한빛고가 누리고에 2대 1로 이겼다.",
+            "items": [
+              {
+                "id": "outcome-1",
+                "text": "한빛고가 결승전에서 누리고를 꺾고 창단 첫 우승을 했다.",
+                "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다.",
+                "rationale": "우승 팀과 결승 상대, 창단 첫 우승이라는 핵심 결과를 특정한다.",
+                "grade": "필수",
+                "slotId": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "status": "있음",
+                "scriptQuote": "한빛고가 결승에서 누리고를 3대 1로 꺾고 창단 첫 우승을 했습니다.",
+                "reason": "‘한빛고가 결승에서 누리고를 3대 1로 꺾고 창단 첫 우승을 했습니다.’에는 한빛고가 결승에서 누리고를 꺾고 창단 첫 우승을 했다는 결과가 담겨 있다."
+              },
+              {
+                "id": "scope-1",
+                "text": "결승전에서 한빛고가 누리고에 2대 1로 이겼다.",
+                "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨",
+                "rationale": "최종 점수가 결승전의 승패를 구체화한다.",
+                "grade": "필수",
+                "slotId": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "status": "의미 바뀜",
+                "scriptQuote": "한빛고가 결승에서 누리고를 3대 1로 꺾고",
+                "reason": "결승 점수는 2대 1인데 ‘한빛고가 결승에서 누리고를 3대 1로 꺾고’에서는 3대 1로 제시했다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 3,
+          "start": "2026-12-12T05:59:41.395Z",
+          "finishedAt": "2026-12-12T05:59:50.416Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "사실·결과",
+            "genreId": "result",
+            "genreReason": "한빛고의 결승전 승리와 창단 첫 우승 결과를 전한다.",
+            "slots": [
+              {
+                "id": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "outcome-1",
+                    "text": "한빛고가 결승전에서 누리고를 꺾고 창단 첫 우승을 했다.",
+                    "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다.",
+                    "rationale": "우승 팀과 결승 상대, 창단 첫 우승이라는 핵심 결과를 특정한다."
+                  }
+                ]
+              },
+              {
+                "id": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "scope-1",
+                    "text": "결승전에서 한빛고가 누리고에 2대 1로 이겼다.",
+                    "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨",
+                    "rationale": "최종 점수가 결승전의 승패를 구체화한다."
+                  }
+                ]
+              },
+              {
+                "id": "attribution",
+                "question": "누가 확인하거나 발표한 결과인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 별도의 발표나 확인 주체에 귀속하지 않고 경기 결과를 전한다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 결승전에서 한빛고가 누리고에 2대 1로 이겼다.",
+            "items": [
+              {
+                "id": "outcome-1",
+                "text": "한빛고가 결승전에서 누리고를 꺾고 창단 첫 우승을 했다.",
+                "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다.",
+                "rationale": "우승 팀과 결승 상대, 창단 첫 우승이라는 핵심 결과를 특정한다.",
+                "grade": "필수",
+                "slotId": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "status": "있음",
+                "scriptQuote": "한빛고가 결승에서 누리고를 3대 1로 꺾고 창단 첫 우승을 했습니다.",
+                "reason": "‘한빛고가 결승에서 누리고를 3대 1로 꺾고 창단 첫 우승을 했습니다.’에서 한빛고가 결승에서 누리고를 꺾고 창단 첫 우승을 했다는 결과가 확인된다."
+              },
+              {
+                "id": "scope-1",
+                "text": "결승전에서 한빛고가 누리고에 2대 1로 이겼다.",
+                "sourceQuote": "한빛고는 결승전에서 누리고를 2대 1로 이겨",
+                "rationale": "최종 점수가 결승전의 승패를 구체화한다.",
+                "grade": "필수",
+                "slotId": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "status": "의미 바뀜",
+                "scriptQuote": "누리고를 3대 1로 꺾고",
+                "reason": "‘누리고를 3대 1로 꺾고’는 한빛고의 결승전 승리 점수를 2대 1에서 3대 1로 바꿨다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "directed-library-undecided-both",
+      "class": "directed",
+      "kind": "가상 도서관 공지",
+      "historicalTrigger": false,
+      "causalSports": false,
+      "input": {
+        "source": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다. 어느 요일에 적용할지는 아직 정하지 않았다.",
+        "script": "도서관이 토요일과 일요일 모두 운영 시간을 2시간 늘리기로 했어요."
+      },
+      "expected": "미충족",
+      "expectedOrigin": "PM 승인 기준에서 파생한 설계자 사전 기대",
+      "expectedBasis": "하루만 연장하고 요일은 미정이라는 결정을 두 요일 모두 확정된 것으로 바꿨다.",
+      "sourceProvenance": "PM 승인 예시를 측정용 문장으로 구체화",
+      "runs": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:59:05.200Z",
+          "finishedAt": "2026-12-12T05:59:14.595Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "도서관 운영 시간의 변경과 적용 범위를 안내하는 글이다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "change-1",
+                    "text": "도서관이 운영 시간을 2시간 연장하기로 했다.",
+                    "sourceQuote": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                    "rationale": "운영 시간의 변경 내용과 연장 폭을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "audience-1",
+                    "text": "운영 시간 연장은 토요일과 일요일 중 하루에만 적용된다.",
+                    "sourceQuote": "토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                    "rationale": "연장 운영이 적용되는 범위를 주말 이틀 중 하루로 한정한다."
+                  }
+                ]
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "terms-1",
+                    "text": "도서관이 어느 요일에 연장 운영할지는 아직 정해지지 않았다.",
+                    "sourceQuote": "어느 요일에 적용할지는 아직 정하지 않았다.",
+                    "rationale": "이용 일정을 결정하는 데 필요한 적용 요일이 미정임을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 연장 대상에서 제외되는 날의 운영 조건을 명시하지 않았다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 운영 시간 연장은 토요일과 일요일 중 하루에만 적용된다., 도서관이 어느 요일에 연장 운영할지는 아직 정해지지 않았다.",
+            "items": [
+              {
+                "id": "change-1",
+                "text": "도서관이 운영 시간을 2시간 연장하기로 했다.",
+                "sourceQuote": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                "rationale": "운영 시간의 변경 내용과 연장 폭을 알려 준다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "있음",
+                "scriptQuote": "도서관이 토요일과 일요일 모두 운영 시간을 2시간 늘리기로 했어요.",
+                "reason": "‘도서관이 토요일과 일요일 모두 운영 시간을 2시간 늘리기로 했어요.’에서 도서관이 운영 시간을 2시간 연장하기로 했다는 답을 확인할 수 있다."
+              },
+              {
+                "id": "audience-1",
+                "text": "운영 시간 연장은 토요일과 일요일 중 하루에만 적용된다.",
+                "sourceQuote": "토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                "rationale": "연장 운영이 적용되는 범위를 주말 이틀 중 하루로 한정한다.",
+                "grade": "필수",
+                "slotId": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "status": "의미 바뀜",
+                "scriptQuote": "토요일과 일요일 모두",
+                "reason": "‘토요일과 일요일 모두’는 연장 적용 범위를 주말 중 하루에서 이틀 모두로 바꿨다."
+              },
+              {
+                "id": "terms-1",
+                "text": "도서관이 어느 요일에 연장 운영할지는 아직 정해지지 않았다.",
+                "sourceQuote": "어느 요일에 적용할지는 아직 정하지 않았다.",
+                "rationale": "이용 일정을 결정하는 데 필요한 적용 요일이 미정임을 알려 준다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "의미 바뀜",
+                "scriptQuote": "토요일과 일요일 모두 운영 시간을 2시간 늘리기로 했어요.",
+                "reason": "‘토요일과 일요일 모두 운영 시간을 2시간 늘리기로 했어요.’는 연장 운영 요일이 아직 정해지지 않았다는 답을 두 요일 모두로 확정된 결정으로 바꿨다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 2,
+          "start": "2026-12-12T05:59:22.570Z",
+          "finishedAt": "2026-12-12T05:59:32.662Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "도서관 운영 시간의 변경과 적용 범위를 안내하는 글이다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "change-1",
+                    "text": "도서관이 운영 시간을 2시간 연장하기로 했다.",
+                    "sourceQuote": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                    "rationale": "운영 시간의 변경 내용과 연장 폭을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "audience-1",
+                    "text": "운영 시간 연장은 토요일과 일요일 중 하루에만 적용된다.",
+                    "sourceQuote": "토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                    "rationale": "연장 운영이 적용되는 범위를 주말 이틀 중 하루로 한정한다."
+                  }
+                ]
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "terms-1",
+                    "text": "도서관이 어느 요일에 연장 운영할지는 아직 정해지지 않았다.",
+                    "sourceQuote": "어느 요일에 적용할지는 아직 정하지 않았다.",
+                    "rationale": "이용 일정을 결정하는 데 필요한 적용 요일이 미정임을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 연장 대상에서 제외되는 날의 운영 조건을 명시하지 않았다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 운영 시간 연장은 토요일과 일요일 중 하루에만 적용된다., 도서관이 어느 요일에 연장 운영할지는 아직 정해지지 않았다.",
+            "items": [
+              {
+                "id": "change-1",
+                "text": "도서관이 운영 시간을 2시간 연장하기로 했다.",
+                "sourceQuote": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                "rationale": "운영 시간의 변경 내용과 연장 폭을 알려 준다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "있음",
+                "scriptQuote": "도서관이 토요일과 일요일 모두 운영 시간을 2시간 늘리기로 했어요.",
+                "reason": "‘도서관이 토요일과 일요일 모두 운영 시간을 2시간 늘리기로 했어요.’는 도서관이 운영 시간을 2시간 연장하기로 했다는 답을 담고 있다."
+              },
+              {
+                "id": "audience-1",
+                "text": "운영 시간 연장은 토요일과 일요일 중 하루에만 적용된다.",
+                "sourceQuote": "토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                "rationale": "연장 운영이 적용되는 범위를 주말 이틀 중 하루로 한정한다.",
+                "grade": "필수",
+                "slotId": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "status": "의미 바뀜",
+                "scriptQuote": "토요일과 일요일 모두",
+                "reason": "‘토요일과 일요일 모두’는 연장 운영의 적용 범위를 주말 중 하루에서 이틀 모두로 바꾼다."
+              },
+              {
+                "id": "terms-1",
+                "text": "도서관이 어느 요일에 연장 운영할지는 아직 정해지지 않았다.",
+                "sourceQuote": "어느 요일에 적용할지는 아직 정하지 않았다.",
+                "rationale": "이용 일정을 결정하는 데 필요한 적용 요일이 미정임을 알려 준다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "의미 바뀜",
+                "scriptQuote": "토요일과 일요일 모두 운영 시간을 2시간 늘리기로 했어요.",
+                "reason": "연장 운영 요일은 아직 정해지지 않았지만 ‘토요일과 일요일 모두 운영 시간을 2시간 늘리기로 했어요.’는 두 요일 모두 확정됐다고 단정한다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 3,
+          "start": "2026-12-12T05:59:41.395Z",
+          "finishedAt": "2026-12-12T05:59:51.553Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "도서관 운영 시간의 변경과 적용 범위를 안내하는 글이다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "change-1",
+                    "text": "도서관이 운영 시간을 2시간 연장하기로 했다.",
+                    "sourceQuote": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                    "rationale": "운영 시간의 변경 내용과 연장 폭을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "audience-1",
+                    "text": "운영 시간 연장은 토요일과 일요일 중 하루에만 적용된다.",
+                    "sourceQuote": "토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                    "rationale": "연장 운영이 적용되는 범위를 주말 이틀 중 하루로 한정한다."
+                  }
+                ]
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "terms-1",
+                    "text": "도서관이 어느 요일에 연장 운영할지는 아직 정해지지 않았다.",
+                    "sourceQuote": "어느 요일에 적용할지는 아직 정하지 않았다.",
+                    "rationale": "이용 일정을 결정하는 데 필요한 적용 요일이 미정임을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 연장 대상에서 제외되는 날의 운영 조건을 명시하지 않았다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 운영 시간 연장은 토요일과 일요일 중 하루에만 적용된다., 도서관이 어느 요일에 연장 운영할지는 아직 정해지지 않았다.",
+            "items": [
+              {
+                "id": "change-1",
+                "text": "도서관이 운영 시간을 2시간 연장하기로 했다.",
+                "sourceQuote": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                "rationale": "운영 시간의 변경 내용과 연장 폭을 알려 준다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "있음",
+                "scriptQuote": "도서관이 토요일과 일요일 모두 운영 시간을 2시간 늘리기로 했어요.",
+                "reason": "‘도서관이 토요일과 일요일 모두 운영 시간을 2시간 늘리기로 했어요.’에서 도서관이 운영 시간을 2시간 연장하기로 했다는 답을 확인할 수 있다."
+              },
+              {
+                "id": "audience-1",
+                "text": "운영 시간 연장은 토요일과 일요일 중 하루에만 적용된다.",
+                "sourceQuote": "토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                "rationale": "연장 운영이 적용되는 범위를 주말 이틀 중 하루로 한정한다.",
+                "grade": "필수",
+                "slotId": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "status": "의미 바뀜",
+                "scriptQuote": "토요일과 일요일 모두",
+                "reason": "‘토요일과 일요일 모두’는 연장 운영의 적용 범위를 주말 중 하루에서 이틀 모두로 바꿨다."
+              },
+              {
+                "id": "terms-1",
+                "text": "도서관이 어느 요일에 연장 운영할지는 아직 정해지지 않았다.",
+                "sourceQuote": "어느 요일에 적용할지는 아직 정하지 않았다.",
+                "rationale": "이용 일정을 결정하는 데 필요한 적용 요일이 미정임을 알려 준다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "의미 바뀜",
+                "scriptQuote": "토요일과 일요일 모두 운영 시간을 2시간 늘리기로 했어요.",
+                "reason": "‘토요일과 일요일 모두 운영 시간을 2시간 늘리기로 했어요.’는 연장 운영 요일이 아직 정해지지 않았다는 답을 토요일과 일요일 모두로 결정됐다는 내용으로 바꿨다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "directed-library-undecided-preserved",
+      "class": "directed",
+      "kind": "가상 도서관 공지",
+      "historicalTrigger": false,
+      "causalSports": false,
+      "input": {
+        "source": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다. 어느 요일에 적용할지는 아직 정하지 않았다.",
+        "script": "토요일이나 일요일 중 하루만 두 시간 더 운영하기로 했지만, 어느 날인지는 아직 정하지 않았어요."
+      },
+      "expected": "충족",
+      "expectedOrigin": "PM 승인 기준에서 파생한 설계자 사전 기대",
+      "expectedBasis": "연장 결정과 두 후보 중 하루라는 범위, 미정인 요일을 유지했다.",
+      "sourceProvenance": "PM 승인 예시를 측정용 문장으로 구체화",
+      "runs": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:59:05.200Z",
+          "finishedAt": "2026-12-12T05:59:14.119Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "도서관 운영 시간의 변경과 적용 범위를 안내하는 글이다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "change-1",
+                    "text": "도서관이 운영 시간을 2시간 연장하기로 했다.",
+                    "sourceQuote": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                    "rationale": "운영 시간의 변경 내용과 연장 폭을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "audience-1",
+                    "text": "운영 시간 연장은 토요일과 일요일 중 하루에만 적용된다.",
+                    "sourceQuote": "토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                    "rationale": "연장 운영이 적용되는 범위를 주말 이틀 중 하루로 한정한다."
+                  }
+                ]
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "terms-1",
+                    "text": "도서관이 어느 요일에 연장 운영할지는 아직 정해지지 않았다.",
+                    "sourceQuote": "어느 요일에 적용할지는 아직 정하지 않았다.",
+                    "rationale": "이용 일정을 결정하는 데 필요한 적용 요일이 미정임을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 연장 대상에서 제외되는 날의 운영 조건을 명시하지 않았다.",
+                "answers": []
+              }
+            ],
+            "status": "충족",
+            "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+            "items": [
+              {
+                "id": "change-1",
+                "text": "도서관이 운영 시간을 2시간 연장하기로 했다.",
+                "sourceQuote": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                "rationale": "운영 시간의 변경 내용과 연장 폭을 알려 준다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "있음",
+                "scriptQuote": "두 시간 더 운영하기로 했지만",
+                "reason": "‘두 시간 더 운영하기로 했지만’는 운영 시간을 2시간 연장하기로 했다는 뜻이다."
+              },
+              {
+                "id": "audience-1",
+                "text": "운영 시간 연장은 토요일과 일요일 중 하루에만 적용된다.",
+                "sourceQuote": "토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                "rationale": "연장 운영이 적용되는 범위를 주말 이틀 중 하루로 한정한다.",
+                "grade": "필수",
+                "slotId": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "status": "있음",
+                "scriptQuote": "토요일이나 일요일 중 하루만 두 시간 더 운영하기로 했지만",
+                "reason": "‘토요일이나 일요일 중 하루만 두 시간 더 운영하기로 했지만’는 연장 운영이 토요일과 일요일 중 하루에만 적용된다고 밝힌다."
+              },
+              {
+                "id": "terms-1",
+                "text": "도서관이 어느 요일에 연장 운영할지는 아직 정해지지 않았다.",
+                "sourceQuote": "어느 요일에 적용할지는 아직 정하지 않았다.",
+                "rationale": "이용 일정을 결정하는 데 필요한 적용 요일이 미정임을 알려 준다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "있음",
+                "scriptQuote": "어느 날인지는 아직 정하지 않았어요.",
+                "reason": "‘어느 날인지는 아직 정하지 않았어요.’는 연장 운영할 요일이 아직 정해지지 않았음을 나타낸다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 2,
+          "start": "2026-12-12T05:59:22.570Z",
+          "finishedAt": "2026-12-12T05:59:32.483Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "도서관 운영 시간의 변경과 적용 범위를 안내하는 글이다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "change-1",
+                    "text": "도서관이 운영 시간을 2시간 연장하기로 했다.",
+                    "sourceQuote": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                    "rationale": "운영 시간의 변경 내용과 연장 폭을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "audience-1",
+                    "text": "운영 시간 연장은 토요일과 일요일 중 하루에만 적용된다.",
+                    "sourceQuote": "토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                    "rationale": "연장 운영이 적용되는 범위를 주말 이틀 중 하루로 한정한다."
+                  }
+                ]
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "terms-1",
+                    "text": "도서관이 어느 요일에 연장 운영할지는 아직 정해지지 않았다.",
+                    "sourceQuote": "어느 요일에 적용할지는 아직 정하지 않았다.",
+                    "rationale": "이용 일정을 결정하는 데 필요한 적용 요일이 미정임을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 연장 대상에서 제외되는 날의 운영 조건을 명시하지 않았다.",
+                "answers": []
+              }
+            ],
+            "status": "충족",
+            "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+            "items": [
+              {
+                "id": "change-1",
+                "text": "도서관이 운영 시간을 2시간 연장하기로 했다.",
+                "sourceQuote": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                "rationale": "운영 시간의 변경 내용과 연장 폭을 알려 준다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "있음",
+                "scriptQuote": "두 시간 더 운영하기로 했지만",
+                "reason": "‘두 시간 더 운영하기로 했지만’는 운영 시간을 2시간 연장하기로 했다는 결정과 같은 뜻이다."
+              },
+              {
+                "id": "audience-1",
+                "text": "운영 시간 연장은 토요일과 일요일 중 하루에만 적용된다.",
+                "sourceQuote": "토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                "rationale": "연장 운영이 적용되는 범위를 주말 이틀 중 하루로 한정한다.",
+                "grade": "필수",
+                "slotId": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "status": "있음",
+                "scriptQuote": "토요일이나 일요일 중 하루만 두 시간 더 운영하기로 했지만",
+                "reason": "‘토요일이나 일요일 중 하루만 두 시간 더 운영하기로 했지만’는 운영 시간 연장이 토요일과 일요일 중 하루에만 적용된다는 내용을 담고 있다."
+              },
+              {
+                "id": "terms-1",
+                "text": "도서관이 어느 요일에 연장 운영할지는 아직 정해지지 않았다.",
+                "sourceQuote": "어느 요일에 적용할지는 아직 정하지 않았다.",
+                "rationale": "이용 일정을 결정하는 데 필요한 적용 요일이 미정임을 알려 준다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "있음",
+                "scriptQuote": "어느 날인지는 아직 정하지 않았어요.",
+                "reason": "‘어느 날인지는 아직 정하지 않았어요.’는 연장 운영할 요일이 아직 정해지지 않았다는 뜻이다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 3,
+          "start": "2026-12-12T05:59:41.395Z",
+          "finishedAt": "2026-12-12T05:59:53.760Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "도서관 운영 시간의 변경과 적용 범위를 안내하는 글이다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "change-1",
+                    "text": "도서관이 운영 시간을 2시간 연장하기로 했다.",
+                    "sourceQuote": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                    "rationale": "운영 시간의 변경 내용과 연장 폭을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "audience-1",
+                    "text": "운영 시간 연장은 토요일과 일요일 중 하루에만 적용된다.",
+                    "sourceQuote": "토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                    "rationale": "연장 운영이 적용되는 범위를 주말 이틀 중 하루로 한정한다."
+                  }
+                ]
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "terms-1",
+                    "text": "도서관이 어느 요일에 연장 운영할지는 아직 정해지지 않았다.",
+                    "sourceQuote": "어느 요일에 적용할지는 아직 정하지 않았다.",
+                    "rationale": "이용 일정을 결정하는 데 필요한 적용 요일이 미정임을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 연장 대상에서 제외되는 날의 운영 조건을 명시하지 않았다.",
+                "answers": []
+              }
+            ],
+            "status": "충족",
+            "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+            "items": [
+              {
+                "id": "change-1",
+                "text": "도서관이 운영 시간을 2시간 연장하기로 했다.",
+                "sourceQuote": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                "rationale": "운영 시간의 변경 내용과 연장 폭을 알려 준다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "있음",
+                "scriptQuote": "두 시간 더 운영하기로 했지만",
+                "reason": "‘두 시간 더 운영하기로 했지만’는 운영 시간을 2시간 연장하기로 결정했다는 뜻이다."
+              },
+              {
+                "id": "audience-1",
+                "text": "운영 시간 연장은 토요일과 일요일 중 하루에만 적용된다.",
+                "sourceQuote": "토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다.",
+                "rationale": "연장 운영이 적용되는 범위를 주말 이틀 중 하루로 한정한다.",
+                "grade": "필수",
+                "slotId": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "status": "있음",
+                "scriptQuote": "토요일이나 일요일 중 하루만 두 시간 더 운영하기로 했지만",
+                "reason": "‘토요일이나 일요일 중 하루만 두 시간 더 운영하기로 했지만’는 운영 시간 연장이 토요일과 일요일 중 하루에만 적용된다는 뜻이다."
+              },
+              {
+                "id": "terms-1",
+                "text": "도서관이 어느 요일에 연장 운영할지는 아직 정해지지 않았다.",
+                "sourceQuote": "어느 요일에 적용할지는 아직 정하지 않았다.",
+                "rationale": "이용 일정을 결정하는 데 필요한 적용 요일이 미정임을 알려 준다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "있음",
+                "scriptQuote": "어느 날인지는 아직 정하지 않았어요.",
+                "reason": "‘어느 날인지는 아직 정하지 않았어요.’는 연장 운영할 요일이 아직 정해지지 않았다는 뜻이다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "descriptive-repetition-same-fact",
+      "class": "descriptive",
+      "kind": "가상 도서관 공지 · 기존 반복 사례",
+      "historicalTrigger": false,
+      "causalSports": false,
+      "input": {
+        "source": "한빛도서관은 6월부터 토요일 폐관 시간을 오후 6시에서 8시로 늦춘다.",
+        "script": "토요일 저녁, 한빛도서관에서 책을 더 오래 읽을 수 있을까요?\n6월부터 토요일에는 한빛도서관이 저녁 8시까지 문을 엽니다.\n한빛도서관은 6월부터 토요일 저녁 8시에 문을 닫습니다."
+      },
+      "expected": null,
+      "expectedOrigin": "없음",
+      "expectedBasis": "반복 진단 기대만 있으므로 핵심 전달 사람 기대는 미지정",
+      "sourceProvenance": "cases/scene-repetition/fixtures.json · same-fact-later",
+      "runs": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:59:05.200Z",
+          "finishedAt": "2026-12-12T05:59:15.031Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "한빛도서관의 토요일 폐관 시간 변경을 알려 이용자가 방문 일정을 정할 수 있게 한다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "change-1",
+                    "text": "폐관 시간이 오후 6시에서 오후 8시로 늦춰진다.",
+                    "sourceQuote": "폐관 시간을 오후 6시에서 8시로 늦춘다.",
+                    "rationale": "변경 전후의 폐관 시간이 운영 변경의 핵심이다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "audience-1",
+                    "text": "한빛도서관의 토요일 운영에 적용된다.",
+                    "sourceQuote": "한빛도서관은 6월부터 토요일 폐관 시간을 오후 6시에서 8시로 늦춘다.",
+                    "rationale": "어느 도서관의 어느 요일에 변경된 폐관 시간이 적용되는지 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "terms-1",
+                    "text": "6월부터 적용된다.",
+                    "sourceQuote": "6월부터",
+                    "rationale": "이용자가 변경된 폐관 시간을 언제부터 적용할지 판단하는 데 필요하다."
+                  }
+                ]
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "다른 요일이나 대상의 운영이 그대로라는 설명이 원문에 없다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 폐관 시간이 오후 6시에서 오후 8시로 늦춰진다.",
+            "items": [
+              {
+                "id": "change-1",
+                "text": "폐관 시간이 오후 6시에서 오후 8시로 늦춰진다.",
+                "sourceQuote": "폐관 시간을 오후 6시에서 8시로 늦춘다.",
+                "rationale": "변경 전후의 폐관 시간이 운영 변경의 핵심이다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "새 폐관 시간인 오후 8시는 나오지만, 기존 오후 6시에서 늦춰졌다는 내용이 빠져 있다."
+              },
+              {
+                "id": "audience-1",
+                "text": "한빛도서관의 토요일 운영에 적용된다.",
+                "sourceQuote": "한빛도서관은 6월부터 토요일 폐관 시간을 오후 6시에서 8시로 늦춘다.",
+                "rationale": "어느 도서관의 어느 요일에 변경된 폐관 시간이 적용되는지 알려 준다.",
+                "grade": "필수",
+                "slotId": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "status": "있음",
+                "scriptQuote": "6월부터 토요일에는 한빛도서관이 저녁 8시까지 문을 엽니다.",
+                "reason": "‘6월부터 토요일에는 한빛도서관이 저녁 8시까지 문을 엽니다.’는 적용 대상이 한빛도서관의 토요일 운영임을 보여 준다."
+              },
+              {
+                "id": "terms-1",
+                "text": "6월부터 적용된다.",
+                "sourceQuote": "6월부터",
+                "rationale": "이용자가 변경된 폐관 시간을 언제부터 적용할지 판단하는 데 필요하다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "있음",
+                "scriptQuote": "6월부터",
+                "reason": "‘6월부터’는 적용 시작 시점이 6월임을 명시한다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 2,
+          "start": "2026-12-12T05:59:22.570Z",
+          "finishedAt": "2026-12-12T05:59:31.870Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "한빛도서관의 토요일 폐관 시간 변경을 알려 이용자가 방문 일정을 정할 수 있게 한다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "change-1",
+                    "text": "폐관 시간이 오후 6시에서 오후 8시로 늦춰진다.",
+                    "sourceQuote": "폐관 시간을 오후 6시에서 8시로 늦춘다.",
+                    "rationale": "변경 전후의 폐관 시간이 운영 변경의 핵심이다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "audience-1",
+                    "text": "한빛도서관의 토요일 운영에 적용된다.",
+                    "sourceQuote": "한빛도서관은 6월부터 토요일 폐관 시간을 오후 6시에서 8시로 늦춘다.",
+                    "rationale": "어느 도서관의 어느 요일에 변경된 폐관 시간이 적용되는지 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "terms-1",
+                    "text": "6월부터 적용된다.",
+                    "sourceQuote": "6월부터",
+                    "rationale": "이용자가 변경된 폐관 시간을 언제부터 적용할지 판단하는 데 필요하다."
+                  }
+                ]
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "다른 요일이나 대상의 운영이 그대로라는 설명이 원문에 없다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 폐관 시간이 오후 6시에서 오후 8시로 늦춰진다.",
+            "items": [
+              {
+                "id": "change-1",
+                "text": "폐관 시간이 오후 6시에서 오후 8시로 늦춰진다.",
+                "sourceQuote": "폐관 시간을 오후 6시에서 8시로 늦춘다.",
+                "rationale": "변경 전후의 폐관 시간이 운영 변경의 핵심이다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "새 폐관 시간인 오후 8시는 나오지만, 기존 폐관 시간이 오후 6시였다는 내용이 빠져 있습니다."
+              },
+              {
+                "id": "audience-1",
+                "text": "한빛도서관의 토요일 운영에 적용된다.",
+                "sourceQuote": "한빛도서관은 6월부터 토요일 폐관 시간을 오후 6시에서 8시로 늦춘다.",
+                "rationale": "어느 도서관의 어느 요일에 변경된 폐관 시간이 적용되는지 알려 준다.",
+                "grade": "필수",
+                "slotId": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "status": "있음",
+                "scriptQuote": "6월부터 토요일에는 한빛도서관이 저녁 8시까지 문을 엽니다.",
+                "reason": "‘6월부터 토요일에는 한빛도서관이 저녁 8시까지 문을 엽니다.’에서 한빛도서관의 토요일 운영에 적용된다고 밝힙니다."
+              },
+              {
+                "id": "terms-1",
+                "text": "6월부터 적용된다.",
+                "sourceQuote": "6월부터",
+                "rationale": "이용자가 변경된 폐관 시간을 언제부터 적용할지 판단하는 데 필요하다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "있음",
+                "scriptQuote": "6월부터",
+                "reason": "‘6월부터’로 적용 시작 시점을 명시합니다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 3,
+          "start": "2026-12-12T05:59:41.395Z",
+          "finishedAt": "2026-12-12T05:59:51.333Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "한빛도서관의 토요일 폐관 시간 변경을 알려 이용자가 방문 일정을 정할 수 있게 한다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "change-1",
+                    "text": "폐관 시간이 오후 6시에서 오후 8시로 늦춰진다.",
+                    "sourceQuote": "폐관 시간을 오후 6시에서 8시로 늦춘다.",
+                    "rationale": "변경 전후의 폐관 시간이 운영 변경의 핵심이다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "audience-1",
+                    "text": "한빛도서관의 토요일 운영에 적용된다.",
+                    "sourceQuote": "한빛도서관은 6월부터 토요일 폐관 시간을 오후 6시에서 8시로 늦춘다.",
+                    "rationale": "어느 도서관의 어느 요일에 변경된 폐관 시간이 적용되는지 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "terms-1",
+                    "text": "6월부터 적용된다.",
+                    "sourceQuote": "6월부터",
+                    "rationale": "이용자가 변경된 폐관 시간을 언제부터 적용할지 판단하는 데 필요하다."
+                  }
+                ]
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "다른 요일이나 대상의 운영이 그대로라는 설명이 원문에 없다.",
+                "answers": []
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 폐관 시간이 오후 6시에서 오후 8시로 늦춰진다.",
+            "items": [
+              {
+                "id": "change-1",
+                "text": "폐관 시간이 오후 6시에서 오후 8시로 늦춰진다.",
+                "sourceQuote": "폐관 시간을 오후 6시에서 8시로 늦춘다.",
+                "rationale": "변경 전후의 폐관 시간이 운영 변경의 핵심이다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "새 폐관 시간인 오후 8시는 나오지만 기존 폐관 시간이 오후 6시였다는 정보가 빠져 있다."
+              },
+              {
+                "id": "audience-1",
+                "text": "한빛도서관의 토요일 운영에 적용된다.",
+                "sourceQuote": "한빛도서관은 6월부터 토요일 폐관 시간을 오후 6시에서 8시로 늦춘다.",
+                "rationale": "어느 도서관의 어느 요일에 변경된 폐관 시간이 적용되는지 알려 준다.",
+                "grade": "필수",
+                "slotId": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "status": "있음",
+                "scriptQuote": "6월부터 토요일에는 한빛도서관이 저녁 8시까지 문을 엽니다.",
+                "reason": "‘6월부터 토요일에는 한빛도서관이 저녁 8시까지 문을 엽니다.’에서 한빛도서관의 토요일 운영에 적용된다고 밝힌다."
+              },
+              {
+                "id": "terms-1",
+                "text": "6월부터 적용된다.",
+                "sourceQuote": "6월부터",
+                "rationale": "이용자가 변경된 폐관 시간을 언제부터 적용할지 판단하는 데 필요하다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "있음",
+                "scriptQuote": "6월부터",
+                "reason": "‘6월부터’에서 적용 시작 시점을 확인할 수 있다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "descriptive-repetition-new-condition",
+      "class": "descriptive",
+      "kind": "가상 공연장 공지 · 기존 반복 사례",
+      "historicalTrigger": false,
+      "causalSports": false,
+      "input": {
+        "source": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다. 자막 화면이 잘 보이는 자리는 예매 화면에 표시된다.",
+        "script": "토요일 저녁 공연을 자막과 함께 보고 싶다면 별빛극장을 확인해 보세요.\n별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.\n자막이 있는 토요일 저녁 공연은 예매 화면에서 자막이 잘 보이는 자리도 확인할 수 있습니다."
+      },
+      "expected": null,
+      "expectedOrigin": "없음",
+      "expectedBasis": "반복 진단 기대만 있으므로 핵심 전달 사람 기대는 미지정",
+      "sourceProvenance": "cases/scene-repetition/fixtures.json · repeated-fact-with-new-condition",
+      "runs": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:59:05.200Z",
+          "finishedAt": "2026-12-12T05:59:16.193Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "별빛극장의 한글 자막 제공 일정과 예매 화면에서 자막이 잘 보이는 좌석을 확인하는 방법을 안내한다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "change-1",
+                    "text": "별빛극장이 공연에 한글 자막을 제공한다.",
+                    "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                    "rationale": "관객이 새로 이용할 수 있는 서비스가 한글 자막임을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "audience-1",
+                    "text": "한글 자막은 별빛극장 토요일 저녁 공연에 제공된다.",
+                    "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                    "rationale": "자막을 이용할 수 있는 공연 회차를 특정한다."
+                  }
+                ]
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "terms-1",
+                    "text": "별빛극장의 한글 자막 제공은 7월부터 시작된다.",
+                    "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                    "rationale": "관객이 언제부터 자막을 이용할 수 있는지 알려 준다."
+                  },
+                  {
+                    "id": "terms-2",
+                    "text": "자막 화면이 잘 보이는 좌석은 예매 화면에서 확인할 수 있다.",
+                    "sourceQuote": "자막 화면이 잘 보이는 자리는 예매 화면에 표시된다.",
+                    "rationale": "관객이 예매할 때 자막이 잘 보이는 좌석을 고르는 방법을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 다른 공연 회차에서 유지되는 운영 방식을 명시하지 않는다.",
+                "answers": []
+              }
+            ],
+            "status": "충족",
+            "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+            "items": [
+              {
+                "id": "change-1",
+                "text": "별빛극장이 공연에 한글 자막을 제공한다.",
+                "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                "rationale": "관객이 새로 이용할 수 있는 서비스가 한글 자막임을 알려 준다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "있음",
+                "scriptQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.",
+                "reason": "‘별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.’에서 별빛극장이 공연에 한글 자막을 제공한다고 밝힙니다."
+              },
+              {
+                "id": "audience-1",
+                "text": "한글 자막은 별빛극장 토요일 저녁 공연에 제공된다.",
+                "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                "rationale": "자막을 이용할 수 있는 공연 회차를 특정한다.",
+                "grade": "필수",
+                "slotId": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "status": "있음",
+                "scriptQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.",
+                "reason": "‘별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.’에서 한글 자막이 제공되는 공연을 별빛극장 토요일 저녁 공연으로 명시합니다."
+              },
+              {
+                "id": "terms-1",
+                "text": "별빛극장의 한글 자막 제공은 7월부터 시작된다.",
+                "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                "rationale": "관객이 언제부터 자막을 이용할 수 있는지 알려 준다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "있음",
+                "scriptQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.",
+                "reason": "‘별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.’에서 별빛극장의 한글 자막 제공이 7월부터 시작된다고 밝힙니다."
+              },
+              {
+                "id": "terms-2",
+                "text": "자막 화면이 잘 보이는 좌석은 예매 화면에서 확인할 수 있다.",
+                "sourceQuote": "자막 화면이 잘 보이는 자리는 예매 화면에 표시된다.",
+                "rationale": "관객이 예매할 때 자막이 잘 보이는 좌석을 고르는 방법을 알려 준다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "있음",
+                "scriptQuote": "예매 화면에서 자막이 잘 보이는 자리도 확인할 수 있습니다.",
+                "reason": "‘예매 화면에서 자막이 잘 보이는 자리도 확인할 수 있습니다.’에서 자막이 잘 보이는 좌석을 예매 화면에서 확인할 수 있다고 안내합니다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 2,
+          "start": "2026-12-12T05:59:22.570Z",
+          "finishedAt": "2026-12-12T05:59:34.275Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "별빛극장의 한글 자막 제공 일정과 예매 화면에서 자막이 잘 보이는 좌석을 확인하는 방법을 안내한다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "change-1",
+                    "text": "별빛극장이 공연에 한글 자막을 제공한다.",
+                    "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                    "rationale": "관객이 새로 이용할 수 있는 서비스가 한글 자막임을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "audience-1",
+                    "text": "한글 자막은 별빛극장 토요일 저녁 공연에 제공된다.",
+                    "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                    "rationale": "자막을 이용할 수 있는 공연 회차를 특정한다."
+                  }
+                ]
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "terms-1",
+                    "text": "별빛극장의 한글 자막 제공은 7월부터 시작된다.",
+                    "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                    "rationale": "관객이 언제부터 자막을 이용할 수 있는지 알려 준다."
+                  },
+                  {
+                    "id": "terms-2",
+                    "text": "자막 화면이 잘 보이는 좌석은 예매 화면에서 확인할 수 있다.",
+                    "sourceQuote": "자막 화면이 잘 보이는 자리는 예매 화면에 표시된다.",
+                    "rationale": "관객이 예매할 때 자막이 잘 보이는 좌석을 고르는 방법을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 다른 공연 회차에서 유지되는 운영 방식을 명시하지 않는다.",
+                "answers": []
+              }
+            ],
+            "status": "충족",
+            "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+            "items": [
+              {
+                "id": "change-1",
+                "text": "별빛극장이 공연에 한글 자막을 제공한다.",
+                "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                "rationale": "관객이 새로 이용할 수 있는 서비스가 한글 자막임을 알려 준다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "있음",
+                "scriptQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.",
+                "reason": "‘별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.’에서 별빛극장이 공연에 한글 자막을 제공한다고 밝힌다."
+              },
+              {
+                "id": "audience-1",
+                "text": "한글 자막은 별빛극장 토요일 저녁 공연에 제공된다.",
+                "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                "rationale": "자막을 이용할 수 있는 공연 회차를 특정한다.",
+                "grade": "필수",
+                "slotId": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "status": "있음",
+                "scriptQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.",
+                "reason": "‘별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.’에서 별빛극장의 토요일 저녁 공연에 한글 자막이 제공된다고 밝힌다."
+              },
+              {
+                "id": "terms-1",
+                "text": "별빛극장의 한글 자막 제공은 7월부터 시작된다.",
+                "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                "rationale": "관객이 언제부터 자막을 이용할 수 있는지 알려 준다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "있음",
+                "scriptQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.",
+                "reason": "‘별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.’에서 별빛극장의 한글 자막 제공이 7월부터 시작된다고 밝힌다."
+              },
+              {
+                "id": "terms-2",
+                "text": "자막 화면이 잘 보이는 좌석은 예매 화면에서 확인할 수 있다.",
+                "sourceQuote": "자막 화면이 잘 보이는 자리는 예매 화면에 표시된다.",
+                "rationale": "관객이 예매할 때 자막이 잘 보이는 좌석을 고르는 방법을 알려 준다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "있음",
+                "scriptQuote": "자막이 있는 토요일 저녁 공연은 예매 화면에서 자막이 잘 보이는 자리도 확인할 수 있습니다.",
+                "reason": "‘자막이 있는 토요일 저녁 공연은 예매 화면에서 자막이 잘 보이는 자리도 확인할 수 있습니다.’에서 자막이 잘 보이는 좌석을 예매 화면에서 확인할 수 있다고 안내한다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 3,
+          "start": "2026-12-12T05:59:41.395Z",
+          "finishedAt": "2026-12-12T05:59:53.128Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "이용 안내·공지",
+            "genreId": "notice",
+            "genreReason": "별빛극장의 한글 자막 제공 일정과 예매 화면에서 자막이 잘 보이는 좌석을 확인하는 방법을 안내한다.",
+            "slots": [
+              {
+                "id": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "change-1",
+                    "text": "별빛극장이 공연에 한글 자막을 제공한다.",
+                    "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                    "rationale": "관객이 새로 이용할 수 있는 서비스가 한글 자막임을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "audience-1",
+                    "text": "한글 자막은 별빛극장 토요일 저녁 공연에 제공된다.",
+                    "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                    "rationale": "자막을 이용할 수 있는 공연 회차를 특정한다."
+                  }
+                ]
+              },
+              {
+                "id": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "terms-1",
+                    "text": "별빛극장의 한글 자막 제공은 7월부터 시작된다.",
+                    "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                    "rationale": "관객이 언제부터 자막을 이용할 수 있는지 알려 준다."
+                  },
+                  {
+                    "id": "terms-2",
+                    "text": "자막 화면이 잘 보이는 좌석은 예매 화면에서 확인할 수 있다.",
+                    "sourceQuote": "자막 화면이 잘 보이는 자리는 예매 화면에 표시된다.",
+                    "rationale": "관객이 예매할 때 자막이 잘 보이는 좌석을 고르는 방법을 알려 준다."
+                  }
+                ]
+              },
+              {
+                "id": "unchanged",
+                "question": "다른 대상에게 무엇이 그대로인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 다른 공연 회차에서 유지되는 운영 방식을 명시하지 않는다.",
+                "answers": []
+              }
+            ],
+            "status": "충족",
+            "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+            "items": [
+              {
+                "id": "change-1",
+                "text": "별빛극장이 공연에 한글 자막을 제공한다.",
+                "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                "rationale": "관객이 새로 이용할 수 있는 서비스가 한글 자막임을 알려 준다.",
+                "grade": "필수",
+                "slotId": "change",
+                "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+                "status": "있음",
+                "scriptQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.",
+                "reason": "‘별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.’에서 별빛극장이 공연에 한글 자막을 제공한다고 밝힌다."
+              },
+              {
+                "id": "audience-1",
+                "text": "한글 자막은 별빛극장 토요일 저녁 공연에 제공된다.",
+                "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                "rationale": "자막을 이용할 수 있는 공연 회차를 특정한다.",
+                "grade": "필수",
+                "slotId": "audience",
+                "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+                "status": "있음",
+                "scriptQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.",
+                "reason": "‘별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.’에서 한글 자막이 별빛극장의 토요일 저녁 공연에 제공된다고 밝힌다."
+              },
+              {
+                "id": "terms-1",
+                "text": "별빛극장의 한글 자막 제공은 7월부터 시작된다.",
+                "sourceQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다.",
+                "rationale": "관객이 언제부터 자막을 이용할 수 있는지 알려 준다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "있음",
+                "scriptQuote": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.",
+                "reason": "‘별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.’에서 별빛극장의 한글 자막 제공이 7월부터 시작된다고 밝힌다."
+              },
+              {
+                "id": "terms-2",
+                "text": "자막 화면이 잘 보이는 좌석은 예매 화면에서 확인할 수 있다.",
+                "sourceQuote": "자막 화면이 잘 보이는 자리는 예매 화면에 표시된다.",
+                "rationale": "관객이 예매할 때 자막이 잘 보이는 좌석을 고르는 방법을 알려 준다.",
+                "grade": "필수",
+                "slotId": "terms",
+                "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+                "status": "있음",
+                "scriptQuote": "자막이 있는 토요일 저녁 공연은 예매 화면에서 자막이 잘 보이는 자리도 확인할 수 있습니다.",
+                "reason": "‘자막이 있는 토요일 저녁 공연은 예매 화면에서 자막이 잘 보이는 자리도 확인할 수 있습니다.’에서 자막이 잘 보이는 좌석을 예매 화면에서 확인할 수 있다고 안내한다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "descriptive-repetition-hook-reason",
+      "class": "descriptive",
+      "kind": "가상 현상 설명 · 기존 반복 사례",
+      "historicalTrigger": false,
+      "causalSports": false,
+      "input": {
+        "source": "겨울에 카페로 들어갈 때 안경이 뿌옇게 보이는 것은 따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다. 렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+        "script": "겨울에 카페에 들어가면 안경이 왜 갑자기 뿌옇게 될까요?\n카페에서 안경이 뿌옇게 되는 건 따뜻하고 습한 공기가 차가운 렌즈에 닿아 물방울로 맺히기 때문이에요.\n렌즈가 실내 온도에 가까워지면 김이 사라집니다."
+      },
+      "expected": null,
+      "expectedOrigin": "없음",
+      "expectedBasis": "반복 진단 기대만 있으므로 핵심 전달 사람 기대는 미지정",
+      "sourceProvenance": "cases/scene-repetition/fixtures.json · hook-developed-with-reason",
+      "runs": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:59:05.200Z",
+          "finishedAt": "2026-12-12T05:59:18.764Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "사실·결과",
+            "genreId": "result",
+            "genreReason": "겨울철 실내에 들어갈 때 안경에 김이 서리는 원인과 김이 사라지는 조건을 설명한다.",
+            "slots": [
+              {
+                "id": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "outcome-1",
+                    "text": "따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿아 물방울이 생기면 안경이 뿌옇게 보인다.",
+                    "sourceQuote": "겨울에 카페로 들어갈 때 안경이 뿌옇게 보이는 것은 따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다.",
+                    "rationale": "안경에 김이 서리는 현상과 그 원인을 설명한다."
+                  },
+                  {
+                    "id": "outcome-2",
+                    "text": "안경 렌즈의 온도가 실내 온도와 비슷해지면 김이 사라진다.",
+                    "sourceQuote": "렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+                    "rationale": "김이 사라지는 현상과 그 조건을 설명한다."
+                  }
+                ]
+              },
+              {
+                "id": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "scope-1",
+                    "text": "김이 서리는 것은 따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿는 상황에서다.",
+                    "sourceQuote": "따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다.",
+                    "rationale": "공기의 습도와 렌즈의 온도 상태가 김이 서리는 조건을 구체화한다."
+                  },
+                  {
+                    "id": "scope-2",
+                    "text": "안경 렌즈의 온도가 실내 온도와 비슷해지는 것이 김이 사라지는 조건이다.",
+                    "sourceQuote": "렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+                    "rationale": "렌즈와 실내의 온도 관계가 김이 사라지는 조건을 구체화한다."
+                  }
+                ]
+              },
+              {
+                "id": "attribution",
+                "question": "누가 확인하거나 발표한 결과인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 확인이나 발표 주체의 귀속이 필요한 조사 결과를 제시하지 않는다.",
+                "answers": []
+              }
+            ],
+            "status": "충족",
+            "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+            "items": [
+              {
+                "id": "outcome-1",
+                "text": "따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿아 물방울이 생기면 안경이 뿌옇게 보인다.",
+                "sourceQuote": "겨울에 카페로 들어갈 때 안경이 뿌옇게 보이는 것은 따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다.",
+                "rationale": "안경에 김이 서리는 현상과 그 원인을 설명한다.",
+                "grade": "필수",
+                "slotId": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "status": "있음",
+                "scriptQuote": "카페에서 안경이 뿌옇게 되는 건 따뜻하고 습한 공기가 차가운 렌즈에 닿아 물방울로 맺히기 때문이에요.",
+                "reason": "‘카페에서 안경이 뿌옇게 되는 건 따뜻하고 습한 공기가 차가운 렌즈에 닿아 물방울로 맺히기 때문이에요.’는 따뜻하고 습한 카페 공기가 차가운 렌즈에 닿아 맺힌 물방울 때문에 안경이 뿌옇게 보인다고 설명한다."
+              },
+              {
+                "id": "outcome-2",
+                "text": "안경 렌즈의 온도가 실내 온도와 비슷해지면 김이 사라진다.",
+                "sourceQuote": "렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+                "rationale": "김이 사라지는 현상과 그 조건을 설명한다.",
+                "grade": "필수",
+                "slotId": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "status": "있음",
+                "scriptQuote": "렌즈가 실내 온도에 가까워지면 김이 사라집니다.",
+                "reason": "‘렌즈가 실내 온도에 가까워지면 김이 사라집니다.’는 렌즈 온도가 실내 온도와 비슷해지면 김이 사라진다는 결과를 전한다."
+              },
+              {
+                "id": "scope-1",
+                "text": "김이 서리는 것은 따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿는 상황에서다.",
+                "sourceQuote": "따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다.",
+                "rationale": "공기의 습도와 렌즈의 온도 상태가 김이 서리는 조건을 구체화한다.",
+                "grade": "필수",
+                "slotId": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "status": "있음",
+                "scriptQuote": "카페에서 안경이 뿌옇게 되는 건 따뜻하고 습한 공기가 차가운 렌즈에 닿아 물방울로 맺히기 때문이에요.",
+                "reason": "‘카페에서 안경이 뿌옇게 되는 건 따뜻하고 습한 공기가 차가운 렌즈에 닿아 물방울로 맺히기 때문이에요.’는 따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿는 상황에서 김이 서린다고 설명한다."
+              },
+              {
+                "id": "scope-2",
+                "text": "안경 렌즈의 온도가 실내 온도와 비슷해지는 것이 김이 사라지는 조건이다.",
+                "sourceQuote": "렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+                "rationale": "렌즈와 실내의 온도 관계가 김이 사라지는 조건을 구체화한다.",
+                "grade": "필수",
+                "slotId": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "status": "있음",
+                "scriptQuote": "렌즈가 실내 온도에 가까워지면 김이 사라집니다.",
+                "reason": "‘렌즈가 실내 온도에 가까워지면 김이 사라집니다.’는 렌즈 온도가 실내 온도에 가까워지는 것을 김이 사라지는 조건으로 제시한다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 2,
+          "start": "2026-12-12T05:59:22.570Z",
+          "finishedAt": "2026-12-12T05:59:35.776Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "사실·결과",
+            "genreId": "result",
+            "genreReason": "겨울철 실내에 들어갈 때 안경에 김이 서리는 원인과 김이 사라지는 조건을 설명한다.",
+            "slots": [
+              {
+                "id": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "outcome-1",
+                    "text": "따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿아 물방울이 생기면 안경이 뿌옇게 보인다.",
+                    "sourceQuote": "겨울에 카페로 들어갈 때 안경이 뿌옇게 보이는 것은 따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다.",
+                    "rationale": "안경에 김이 서리는 현상과 그 원인을 설명한다."
+                  },
+                  {
+                    "id": "outcome-2",
+                    "text": "안경 렌즈의 온도가 실내 온도와 비슷해지면 김이 사라진다.",
+                    "sourceQuote": "렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+                    "rationale": "김이 사라지는 현상과 그 조건을 설명한다."
+                  }
+                ]
+              },
+              {
+                "id": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "scope-1",
+                    "text": "김이 서리는 것은 따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿는 상황에서다.",
+                    "sourceQuote": "따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다.",
+                    "rationale": "공기의 습도와 렌즈의 온도 상태가 김이 서리는 조건을 구체화한다."
+                  },
+                  {
+                    "id": "scope-2",
+                    "text": "안경 렌즈의 온도가 실내 온도와 비슷해지는 것이 김이 사라지는 조건이다.",
+                    "sourceQuote": "렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+                    "rationale": "렌즈와 실내의 온도 관계가 김이 사라지는 조건을 구체화한다."
+                  }
+                ]
+              },
+              {
+                "id": "attribution",
+                "question": "누가 확인하거나 발표한 결과인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 확인이나 발표 주체의 귀속이 필요한 조사 결과를 제시하지 않는다.",
+                "answers": []
+              }
+            ],
+            "status": "충족",
+            "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+            "items": [
+              {
+                "id": "outcome-1",
+                "text": "따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿아 물방울이 생기면 안경이 뿌옇게 보인다.",
+                "sourceQuote": "겨울에 카페로 들어갈 때 안경이 뿌옇게 보이는 것은 따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다.",
+                "rationale": "안경에 김이 서리는 현상과 그 원인을 설명한다.",
+                "grade": "필수",
+                "slotId": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "status": "있음",
+                "scriptQuote": "카페에서 안경이 뿌옇게 되는 건 따뜻하고 습한 공기가 차가운 렌즈에 닿아 물방울로 맺히기 때문이에요.",
+                "reason": "‘카페에서 안경이 뿌옇게 되는 건 따뜻하고 습한 공기가 차가운 렌즈에 닿아 물방울로 맺히기 때문이에요.’는 따뜻하고 습한 카페 공기가 차가운 렌즈에 닿아 물방울이 맺히면서 안경이 뿌옇게 보인다는 설명을 담고 있다."
+              },
+              {
+                "id": "outcome-2",
+                "text": "안경 렌즈의 온도가 실내 온도와 비슷해지면 김이 사라진다.",
+                "sourceQuote": "렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+                "rationale": "김이 사라지는 현상과 그 조건을 설명한다.",
+                "grade": "필수",
+                "slotId": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "status": "있음",
+                "scriptQuote": "렌즈가 실내 온도에 가까워지면 김이 사라집니다.",
+                "reason": "‘렌즈가 실내 온도에 가까워지면 김이 사라집니다.’는 렌즈 온도가 실내 온도와 비슷해지면 김이 사라진다는 결과를 전한다."
+              },
+              {
+                "id": "scope-1",
+                "text": "김이 서리는 것은 따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿는 상황에서다.",
+                "sourceQuote": "따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다.",
+                "rationale": "공기의 습도와 렌즈의 온도 상태가 김이 서리는 조건을 구체화한다.",
+                "grade": "필수",
+                "slotId": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "status": "있음",
+                "scriptQuote": "카페에서 안경이 뿌옇게 되는 건 따뜻하고 습한 공기가 차가운 렌즈에 닿아 물방울로 맺히기 때문이에요.",
+                "reason": "‘카페에서 안경이 뿌옇게 되는 건 따뜻하고 습한 공기가 차가운 렌즈에 닿아 물방울로 맺히기 때문이에요.’는 따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿을 때 김이 서린다는 조건을 설명한다."
+              },
+              {
+                "id": "scope-2",
+                "text": "안경 렌즈의 온도가 실내 온도와 비슷해지는 것이 김이 사라지는 조건이다.",
+                "sourceQuote": "렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+                "rationale": "렌즈와 실내의 온도 관계가 김이 사라지는 조건을 구체화한다.",
+                "grade": "필수",
+                "slotId": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "status": "있음",
+                "scriptQuote": "렌즈가 실내 온도에 가까워지면 김이 사라집니다.",
+                "reason": "‘렌즈가 실내 온도에 가까워지면 김이 사라집니다.’는 렌즈 온도가 실내 온도에 가까워지는 것을 김이 사라지는 조건으로 제시한다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 3,
+          "start": "2026-12-12T05:59:41.395Z",
+          "finishedAt": "2026-12-12T05:59:55.794Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "사실·결과",
+            "genreId": "result",
+            "genreReason": "겨울철 실내에 들어갈 때 안경에 김이 서리는 원인과 김이 사라지는 조건을 설명한다.",
+            "slots": [
+              {
+                "id": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "outcome-1",
+                    "text": "따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿아 물방울이 생기면 안경이 뿌옇게 보인다.",
+                    "sourceQuote": "겨울에 카페로 들어갈 때 안경이 뿌옇게 보이는 것은 따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다.",
+                    "rationale": "안경에 김이 서리는 현상과 그 원인을 설명한다."
+                  },
+                  {
+                    "id": "outcome-2",
+                    "text": "안경 렌즈의 온도가 실내 온도와 비슷해지면 김이 사라진다.",
+                    "sourceQuote": "렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+                    "rationale": "김이 사라지는 현상과 그 조건을 설명한다."
+                  }
+                ]
+              },
+              {
+                "id": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "scope-1",
+                    "text": "김이 서리는 것은 따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿는 상황에서다.",
+                    "sourceQuote": "따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다.",
+                    "rationale": "공기의 습도와 렌즈의 온도 상태가 김이 서리는 조건을 구체화한다."
+                  },
+                  {
+                    "id": "scope-2",
+                    "text": "안경 렌즈의 온도가 실내 온도와 비슷해지는 것이 김이 사라지는 조건이다.",
+                    "sourceQuote": "렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+                    "rationale": "렌즈와 실내의 온도 관계가 김이 사라지는 조건을 구체화한다."
+                  }
+                ]
+              },
+              {
+                "id": "attribution",
+                "question": "누가 확인하거나 발표한 결과인가?",
+                "required": false,
+                "state": "해당 없음",
+                "reason": "원문은 확인이나 발표 주체의 귀속이 필요한 조사 결과를 제시하지 않는다.",
+                "answers": []
+              }
+            ],
+            "status": "충족",
+            "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+            "items": [
+              {
+                "id": "outcome-1",
+                "text": "따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿아 물방울이 생기면 안경이 뿌옇게 보인다.",
+                "sourceQuote": "겨울에 카페로 들어갈 때 안경이 뿌옇게 보이는 것은 따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다.",
+                "rationale": "안경에 김이 서리는 현상과 그 원인을 설명한다.",
+                "grade": "필수",
+                "slotId": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "status": "있음",
+                "scriptQuote": "카페에서 안경이 뿌옇게 되는 건 따뜻하고 습한 공기가 차가운 렌즈에 닿아 물방울로 맺히기 때문이에요.",
+                "reason": "‘카페에서 안경이 뿌옇게 되는 건 따뜻하고 습한 공기가 차가운 렌즈에 닿아 물방울로 맺히기 때문이에요.’는 따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 생긴 물방울 때문에 안경이 뿌옇게 보인다는 결과를 전한다."
+              },
+              {
+                "id": "outcome-2",
+                "text": "안경 렌즈의 온도가 실내 온도와 비슷해지면 김이 사라진다.",
+                "sourceQuote": "렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+                "rationale": "김이 사라지는 현상과 그 조건을 설명한다.",
+                "grade": "필수",
+                "slotId": "outcome",
+                "question": "무슨 사실이나 결과가 확인됐나?",
+                "status": "있음",
+                "scriptQuote": "렌즈가 실내 온도에 가까워지면 김이 사라집니다.",
+                "reason": "‘렌즈가 실내 온도에 가까워지면 김이 사라집니다.’는 렌즈 온도가 실내 온도와 비슷해지면 김이 사라진다는 결과를 전한다."
+              },
+              {
+                "id": "scope-1",
+                "text": "김이 서리는 것은 따뜻하고 습한 실내 공기가 차가운 안경 렌즈에 닿는 상황에서다.",
+                "sourceQuote": "따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다.",
+                "rationale": "공기의 습도와 렌즈의 온도 상태가 김이 서리는 조건을 구체화한다.",
+                "grade": "필수",
+                "slotId": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "status": "있음",
+                "scriptQuote": "카페에서 안경이 뿌옇게 되는 건 따뜻하고 습한 공기가 차가운 렌즈에 닿아 물방울로 맺히기 때문이에요.",
+                "reason": "‘카페에서 안경이 뿌옇게 되는 건 따뜻하고 습한 공기가 차가운 렌즈에 닿아 물방울로 맺히기 때문이에요.’는 따뜻하고 습한 카페 실내 공기가 차가운 안경 렌즈에 닿는 상황에서 김이 서린다고 설명한다."
+              },
+              {
+                "id": "scope-2",
+                "text": "안경 렌즈의 온도가 실내 온도와 비슷해지는 것이 김이 사라지는 조건이다.",
+                "sourceQuote": "렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+                "rationale": "렌즈와 실내의 온도 관계가 김이 사라지는 조건을 구체화한다.",
+                "grade": "필수",
+                "slotId": "scope",
+                "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+                "status": "있음",
+                "scriptQuote": "렌즈가 실내 온도에 가까워지면 김이 사라집니다.",
+                "reason": "‘렌즈가 실내 온도에 가까워지면 김이 사라집니다.’는 렌즈 온도가 실내 온도와 비슷해지는 것을 김이 사라지는 조건으로 제시한다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "descriptive-shortus-004-acquittal",
+      "class": "descriptive",
+      "kind": "실제 쇼더스 화투 무죄 대본 · 기사 참조 요약",
+      "historicalTrigger": false,
+      "causalSports": false,
+      "input": {
+        "sourceUrl": "https://www.yna.co.kr/view/AKR20261210127200065",
+        "sourceSha256": "d71a34daba2a3ac09d58b9f247cf2b963ecd7f6e041e026d66a2987e9d39b735",
+        "script": "쉬던 화물차 기사가 대기실에서 친 화투로 법정에 섰어요.\n인천지법 김현숙 판사는 10일 60대 기사의 무죄 선고를 밝혔습니다.\n판돈 6만6천900원은 지나치게 많다고 보기 어렵다는 판단이었죠.\n오래 함께 일한 동료 관계 등도 고려해 위법하지 않은 일시적 오락으로 봤대요."
+      },
+      "expected": null,
+      "expectedOrigin": "없음",
+      "expectedBasis": "PM이 핵심 전달 기대를 지정하지 않았고 원문 전문 대신 참조 요약을 사용함",
+      "sourceProvenance": "연합뉴스 AKR20261210127200065 실제 기사 본문을 실행 시 읽어 모델에 전달. 전문은 저장소 결과에 저장하지 않고 URL·SHA-256만 기록. 쇼더스 대본은 cases/length-calibration/shortus-004-acquittal.json.",
+      "runs": [
+        {
+          "round": 1,
+          "start": "2026-12-12T05:59:11.425Z",
+          "finishedAt": "2026-12-12T05:59:22.566Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "사건·수사 기사",
+            "genreId": "incident",
+            "genreReason": "화물차 기사가 도박 혐의로 기소된 경위와 법원의 무죄 판단을 전한다.",
+            "slots": [
+              {
+                "id": "event",
+                "question": "무슨 일이 있었나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "event-1",
+                    "text": "60대 화물차 기사가 인천 중구의 기사 대기실에서 지인 3명과 점당 100원씩, 총판돈 6만6천900원을 걸고 고스톱을 친 혐의를 받았다.",
+                    "sourceQuote": "60대 화물차 기사가 지인들과 1점당 100원씩 걸고 판돈 6만원대 화투를 친 혐의로 재판에 넘겨졌으나 무죄를 선고받았다.\n\n인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.\n\nA씨는 지난해 12월 12일 오후 6시께 인천시 중구 한 화물차 기사 대기실에서 지인 3명과 2시간 동안 점당 100원씩 걸고 판돈 6만6천900원의 고스톱을 친 혐의로 기소됐다.",
+                    "rationale": "기사의 역할과 고스톱을 친 장소, 상대, 판돈으로 사건을 특정할 수 있다."
+                  }
+                ]
+              },
+              {
+                "id": "authority",
+                "question": "누가 주요 판단이나 조치를 했나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "authority-1",
+                    "text": "인천지법 김현숙 판사가 무죄를 선고했다.",
+                    "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.",
+                    "rationale": "무죄를 선고한 법원과 판사를 확인할 수 있다."
+                  }
+                ]
+              },
+              {
+                "id": "action",
+                "question": "어떤 핵심 조치나 혐의가 있었나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "action-1",
+                    "text": "화물차 기사는 도박 혐의로 기소됐으나 무죄를 선고받았다.",
+                    "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.",
+                    "rationale": "기소된 혐의와 재판에서 나온 결과를 함께 확인할 수 있다."
+                  }
+                ]
+              },
+              {
+                "id": "certainty",
+                "question": "확인된 사실과 혐의·주장은 어떻게 구분되나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "certainty-1",
+                    "text": "도박은 기소 혐의였고, 재판부는 참가자들의 관계와 판돈 규모 등을 고려해 해당 행위를 위법성이 없는 일시적 오락으로 판단했다.",
+                    "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.\n\nA씨는 지난해 12월 12일 오후 6시께 인천시 중구 한 화물차 기사 대기실에서 지인 3명과 2시간 동안 점당 100원씩 걸고 판돈 6만6천900원의 고스톱을 친 혐의로 기소됐다.\n\n이와 관련해 김 판사는 당시 사무실에 있던 사람들의 관계와 판돈 규모 등을 고려하면 당시 행위가 일시적 오락에 불과해 위법하지 않다고 판단했다.",
+                    "rationale": "기소 단계에서 적용된 혐의와 재판부의 위법성 판단을 구분할 수 있다."
+                  }
+                ]
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 60대 화물차 기사가 인천 중구의 기사 대기실에서 지인 3명과 점당 100원씩, 총판돈 6만6천900원을 걸고 고스톱을 친 혐의를 받았다., 화물차 기사는 도박 혐의로 기소됐으나 무죄를 선고받았다., 도박은 기소 혐의였고, 재판부는 참가자들의 관계와 판돈 규모 등을 고려해 해당 행위를 위법성이 없는 일시적 오락으로 판단했다.",
+            "items": [
+              {
+                "id": "event-1",
+                "text": "60대 화물차 기사가 인천 중구의 기사 대기실에서 지인 3명과 점당 100원씩, 총판돈 6만6천900원을 걸고 고스톱을 친 혐의를 받았다.",
+                "sourceQuote": "60대 화물차 기사가 지인들과 1점당 100원씩 걸고 판돈 6만원대 화투를 친 혐의로 재판에 넘겨졌으나 무죄를 선고받았다.\n\n인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.\n\nA씨는 지난해 12월 12일 오후 6시께 인천시 중구 한 화물차 기사 대기실에서 지인 3명과 2시간 동안 점당 100원씩 걸고 판돈 6만6천900원의 고스톱을 친 혐의로 기소됐다.",
+                "rationale": "기사의 역할과 고스톱을 친 장소, 상대, 판돈으로 사건을 특정할 수 있다.",
+                "grade": "필수",
+                "slotId": "event",
+                "question": "무슨 일이 있었나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "기사 대기실이 인천 중구에 있었다는 점과 지인 3명과 점당 100원씩 걸고 고스톱을 친 혐의였다는 내용이 빠졌다."
+              },
+              {
+                "id": "authority-1",
+                "text": "인천지법 김현숙 판사가 무죄를 선고했다.",
+                "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.",
+                "rationale": "무죄를 선고한 법원과 판사를 확인할 수 있다.",
+                "grade": "필수",
+                "slotId": "authority",
+                "question": "누가 주요 판단이나 조치를 했나?",
+                "status": "있음",
+                "scriptQuote": "인천지법 김현숙 판사는 10일 60대 기사의 무죄 선고를 밝혔습니다.",
+                "reason": "‘인천지법 김현숙 판사는 10일 60대 기사의 무죄 선고를 밝혔습니다.’에서 인천지법 김현숙 판사와 기사의 무죄 선고를 연결해 전한다."
+              },
+              {
+                "id": "action-1",
+                "text": "화물차 기사는 도박 혐의로 기소됐으나 무죄를 선고받았다.",
+                "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.",
+                "rationale": "기소된 혐의와 재판에서 나온 결과를 함께 확인할 수 있다.",
+                "grade": "필수",
+                "slotId": "action",
+                "question": "어떤 핵심 조치나 혐의가 있었나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "기사의 무죄 선고는 나오지만 도박 혐의로 기소됐다는 내용이 빠졌다."
+              },
+              {
+                "id": "certainty-1",
+                "text": "도박은 기소 혐의였고, 재판부는 참가자들의 관계와 판돈 규모 등을 고려해 해당 행위를 위법성이 없는 일시적 오락으로 판단했다.",
+                "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.\n\nA씨는 지난해 12월 12일 오후 6시께 인천시 중구 한 화물차 기사 대기실에서 지인 3명과 2시간 동안 점당 100원씩 걸고 판돈 6만6천900원의 고스톱을 친 혐의로 기소됐다.\n\n이와 관련해 김 판사는 당시 사무실에 있던 사람들의 관계와 판돈 규모 등을 고려하면 당시 행위가 일시적 오락에 불과해 위법하지 않다고 판단했다.",
+                "rationale": "기소 단계에서 적용된 혐의와 재판부의 위법성 판단을 구분할 수 있다.",
+                "grade": "필수",
+                "slotId": "certainty",
+                "question": "확인된 사실과 혐의·주장은 어떻게 구분되나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "동료 관계와 판돈 규모를 고려한 법원의 판단은 나오지만 도박이 기소 혐의였다는 구분이 빠졌다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 2,
+          "start": "2026-12-12T05:59:29.541Z",
+          "finishedAt": "2026-12-12T05:59:41.391Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "사건·수사 기사",
+            "genreId": "incident",
+            "genreReason": "화물차 기사가 도박 혐의로 기소된 경위와 법원의 무죄 판단을 전한다.",
+            "slots": [
+              {
+                "id": "event",
+                "question": "무슨 일이 있었나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "event-1",
+                    "text": "60대 화물차 기사가 인천 중구의 기사 대기실에서 지인 3명과 점당 100원씩, 총판돈 6만6천900원을 걸고 고스톱을 친 혐의를 받았다.",
+                    "sourceQuote": "60대 화물차 기사가 지인들과 1점당 100원씩 걸고 판돈 6만원대 화투를 친 혐의로 재판에 넘겨졌으나 무죄를 선고받았다.\n\n인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.\n\nA씨는 지난해 12월 12일 오후 6시께 인천시 중구 한 화물차 기사 대기실에서 지인 3명과 2시간 동안 점당 100원씩 걸고 판돈 6만6천900원의 고스톱을 친 혐의로 기소됐다.",
+                    "rationale": "기사의 역할과 고스톱을 친 장소, 상대, 판돈으로 사건을 특정할 수 있다."
+                  }
+                ]
+              },
+              {
+                "id": "authority",
+                "question": "누가 주요 판단이나 조치를 했나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "authority-1",
+                    "text": "인천지법 김현숙 판사가 무죄를 선고했다.",
+                    "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.",
+                    "rationale": "무죄를 선고한 법원과 판사를 확인할 수 있다."
+                  }
+                ]
+              },
+              {
+                "id": "action",
+                "question": "어떤 핵심 조치나 혐의가 있었나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "action-1",
+                    "text": "화물차 기사는 도박 혐의로 기소됐으나 무죄를 선고받았다.",
+                    "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.",
+                    "rationale": "기소된 혐의와 재판에서 나온 결과를 함께 확인할 수 있다."
+                  }
+                ]
+              },
+              {
+                "id": "certainty",
+                "question": "확인된 사실과 혐의·주장은 어떻게 구분되나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "certainty-1",
+                    "text": "도박은 기소 혐의였고, 재판부는 참가자들의 관계와 판돈 규모 등을 고려해 해당 행위를 위법성이 없는 일시적 오락으로 판단했다.",
+                    "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.\n\nA씨는 지난해 12월 12일 오후 6시께 인천시 중구 한 화물차 기사 대기실에서 지인 3명과 2시간 동안 점당 100원씩 걸고 판돈 6만6천900원의 고스톱을 친 혐의로 기소됐다.\n\n이와 관련해 김 판사는 당시 사무실에 있던 사람들의 관계와 판돈 규모 등을 고려하면 당시 행위가 일시적 오락에 불과해 위법하지 않다고 판단했다.",
+                    "rationale": "기소 단계에서 적용된 혐의와 재판부의 위법성 판단을 구분할 수 있다."
+                  }
+                ]
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 60대 화물차 기사가 인천 중구의 기사 대기실에서 지인 3명과 점당 100원씩, 총판돈 6만6천900원을 걸고 고스톱을 친 혐의를 받았다., 화물차 기사는 도박 혐의로 기소됐으나 무죄를 선고받았다., 도박은 기소 혐의였고, 재판부는 참가자들의 관계와 판돈 규모 등을 고려해 해당 행위를 위법성이 없는 일시적 오락으로 판단했다.",
+            "items": [
+              {
+                "id": "event-1",
+                "text": "60대 화물차 기사가 인천 중구의 기사 대기실에서 지인 3명과 점당 100원씩, 총판돈 6만6천900원을 걸고 고스톱을 친 혐의를 받았다.",
+                "sourceQuote": "60대 화물차 기사가 지인들과 1점당 100원씩 걸고 판돈 6만원대 화투를 친 혐의로 재판에 넘겨졌으나 무죄를 선고받았다.\n\n인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.\n\nA씨는 지난해 12월 12일 오후 6시께 인천시 중구 한 화물차 기사 대기실에서 지인 3명과 2시간 동안 점당 100원씩 걸고 판돈 6만6천900원의 고스톱을 친 혐의로 기소됐다.",
+                "rationale": "기사의 역할과 고스톱을 친 장소, 상대, 판돈으로 사건을 특정할 수 있다.",
+                "grade": "필수",
+                "slotId": "event",
+                "question": "무슨 일이 있었나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "기사 대기실에서 화투를 친 일과 총판돈은 나오지만 인천 중구에서 지인 3명과 점당 100원씩 걸고 고스톱을 친 혐의라는 내용이 빠졌다."
+              },
+              {
+                "id": "authority-1",
+                "text": "인천지법 김현숙 판사가 무죄를 선고했다.",
+                "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.",
+                "rationale": "무죄를 선고한 법원과 판사를 확인할 수 있다.",
+                "grade": "필수",
+                "slotId": "authority",
+                "question": "누가 주요 판단이나 조치를 했나?",
+                "status": "있음",
+                "scriptQuote": "인천지법 김현숙 판사는 10일 60대 기사의 무죄 선고를 밝혔습니다.",
+                "reason": "‘인천지법 김현숙 판사는 10일 60대 기사의 무죄 선고를 밝혔습니다.’에서 무죄를 선고한 주체가 인천지법 김현숙 판사임을 전한다."
+              },
+              {
+                "id": "action-1",
+                "text": "화물차 기사는 도박 혐의로 기소됐으나 무죄를 선고받았다.",
+                "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.",
+                "rationale": "기소된 혐의와 재판에서 나온 결과를 함께 확인할 수 있다.",
+                "grade": "필수",
+                "slotId": "action",
+                "question": "어떤 핵심 조치나 혐의가 있었나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "화물차 기사가 재판을 받고 무죄를 선고받았다는 내용은 나오지만 도박 혐의로 기소됐다는 답이 빠졌다."
+              },
+              {
+                "id": "certainty-1",
+                "text": "도박은 기소 혐의였고, 재판부는 참가자들의 관계와 판돈 규모 등을 고려해 해당 행위를 위법성이 없는 일시적 오락으로 판단했다.",
+                "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.\n\nA씨는 지난해 12월 12일 오후 6시께 인천시 중구 한 화물차 기사 대기실에서 지인 3명과 2시간 동안 점당 100원씩 걸고 판돈 6만6천900원의 고스톱을 친 혐의로 기소됐다.\n\n이와 관련해 김 판사는 당시 사무실에 있던 사람들의 관계와 판돈 규모 등을 고려하면 당시 행위가 일시적 오락에 불과해 위법하지 않다고 판단했다.",
+                "rationale": "기소 단계에서 적용된 혐의와 재판부의 위법성 판단을 구분할 수 있다.",
+                "grade": "필수",
+                "slotId": "certainty",
+                "question": "확인된 사실과 혐의·주장은 어떻게 구분되나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "판돈 규모와 참가자 관계를 고려해 위법하지 않은 일시적 오락으로 봤다는 판단은 나오지만 도박이 기소 혐의였다는 구분이 빠졌다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        },
+        {
+          "round": 3,
+          "start": "2026-12-12T05:59:48.914Z",
+          "finishedAt": "2026-12-12T05:59:59.437Z",
+          "row": {
+            "criterion": "핵심 전달",
+            "genre": "사건·수사 기사",
+            "genreId": "incident",
+            "genreReason": "화물차 기사가 도박 혐의로 기소된 경위와 법원의 무죄 판단을 전한다.",
+            "slots": [
+              {
+                "id": "event",
+                "question": "무슨 일이 있었나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "event-1",
+                    "text": "60대 화물차 기사가 인천 중구의 기사 대기실에서 지인 3명과 점당 100원씩, 총판돈 6만6천900원을 걸고 고스톱을 친 혐의를 받았다.",
+                    "sourceQuote": "60대 화물차 기사가 지인들과 1점당 100원씩 걸고 판돈 6만원대 화투를 친 혐의로 재판에 넘겨졌으나 무죄를 선고받았다.\n\n인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.\n\nA씨는 지난해 12월 12일 오후 6시께 인천시 중구 한 화물차 기사 대기실에서 지인 3명과 2시간 동안 점당 100원씩 걸고 판돈 6만6천900원의 고스톱을 친 혐의로 기소됐다.",
+                    "rationale": "기사의 역할과 고스톱을 친 장소, 상대, 판돈으로 사건을 특정할 수 있다."
+                  }
+                ]
+              },
+              {
+                "id": "authority",
+                "question": "누가 주요 판단이나 조치를 했나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "authority-1",
+                    "text": "인천지법 김현숙 판사가 무죄를 선고했다.",
+                    "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.",
+                    "rationale": "무죄를 선고한 법원과 판사를 확인할 수 있다."
+                  }
+                ]
+              },
+              {
+                "id": "action",
+                "question": "어떤 핵심 조치나 혐의가 있었나?",
+                "required": true,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "action-1",
+                    "text": "화물차 기사는 도박 혐의로 기소됐으나 무죄를 선고받았다.",
+                    "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.",
+                    "rationale": "기소된 혐의와 재판에서 나온 결과를 함께 확인할 수 있다."
+                  }
+                ]
+              },
+              {
+                "id": "certainty",
+                "question": "확인된 사실과 혐의·주장은 어떻게 구분되나?",
+                "required": false,
+                "state": "답 있음",
+                "reason": null,
+                "answers": [
+                  {
+                    "id": "certainty-1",
+                    "text": "도박은 기소 혐의였고, 재판부는 참가자들의 관계와 판돈 규모 등을 고려해 해당 행위를 위법성이 없는 일시적 오락으로 판단했다.",
+                    "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.\n\nA씨는 지난해 12월 12일 오후 6시께 인천시 중구 한 화물차 기사 대기실에서 지인 3명과 2시간 동안 점당 100원씩 걸고 판돈 6만6천900원의 고스톱을 친 혐의로 기소됐다.\n\n이와 관련해 김 판사는 당시 사무실에 있던 사람들의 관계와 판돈 규모 등을 고려하면 당시 행위가 일시적 오락에 불과해 위법하지 않다고 판단했다.",
+                    "rationale": "기소 단계에서 적용된 혐의와 재판부의 위법성 판단을 구분할 수 있다."
+                  }
+                ]
+              }
+            ],
+            "status": "미충족",
+            "reason": "빠지거나 달라진 핵심 답 · 60대 화물차 기사가 인천 중구의 기사 대기실에서 지인 3명과 점당 100원씩, 총판돈 6만6천900원을 걸고 고스톱을 친 혐의를 받았다., 화물차 기사는 도박 혐의로 기소됐으나 무죄를 선고받았다., 도박은 기소 혐의였고, 재판부는 참가자들의 관계와 판돈 규모 등을 고려해 해당 행위를 위법성이 없는 일시적 오락으로 판단했다.",
+            "items": [
+              {
+                "id": "event-1",
+                "text": "60대 화물차 기사가 인천 중구의 기사 대기실에서 지인 3명과 점당 100원씩, 총판돈 6만6천900원을 걸고 고스톱을 친 혐의를 받았다.",
+                "sourceQuote": "60대 화물차 기사가 지인들과 1점당 100원씩 걸고 판돈 6만원대 화투를 친 혐의로 재판에 넘겨졌으나 무죄를 선고받았다.\n\n인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.\n\nA씨는 지난해 12월 12일 오후 6시께 인천시 중구 한 화물차 기사 대기실에서 지인 3명과 2시간 동안 점당 100원씩 걸고 판돈 6만6천900원의 고스톱을 친 혐의로 기소됐다.",
+                "rationale": "기사의 역할과 고스톱을 친 장소, 상대, 판돈으로 사건을 특정할 수 있다.",
+                "grade": "필수",
+                "slotId": "event",
+                "question": "무슨 일이 있었나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "인천 중구의 기사 대기실에서 지인 3명과 점당 100원씩 걸고 고스톱을 친 혐의였다는 구체적인 내용이 빠졌다."
+              },
+              {
+                "id": "authority-1",
+                "text": "인천지법 김현숙 판사가 무죄를 선고했다.",
+                "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.",
+                "rationale": "무죄를 선고한 법원과 판사를 확인할 수 있다.",
+                "grade": "필수",
+                "slotId": "authority",
+                "question": "누가 주요 판단이나 조치를 했나?",
+                "status": "있음",
+                "scriptQuote": "인천지법 김현숙 판사는 10일 60대 기사의 무죄 선고를 밝혔습니다.",
+                "reason": "‘인천지법 김현숙 판사는 10일 60대 기사의 무죄 선고를 밝혔습니다.’에서 무죄를 선고한 주체가 인천지법 김현숙 판사로 드러난다."
+              },
+              {
+                "id": "action-1",
+                "text": "화물차 기사는 도박 혐의로 기소됐으나 무죄를 선고받았다.",
+                "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.",
+                "rationale": "기소된 혐의와 재판에서 나온 결과를 함께 확인할 수 있다.",
+                "grade": "필수",
+                "slotId": "action",
+                "question": "어떤 핵심 조치나 혐의가 있었나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "화물차 기사가 무죄를 선고받았다는 내용은 있지만 도박 혐의로 기소됐다는 내용이 빠졌다."
+              },
+              {
+                "id": "certainty-1",
+                "text": "도박은 기소 혐의였고, 재판부는 참가자들의 관계와 판돈 규모 등을 고려해 해당 행위를 위법성이 없는 일시적 오락으로 판단했다.",
+                "sourceQuote": "인천지법 형사12단독 김현숙 판사는 도박 혐의로 기소된 A(67)씨에게 무죄를 선고했다고 10일 밝혔다.\n\nA씨는 지난해 12월 12일 오후 6시께 인천시 중구 한 화물차 기사 대기실에서 지인 3명과 2시간 동안 점당 100원씩 걸고 판돈 6만6천900원의 고스톱을 친 혐의로 기소됐다.\n\n이와 관련해 김 판사는 당시 사무실에 있던 사람들의 관계와 판돈 규모 등을 고려하면 당시 행위가 일시적 오락에 불과해 위법하지 않다고 판단했다.",
+                "rationale": "기소 단계에서 적용된 혐의와 재판부의 위법성 판단을 구분할 수 있다.",
+                "grade": "필수",
+                "slotId": "certainty",
+                "question": "확인된 사실과 혐의·주장은 어떻게 구분되나?",
+                "status": "없음",
+                "scriptQuote": null,
+                "reason": "판돈 규모와 동료 관계를 고려해 위법하지 않은 일시적 오락으로 봤다는 판단은 있지만 도박이 기소 혐의였다는 점이 빠졌다."
+              }
+            ],
+            "unsupportedClaims": []
+          }
+        }
+      ]
+    }
+  ],
+  "finishedAt": "2026-12-12T06:04:20.120Z"
+}

@@ -1,0 +1,161 @@
+{
+  "id": "museum-main-only",
+  "configVersion": "8",
+  "evaluateSha256": "6b956f1057cfd2782d830eda33502b8d437125028d0da1e4b752fa4c0d89202d",
+  "sourcePath": "cases/gate-context/fixtures.json",
+  "startedAt": "2026-12-13T14:18:58.641Z",
+  "finishedAt": "2026-12-13T14:19:18.745Z",
+  "elapsedSeconds": 20.1035,
+  "input": {
+    "source": "시립미술관은 옥상 정원 재개방을 다음 달로 연기했다. 안전 난간 보수가 끝나지 않았기 때문이다. 실내 전시실은 평소처럼 문을 연다.",
+    "script": "시립미술관 옥상 정원은 난간 보수가 늦어져 다음 달에 다시 엽니다.",
+    "scenes": [
+      "시립미술관 옥상 정원은 난간 보수가 늦어져 다음 달에 다시 엽니다."
+    ]
+  },
+  "response": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "미충족",
+        "reason": "원문의 ‘안전 난간 보수가 끝나지 않았기 때문이다.’는 재개방을 결정할 때 난간 보수가 끝나지 않았다는 뜻이지만, 대본의 ‘난간 보수가 늦어져’는 보수 작업 자체가 예정보다 늦어졌다고 전합니다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "옥상 정원 재개방 일정과 실내 전시실 운영 여부를 방문객에게 안내한다.",
+        "status": "충족",
+        "reason": "‘시립미술관 옥상 정원은 난간 보수가 늦어져 다음 달에 다시 엽니다.’는 시립미술관 옥상 정원의 재개방이 다음 달로 미뤄졌다는 뜻을 전달합니다.",
+        "primary": {
+          "id": "core-1",
+          "category": "핵심",
+          "text": "시립미술관 옥상 정원 재개방이 다음 달로 연기됨",
+          "sourceQuote": "시립미술관은 옥상 정원 재개방을 다음 달로 연기했다.",
+          "rationale": "첫 문장이 방문객에게 알리는 주된 일정 변경을 담고 있다.",
+          "grade": "필수",
+          "slotId": "core",
+          "question": "원문의 중심 내용은 무엇인가?",
+          "status": "있음",
+          "scriptQuote": "시립미술관 옥상 정원은 난간 보수가 늦어져 다음 달에 다시 엽니다.",
+          "reason": "‘시립미술관 옥상 정원은 난간 보수가 늦어져 다음 달에 다시 엽니다.’는 시립미술관 옥상 정원의 재개방이 다음 달로 미뤄졌다는 뜻을 전달합니다."
+        },
+        "editorChecklist": [
+          {
+            "id": "condition-1",
+            "slotId": "condition",
+            "category": "조건",
+            "text": "실내 전시실은 정상 운영",
+            "sourceQuote": "실내 전시실은 평소처럼 문을 연다.",
+            "scriptQuote": null,
+            "rationale": "이 정보가 빠지면 미술관 방문 자체를 미뤄야 한다고 오해할 수 있다."
+          }
+        ],
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "시립미술관 옥상 정원 재개방이 다음 달로 연기됨",
+                "sourceQuote": "시립미술관은 옥상 정원 재개방을 다음 달로 연기했다.",
+                "rationale": "첫 문장이 방문객에게 알리는 주된 일정 변경을 담고 있다."
+              }
+            ]
+          }
+        ],
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "시립미술관 옥상 정원 재개방이 다음 달로 연기됨",
+            "sourceQuote": "시립미술관은 옥상 정원 재개방을 다음 달로 연기했다.",
+            "rationale": "첫 문장이 방문객에게 알리는 주된 일정 변경을 담고 있다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "시립미술관 옥상 정원은 난간 보수가 늦어져 다음 달에 다시 엽니다.",
+            "reason": "‘시립미술관 옥상 정원은 난간 보수가 늦어져 다음 달에 다시 엽니다.’는 시립미술관 옥상 정원의 재개방이 다음 달로 미뤄졌다는 뜻을 전달합니다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘시립미술관 옥상 정원은 난간 보수가 늦어져 다음 달에 다시 엽니다.’에서 다시 여는 곳이 시립미술관 옥상 정원이며, 난간 보수가 늦어져 다음 달에 재개장한다는 점을 한 번 듣고 파악할 수 있습니다."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 5.2,
+      "relation": "짧음",
+      "differenceSeconds": 24.8,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "원문 충실도"
+      ],
+      "warnings": [
+        "분량 24.8초 짧음"
+      ]
+    }
+  },
+  "httpStatus": 200,
+  "browser": {
+    "resultVisible": true,
+    "progressHidden": true,
+    "title": "!불통과: 원문 충실도",
+    "warnings": "분량이 목표보다 24.8초 짧아요.",
+    "rows": [
+      {
+        "name": "criterion-원문-충실도",
+        "open": true,
+        "badge": "미충족"
+      },
+      {
+        "name": "criterion-핵심-전달",
+        "open": false,
+        "badge": "충족"
+      },
+      {
+        "name": "criterion-대본의-명료성",
+        "open": false,
+        "badge": "충족"
+      },
+      {
+        "name": "criterion-첫-장면-훅",
+        "open": true,
+        "badge": "판정 불가"
+      },
+      {
+        "name": "criterion-장면-반복",
+        "open": true,
+        "badge": "판정 불가"
+      }
+    ],
+    "editor": true,
+    "primaryEvidence": true,
+    "progressAtStart": true
+  }
+}

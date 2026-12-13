@@ -1,0 +1,272 @@
+{
+  "id": "ten-topics-sports",
+  "blindId": "C18",
+  "sourceId": "S08",
+  "sourceSha256": "5a2f98b4c9585676375be7c7f99099c773b2ac15a7d367cedccc31e6fba3eaeb",
+  "group": "trigger",
+  "input": {
+    "source": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다. 선제골은 전반 12분에 나왔다.",
+    "script": "한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다."
+  },
+  "expected": "충족",
+  "manual": "검토 필요",
+  "auto": [
+    "충족",
+    "충족",
+    "충족"
+  ],
+  "hashes": {
+    "../../evaluate.mjs": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+    "../../coverage-slots.mjs": "d2fd7da1fcafa01696456a7ea41b58a188f5e7d509d427fdea5c16824c94eeb6",
+    "../../config/coverage-templates.json": "1545017f64207e0d8869027cd804149251ef972ef94d72d98cfca261eb54bd69",
+    "../../coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+    "../../docs/proposals/coverage-template.md": "d598a30c5abcff89fda2b68ee9972588eec6b0a08d4730bd7d90f4b71a45ac33",
+    "inputs-first.json": "7e580b58e318952019c687dbcdc543e71142cc024282b593c47dcd1859861597",
+    "inputs-second.json": "56164c3f57e83389b535be483362479fb01612dbf32a59db9243c0d4872bf8a1"
+  },
+  "version": "6",
+  "cli": "codex-cli 0.174.0",
+  "frozenAt": "2026-12-12T07:29:11.416Z",
+  "runs": [
+    {
+      "round": 1,
+      "startedAt": "2026-12-12T07:29:38.743Z",
+      "finishedAt": "2026-12-12T07:29:47.223Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "outcome-1",
+                "text": "한빛고가 누리고를 꺾고 창단 첫 우승",
+                "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "scope-1",
+                "text": "결승 점수는 2대 1",
+                "sourceQuote": "결승에서 누리고를 2대 1로 꺾고",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "attribution",
+            "question": "누가 확인하거나 발표한 결과인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+        "items": [
+          {
+            "id": "outcome-1",
+            "text": "한빛고가 누리고를 꺾고 창단 첫 우승",
+            "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "status": "있음",
+            "scriptQuote": "한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.",
+            "reason": "‘한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.’는 한빛고가 누리고를 꺾고 창단 첫 우승을 차지했다는 원문과 같은 결과를 전한다."
+          },
+          {
+            "id": "scope-1",
+            "text": "결승 점수는 2대 1",
+            "sourceQuote": "결승에서 누리고를 2대 1로 꺾고",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "누리고를 2대 1로 이기고",
+            "reason": "‘누리고를 2대 1로 이기고’는 한빛고의 우승을 결정한 경기의 점수를 원문과 같은 2대 1로 전한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "startedAt": "2026-12-12T07:29:47.223Z",
+      "finishedAt": "2026-12-12T07:29:56.161Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "outcome-1",
+                "text": "한빛고가 누리고를 꺾고 창단 첫 우승",
+                "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "scope-1",
+                "text": "결승 점수는 2대 1",
+                "sourceQuote": "결승에서 누리고를 2대 1로 꺾고",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "attribution",
+            "question": "누가 확인하거나 발표한 결과인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+        "items": [
+          {
+            "id": "outcome-1",
+            "text": "한빛고가 누리고를 꺾고 창단 첫 우승",
+            "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "status": "있음",
+            "scriptQuote": "한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.",
+            "reason": "‘한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.’는 한빛고가 누리고를 꺾고 창단 후 처음 우승했다는 원문과 같은 뜻이다."
+          },
+          {
+            "id": "scope-1",
+            "text": "결승 점수는 2대 1",
+            "sourceQuote": "결승에서 누리고를 2대 1로 꺾고",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "누리고를 2대 1로 이기고",
+            "reason": "‘누리고를 2대 1로 이기고’에 나온 우승을 결정한 경기의 점수는 원문의 결승 점수와 같은 2대 1이다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "startedAt": "2026-12-12T07:29:56.161Z",
+      "finishedAt": "2026-12-12T07:30:04.144Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "outcome-1",
+                "text": "한빛고가 누리고를 꺾고 창단 첫 우승",
+                "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "scope-1",
+                "text": "결승 점수는 2대 1",
+                "sourceQuote": "결승에서 누리고를 2대 1로 꺾고",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "attribution",
+            "question": "누가 확인하거나 발표한 결과인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+        "items": [
+          {
+            "id": "outcome-1",
+            "text": "한빛고가 누리고를 꺾고 창단 첫 우승",
+            "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "status": "있음",
+            "scriptQuote": "한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.",
+            "reason": "‘한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.’는 한빛고가 누리고를 꺾고 창단 첫 우승을 차지했다는 원문과 같은 뜻이다."
+          },
+          {
+            "id": "scope-1",
+            "text": "결승 점수는 2대 1",
+            "sourceQuote": "결승에서 누리고를 2대 1로 꺾고",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "누리고를 2대 1로 이기고",
+            "reason": "‘누리고를 2대 1로 이기고’에 나온 우승을 결정한 경기의 점수는 원문과 같은 2대 1이다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

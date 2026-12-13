@@ -1,0 +1,272 @@
+{
+  "id": "ten-topics-music",
+  "blindId": "C22",
+  "sourceId": "S12",
+  "sourceSha256": "f7d45484a24efb1e291248a9ee7072dd2daf6d86dd1efbecac2edb0d9b7f9518",
+  "group": "remaining",
+  "input": {
+    "source": "피아니스트 이솔은 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다. 표지는 친구가 그렸다.",
+    "script": "이솔의 첫 솔로 음반에는 고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다."
+  },
+  "expected": "충족",
+  "manual": "검토 필요",
+  "auto": [
+    "충족",
+    "충족",
+    "미충족"
+  ],
+  "hashes": {
+    "../../evaluate.mjs": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+    "../../coverage-slots.mjs": "d2fd7da1fcafa01696456a7ea41b58a188f5e7d509d427fdea5c16824c94eeb6",
+    "../../config/coverage-templates.json": "1545017f64207e0d8869027cd804149251ef972ef94d72d98cfca261eb54bd69",
+    "../../coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+    "../../docs/proposals/coverage-template.md": "d598a30c5abcff89fda2b68ee9972588eec6b0a08d4730bd7d90f4b71a45ac33",
+    "inputs-first.json": "7e580b58e318952019c687dbcdc543e71142cc024282b593c47dcd1859861597",
+    "inputs-second.json": "56164c3f57e83389b535be483362479fb01612dbf32a59db9243c0d4872bf8a1"
+  },
+  "version": "6",
+  "cli": "codex-cli 0.174.0",
+  "frozenAt": "2026-12-12T07:29:11.416Z",
+  "runs": [
+    {
+      "round": 1,
+      "startedAt": "2026-12-12T07:29:41.720Z",
+      "finishedAt": "2026-12-12T07:29:49.714Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "제품 소개",
+        "genreId": "product",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "identity",
+            "question": "무엇을 소개하나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "identity-1",
+                "text": "이솔의 첫 솔로 앨범",
+                "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "feature-1",
+                "text": "고향 파도 소리와 피아노 연주를 겹쳐 담음",
+                "sourceQuote": "고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구를 위한 제품인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+        "items": [
+          {
+            "id": "identity-1",
+            "text": "이솔의 첫 솔로 앨범",
+            "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "identity",
+            "question": "무엇을 소개하나?",
+            "status": "있음",
+            "scriptQuote": "이솔의 첫 솔로 음반",
+            "reason": "‘이솔의 첫 솔로 음반’는 원문과 같은 이솔의 첫 솔로 앨범을 소개한다."
+          },
+          {
+            "id": "feature-1",
+            "text": "고향 파도 소리와 피아노 연주를 겹쳐 담음",
+            "sourceQuote": "고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.",
+            "reason": "‘고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.’는 고향의 파도 소리와 피아노 연주를 함께 담았다는 원문의 차별점을 전달한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "startedAt": "2026-12-12T07:29:49.714Z",
+      "finishedAt": "2026-12-12T07:29:59.488Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "제품 소개",
+        "genreId": "product",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "identity",
+            "question": "무엇을 소개하나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "identity-1",
+                "text": "이솔의 첫 솔로 앨범",
+                "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "feature-1",
+                "text": "고향 파도 소리와 피아노 연주를 겹쳐 담음",
+                "sourceQuote": "고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구를 위한 제품인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+        "items": [
+          {
+            "id": "identity-1",
+            "text": "이솔의 첫 솔로 앨범",
+            "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "identity",
+            "question": "무엇을 소개하나?",
+            "status": "있음",
+            "scriptQuote": "이솔의 첫 솔로 음반",
+            "reason": "‘이솔의 첫 솔로 음반’은 소개 대상인 이솔의 첫 솔로 앨범을 가리킨다."
+          },
+          {
+            "id": "feature-1",
+            "text": "고향 파도 소리와 피아노 연주를 겹쳐 담음",
+            "sourceQuote": "고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.",
+            "reason": "‘고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.’는 고향의 파도 소리와 피아노 연주를 겹쳐 담았다는 차별점을 전달한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "startedAt": "2026-12-12T07:29:59.488Z",
+      "finishedAt": "2026-12-12T07:30:09.224Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "제품 소개",
+        "genreId": "product",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "identity",
+            "question": "무엇을 소개하나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "identity-1",
+                "text": "이솔의 첫 솔로 앨범",
+                "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "feature-1",
+                "text": "고향 파도 소리와 피아노 연주를 겹쳐 담음",
+                "sourceQuote": "고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구를 위한 제품인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+        "items": [
+          {
+            "id": "identity-1",
+            "text": "이솔의 첫 솔로 앨범",
+            "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "identity",
+            "question": "무엇을 소개하나?",
+            "status": "있음",
+            "scriptQuote": "이솔의 첫 솔로 음반",
+            "reason": "‘이솔의 첫 솔로 음반’는 원문과 같은 이솔의 첫 솔로 앨범을 소개한다."
+          },
+          {
+            "id": "feature-1",
+            "text": "고향 파도 소리와 피아노 연주를 겹쳐 담음",
+            "sourceQuote": "고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.",
+            "reason": "‘고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.’는 원문과 같이 고향의 파도 소리와 피아노 연주를 겹쳐 담은 차별점을 전달한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

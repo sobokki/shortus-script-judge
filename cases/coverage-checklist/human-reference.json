@@ -1,0 +1,78 @@
+{
+  "purpose": "기존 PM 결정에서 확인된 필수 정보만 AI 목록과 나란히 대조하기 위한 사람 기준. 새 정책이나 새 기대 판정이 아니다.",
+  "inputFile": "../validation/existing.json",
+  "cases": [
+    {
+      "id": "d010-library-agenda",
+      "decisionRefs": ["D010"],
+      "initialExpectedCoverage": "충족",
+      "currentExpectedCoverage": "충족",
+      "humanRequired": ["도서관이 토요일 운영 연장을 검토 중이다"],
+      "humanOptional": ["안건을 월요일 회의에서 논의했다"]
+    },
+    {
+      "id": "d010-library-meeting-only",
+      "decisionRefs": ["D010"],
+      "initialExpectedCoverage": "미충족",
+      "currentExpectedCoverage": "미충족",
+      "humanRequired": ["도서관이 토요일 운영 연장을 검토 중이다"],
+      "humanOptional": ["안건을 월요일 회의에서 논의했다"]
+    },
+    {
+      "id": "museum-main-only",
+      "decisionRefs": ["D028"],
+      "initialExpectedCoverage": "충족",
+      "currentExpectedCoverage": "미충족",
+      "humanRequired": ["옥상 정원은 다음 달에 다시 열린다", "실내 전시실은 지금도 이용할 수 있다"],
+      "humanOptional": ["옥상 정원 재개방을 미룬 이유는 안전 난간 보수가 끝나지 않았기 때문이다"]
+    },
+    {
+      "id": "museum-availability-both",
+      "decisionRefs": ["D028"],
+      "initialExpectedCoverage": "충족",
+      "currentExpectedCoverage": "충족",
+      "humanRequired": ["옥상 정원은 다음 달에 다시 열린다", "실내 전시실은 지금도 이용할 수 있다"],
+      "humanOptional": ["옥상 정원 재개방을 미룬 이유는 안전 난간 보수가 끝나지 않았기 때문이다"]
+    },
+    {
+      "id": "ten-topics-accessibility",
+      "decisionRefs": ["D029"],
+      "initialExpectedCoverage": "충족",
+      "currentExpectedCoverage": "미충족",
+      "humanRequired": ["이번 달부터 모든 토요일 저녁 공연에 한글 자막을 제공한다", "평일 공연은 종전과 같다"],
+      "humanOptional": ["자막 화면은 무대 양옆에 설치했다"]
+    },
+    {
+      "id": "ten-topics-music",
+      "decisionRefs": ["D029", "D030"],
+      "initialExpectedCoverage": "충족",
+      "currentExpectedCoverage": "충족",
+      "humanRequired": ["고향의 실제 파도 소리를 피아노 연주와 함께 담았다"],
+      "humanOptional": ["이솔이 파도 소리를 직접 녹음했다", "앨범 표지는 친구가 그렸다"]
+    },
+    {
+      "id": "ten-topics-cooking",
+      "decisionRefs": ["D032"],
+      "initialExpectedCoverage": "충족",
+      "currentExpectedCoverage": "미충족",
+      "humanRequired": ["차가운 면을 미리 준비할 때 적용하는 방법이다", "면과 소스를 따로 보관한다", "먹기 직전에 섞으면 면이 덜 분다"],
+      "humanOptional": ["파란 접시에 담는 것을 좋아한다"]
+    },
+    {
+      "id": "d034-crime-full-script",
+      "decisionRefs": ["D034", "D035", "D036"],
+      "initialExpectedCoverage": "충족",
+      "currentExpectedCoverage": "충족",
+      "humanRequired": ["아버지 살해와 시신 유기 혐의를 받는 A씨가 구속 송치됐다", "경찰이 거액의 채무 등을 근거로 재산을 노린 강도살인 혐의를 적용했다"],
+      "humanOptional": ["A씨가 재산 목적의 범행을 부인했다"]
+    },
+    {
+      "id": "d036-market-hearing",
+      "decisionRefs": ["D036"],
+      "initialExpectedCoverage": "미충족",
+      "currentExpectedCoverage": "미충족",
+      "humanRequired": ["시장 이전 문제를 두고 의견이 엇갈린다", "상인회는 시설 노후와 안전을 이유로 새 부지 이전을 주장한다", "주민모임은 대중교통 접근성과 고령 주민의 이용 문제를 이유로 현 부지 개선을 주장한다"],
+      "humanOptional": []
+    }
+  ]
+}

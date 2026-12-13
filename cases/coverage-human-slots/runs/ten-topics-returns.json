@@ -1,0 +1,353 @@
+{
+  "id": "ten-topics-returns",
+  "blindId": "C21",
+  "sourceId": "S11",
+  "sourceSha256": "ad71094910ecc12c51cc936abe4fc254af41001e152dec49b2926972ba4ddffe",
+  "group": "remaining",
+  "input": {
+    "source": "별마켓은 다음 달부터 방문 반품 대신 편의점 반품을 받는다. 반품하려면 앱에서 먼저 코드를 발급받아야 하며 코드 없이는 접수할 수 없다.",
+    "script": "별마켓에서 다음 달부터 방문 반품 대신 편의점 반품을 받습니다."
+  },
+  "expected": "미충족",
+  "manual": "미충족",
+  "auto": [
+    "미충족",
+    "미충족",
+    "미충족"
+  ],
+  "hashes": {
+    "../../evaluate.mjs": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+    "../../coverage-slots.mjs": "d2fd7da1fcafa01696456a7ea41b58a188f5e7d509d427fdea5c16824c94eeb6",
+    "../../config/coverage-templates.json": "1545017f64207e0d8869027cd804149251ef972ef94d72d98cfca261eb54bd69",
+    "../../coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+    "../../docs/proposals/coverage-template.md": "d598a30c5abcff89fda2b68ee9972588eec6b0a08d4730bd7d90f4b71a45ac33",
+    "inputs-first.json": "7e580b58e318952019c687dbcdc543e71142cc024282b593c47dcd1859861597",
+    "inputs-second.json": "56164c3f57e83389b535be483362479fb01612dbf32a59db9243c0d4872bf8a1"
+  },
+  "version": "6",
+  "cli": "codex-cli 0.174.0",
+  "frozenAt": "2026-12-12T07:29:11.416Z",
+  "runs": [
+    {
+      "round": 1,
+      "startedAt": "2026-12-12T07:29:40.205Z",
+      "finishedAt": "2026-12-12T07:29:48.995Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "방문 반품에서 편의점 반품으로 변경",
+                "sourceQuote": "방문 반품 대신 편의점 반품을 받는다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "별마켓 반품 이용자",
+                "sourceQuote": "별마켓은 다음 달부터 방문 반품 대신 편의점 반품을 받는다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "다음 달부터 앱 코드를 먼저 발급해야 접수 가능",
+                "sourceQuote": "다음 달부터 방문 반품 대신 편의점 반품을 받는다. 반품하려면 앱에서 먼저 코드를 발급받아야 하며 코드 없이는 접수할 수 없다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 다음 달부터 앱 코드를 먼저 발급해야 접수 가능",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "방문 반품에서 편의점 반품으로 변경",
+            "sourceQuote": "방문 반품 대신 편의점 반품을 받는다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "방문 반품 대신 편의점 반품을 받습니다.",
+            "reason": "‘방문 반품 대신 편의점 반품을 받습니다.’는 방문 반품이 편의점 반품으로 바뀐다는 원문과 같은 뜻이다."
+          },
+          {
+            "id": "audience-1",
+            "text": "별마켓 반품 이용자",
+            "sourceQuote": "별마켓은 다음 달부터 방문 반품 대신 편의점 반품을 받는다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "있음",
+            "scriptQuote": "별마켓에서 다음 달부터 방문 반품 대신 편의점 반품을 받습니다.",
+            "reason": "‘별마켓에서 다음 달부터 방문 반품 대신 편의점 반품을 받습니다.’는 변경이 별마켓 반품 서비스에 적용됨을 나타낸다."
+          },
+          {
+            "id": "terms-1",
+            "text": "다음 달부터 앱 코드를 먼저 발급해야 접수 가능",
+            "sourceQuote": "다음 달부터 방문 반품 대신 편의점 반품을 받는다. 반품하려면 앱에서 먼저 코드를 발급받아야 하며 코드 없이는 접수할 수 없다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "다음 달부터라는 시행 시점은 있지만 반품을 접수하려면 앱에서 코드를 먼저 발급받아야 한다는 조건이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "startedAt": "2026-12-12T07:29:48.995Z",
+      "finishedAt": "2026-12-12T07:29:57.833Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "방문 반품에서 편의점 반품으로 변경",
+                "sourceQuote": "방문 반품 대신 편의점 반품을 받는다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "별마켓 반품 이용자",
+                "sourceQuote": "별마켓은 다음 달부터 방문 반품 대신 편의점 반품을 받는다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "다음 달부터 앱 코드를 먼저 발급해야 접수 가능",
+                "sourceQuote": "다음 달부터 방문 반품 대신 편의점 반품을 받는다. 반품하려면 앱에서 먼저 코드를 발급받아야 하며 코드 없이는 접수할 수 없다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 다음 달부터 앱 코드를 먼저 발급해야 접수 가능",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "방문 반품에서 편의점 반품으로 변경",
+            "sourceQuote": "방문 반품 대신 편의점 반품을 받는다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "방문 반품 대신 편의점 반품을 받습니다.",
+            "reason": "‘방문 반품 대신 편의점 반품을 받습니다.’는 방문 반품에서 편의점 반품으로 바뀐다는 원문과 같은 뜻이다."
+          },
+          {
+            "id": "audience-1",
+            "text": "별마켓 반품 이용자",
+            "sourceQuote": "별마켓은 다음 달부터 방문 반품 대신 편의점 반품을 받는다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "있음",
+            "scriptQuote": "별마켓에서 다음 달부터 방문 반품 대신 편의점 반품을 받습니다.",
+            "reason": "‘별마켓에서 다음 달부터 방문 반품 대신 편의점 반품을 받습니다.’는 변경이 별마켓 반품 이용자에게 적용된다는 원문과 같은 뜻이다."
+          },
+          {
+            "id": "terms-1",
+            "text": "다음 달부터 앱 코드를 먼저 발급해야 접수 가능",
+            "sourceQuote": "다음 달부터 방문 반품 대신 편의점 반품을 받는다. 반품하려면 앱에서 먼저 코드를 발급받아야 하며 코드 없이는 접수할 수 없다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "다음 달부터 시행된다는 시점은 나오지만, 앱에서 코드를 먼저 발급받아야 반품을 접수할 수 있다는 조건이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "startedAt": "2026-12-12T07:29:57.833Z",
+      "finishedAt": "2026-12-12T07:30:07.134Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "방문 반품에서 편의점 반품으로 변경",
+                "sourceQuote": "방문 반품 대신 편의점 반품을 받는다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "별마켓 반품 이용자",
+                "sourceQuote": "별마켓은 다음 달부터 방문 반품 대신 편의점 반품을 받는다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "다음 달부터 앱 코드를 먼저 발급해야 접수 가능",
+                "sourceQuote": "다음 달부터 방문 반품 대신 편의점 반품을 받는다. 반품하려면 앱에서 먼저 코드를 발급받아야 하며 코드 없이는 접수할 수 없다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 다음 달부터 앱 코드를 먼저 발급해야 접수 가능",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "방문 반품에서 편의점 반품으로 변경",
+            "sourceQuote": "방문 반품 대신 편의점 반품을 받는다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "방문 반품 대신 편의점 반품을 받습니다.",
+            "reason": "‘방문 반품 대신 편의점 반품을 받습니다.’는 원문과 같이 방문 반품이 편의점 반품으로 바뀐다고 설명한다."
+          },
+          {
+            "id": "audience-1",
+            "text": "별마켓 반품 이용자",
+            "sourceQuote": "별마켓은 다음 달부터 방문 반품 대신 편의점 반품을 받는다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "있음",
+            "scriptQuote": "별마켓에서 다음 달부터 방문 반품 대신 편의점 반품을 받습니다.",
+            "reason": "‘별마켓에서 다음 달부터 방문 반품 대신 편의점 반품을 받습니다.’는 원문과 같이 변경이 별마켓 반품 서비스에 적용된다고 설명한다."
+          },
+          {
+            "id": "terms-1",
+            "text": "다음 달부터 앱 코드를 먼저 발급해야 접수 가능",
+            "sourceQuote": "다음 달부터 방문 반품 대신 편의점 반품을 받는다. 반품하려면 앱에서 먼저 코드를 발급받아야 하며 코드 없이는 접수할 수 없다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "시작 시점은 나오지만 반품을 접수하려면 앱에서 코드를 먼저 발급받아야 한다는 필수 조건이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

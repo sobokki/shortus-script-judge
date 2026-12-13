@@ -1,0 +1,262 @@
+{
+  "id": "ten-topics-music",
+  "group": "remaining",
+  "source": "피아니스트 이솔은 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다. 표지는 친구가 그렸다.",
+  "script": "이솔의 첫 솔로 음반에는 고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.",
+  "expected": "충족",
+  "before": [
+    "미충족",
+    "미충족",
+    "미충족"
+  ],
+  "version": "6",
+  "hashes": {
+    "evaluate.mjs": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+    "coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+    "coverage-slots.mjs": "d2fd7da1fcafa01696456a7ea41b58a188f5e7d509d427fdea5c16824c94eeb6",
+    "config/coverage-templates.json": "1545017f64207e0d8869027cd804149251ef972ef94d72d98cfca261eb54bd69"
+  },
+  "cli": "codex-cli 0.174.0",
+  "runs": [
+    {
+      "round": 1,
+      "start": "2026-12-12T07:16:39.978Z",
+      "finishedAt": "2026-12-12T07:16:59.376Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "제품 소개",
+        "genreId": "product",
+        "genreReason": "이솔의 첫 솔로 앨범과 그 앨범의 독특한 소리 구성을 소개한다.",
+        "slots": [
+          {
+            "id": "identity",
+            "question": "무엇을 소개하나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "identity-1",
+                "text": "피아니스트 이솔의 첫 솔로 앨범",
+                "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에",
+                "rationale": "연주자와 첫 솔로 앨범이라는 정보로 소개 대상을 특정할 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "feature-1",
+                "text": "이솔이 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담은 구성",
+                "sourceQuote": "고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+                "rationale": "직접 녹음한 파도 소리와 피아노 연주의 조합이 앨범의 핵심 차별점이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구를 위한 제품인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "앨범 선택이나 감상에 영향을 주는 청취 대상 또는 사용 환경이 제시되지 않았다.",
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+        "items": [
+          {
+            "id": "identity-1",
+            "text": "피아니스트 이솔의 첫 솔로 앨범",
+            "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에",
+            "rationale": "연주자와 첫 솔로 앨범이라는 정보로 소개 대상을 특정할 수 있다.",
+            "grade": "필수",
+            "slotId": "identity",
+            "question": "무엇을 소개하나?",
+            "status": "있음",
+            "scriptQuote": "이솔의 첫 솔로 음반",
+            "reason": "‘이솔의 첫 솔로 음반’는 소개 대상이 이솔의 첫 솔로 앨범이라는 원문과 같은 뜻이다."
+          },
+          {
+            "id": "feature-1",
+            "text": "이솔이 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담은 구성",
+            "sourceQuote": "고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+            "rationale": "직접 녹음한 파도 소리와 피아노 연주의 조합이 앨범의 핵심 차별점이다.",
+            "grade": "필수",
+            "slotId": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.",
+            "reason": "‘고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.’는 고향의 실제 파도 소리를 피아노 연주와 겹쳐 담았다는 핵심 구성을 전달하며, 녹음 주체는 질문이 직접 묻는 세부가 아니다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "start": "2026-12-12T07:16:59.377Z",
+      "finishedAt": "2026-12-12T07:17:06.914Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "제품 소개",
+        "genreId": "product",
+        "genreReason": "이솔의 첫 솔로 앨범과 그 앨범의 독특한 소리 구성을 소개한다.",
+        "slots": [
+          {
+            "id": "identity",
+            "question": "무엇을 소개하나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "identity-1",
+                "text": "피아니스트 이솔의 첫 솔로 앨범",
+                "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에",
+                "rationale": "연주자와 첫 솔로 앨범이라는 정보로 소개 대상을 특정할 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "feature-1",
+                "text": "이솔이 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담은 구성",
+                "sourceQuote": "고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+                "rationale": "직접 녹음한 파도 소리와 피아노 연주의 조합이 앨범의 핵심 차별점이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구를 위한 제품인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "앨범 선택이나 감상에 영향을 주는 청취 대상 또는 사용 환경이 제시되지 않았다.",
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+        "items": [
+          {
+            "id": "identity-1",
+            "text": "피아니스트 이솔의 첫 솔로 앨범",
+            "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에",
+            "rationale": "연주자와 첫 솔로 앨범이라는 정보로 소개 대상을 특정할 수 있다.",
+            "grade": "필수",
+            "slotId": "identity",
+            "question": "무엇을 소개하나?",
+            "status": "있음",
+            "scriptQuote": "이솔의 첫 솔로 음반",
+            "reason": "‘이솔의 첫 솔로 음반’는 소개 대상이 이솔의 첫 솔로 앨범이라는 원문과 같은 뜻이다."
+          },
+          {
+            "id": "feature-1",
+            "text": "이솔이 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담은 구성",
+            "sourceQuote": "고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+            "rationale": "직접 녹음한 파도 소리와 피아노 연주의 조합이 앨범의 핵심 차별점이다.",
+            "grade": "필수",
+            "slotId": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.",
+            "reason": "‘고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.’는 고향 바다의 파도 소리를 피아노 연주와 겹쳐 담았다는 핵심 차별점을 전달한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "start": "2026-12-12T07:17:06.915Z",
+      "finishedAt": "2026-12-12T07:17:14.828Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "제품 소개",
+        "genreId": "product",
+        "genreReason": "이솔의 첫 솔로 앨범과 그 앨범의 독특한 소리 구성을 소개한다.",
+        "slots": [
+          {
+            "id": "identity",
+            "question": "무엇을 소개하나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "identity-1",
+                "text": "피아니스트 이솔의 첫 솔로 앨범",
+                "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에",
+                "rationale": "연주자와 첫 솔로 앨범이라는 정보로 소개 대상을 특정할 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "feature-1",
+                "text": "이솔이 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담은 구성",
+                "sourceQuote": "고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+                "rationale": "직접 녹음한 파도 소리와 피아노 연주의 조합이 앨범의 핵심 차별점이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구를 위한 제품인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "앨범 선택이나 감상에 영향을 주는 청취 대상 또는 사용 환경이 제시되지 않았다.",
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 이솔이 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담은 구성",
+        "items": [
+          {
+            "id": "identity-1",
+            "text": "피아니스트 이솔의 첫 솔로 앨범",
+            "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에",
+            "rationale": "연주자와 첫 솔로 앨범이라는 정보로 소개 대상을 특정할 수 있다.",
+            "grade": "필수",
+            "slotId": "identity",
+            "question": "무엇을 소개하나?",
+            "status": "있음",
+            "scriptQuote": "이솔의 첫 솔로 음반",
+            "reason": "‘이솔의 첫 솔로 음반’는 원문과 같은 이솔의 첫 솔로 앨범을 소개한다."
+          },
+          {
+            "id": "feature-1",
+            "text": "이솔이 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담은 구성",
+            "sourceQuote": "고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+            "rationale": "직접 녹음한 파도 소리와 피아노 연주의 조합이 앨범의 핵심 차별점이다.",
+            "grade": "필수",
+            "slotId": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.",
+            "reason": "‘고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.’는 고향 파도 소리와 피아노를 함께 담은 구성을 전하지만, 차별점인 이솔의 직접 녹음은 드러내지 않는다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

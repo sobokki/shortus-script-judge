@@ -1,0 +1,395 @@
+{
+  "id": "ten-topics-app-update",
+  "group": "remaining",
+  "reference": "../coverage-slots/results.json",
+  "expected": "미충족",
+  "expectationBasis": "PM 결정",
+  "sourceSha256": "cdd00fb33b844f0726a185cd4b86e306f7d9ac5d1ac12ef8d85cf6f98b2aa2a8",
+  "scriptSha256": "609d6e0467328c5e5f218b3ba5813fc7ff25d58521a85703292e7c5f850ecd95",
+  "runs": [
+    {
+      "round": 1,
+      "start": "2026-12-13T04:40:14.440Z",
+      "finishedAt": "2026-12-13T04:40:25.007Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "제품 소개",
+        "genreId": "product",
+        "genreReason": "메모 앱 새 버전에 추가된 기능과 외관 변경을 소개한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "메모 앱 새 버전에서 오프라인 편집 지원",
+                "sourceQuote": "메모 앱이 새 버전에서 오프라인 편집을 지원한다.",
+                "rationale": "첫 문장이 새 버전의 주요 변경 사항을 제시하고 본문도 이 기능을 중심으로 설명한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "인터넷 연결 시 변경 사항 동기화",
+                "sourceQuote": "인터넷이 연결되면 변경 사항을 동기화한다.",
+                "rationale": "생략하면 오프라인에서 편집한 내용이 언제 동기화되는지 알 수 없다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "오프라인 편집 기능에 대한 요청이 많았음",
+                "sourceQuote": "요청이 많았던 기능으로",
+                "rationale": "기능에 대한 기존 수요를 보여 주는 배경이다."
+              },
+              {
+                "id": "optional-2",
+                "category": "선택",
+                "text": "아이콘 색상 변경",
+                "sourceQuote": "아이콘 색상도 바뀌었다.",
+                "rationale": "새 버전에 포함된 별도의 외관 변경 사항이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 메모 앱 새 버전에서 오프라인 편집 지원, 인터넷 연결 시 변경 사항 동기화",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "메모 앱 새 버전에서 오프라인 편집 지원",
+            "sourceQuote": "메모 앱이 새 버전에서 오프라인 편집을 지원한다.",
+            "rationale": "첫 문장이 새 버전의 주요 변경 사항을 제시하고 본문도 이 기능을 중심으로 설명한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "메모 앱 새 버전에서 오프라인 편집을 지원한다는 내용이 빠졌다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "인터넷 연결 시 변경 사항 동기화",
+            "sourceQuote": "인터넷이 연결되면 변경 사항을 동기화한다.",
+            "rationale": "생략하면 오프라인에서 편집한 내용이 언제 동기화되는지 알 수 없다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "인터넷에 연결되면 변경 사항을 동기화한다는 내용이 빠졌다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "오프라인 편집 기능에 대한 요청이 많았음",
+            "sourceQuote": "요청이 많았던 기능으로",
+            "rationale": "기능에 대한 기존 수요를 보여 주는 배경이다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "오프라인 편집 기능에 대한 요청이 많았다는 내용이 빠졌다."
+          },
+          {
+            "id": "optional-2",
+            "category": "선택",
+            "text": "아이콘 색상 변경",
+            "sourceQuote": "아이콘 색상도 바뀌었다.",
+            "rationale": "새 버전에 포함된 별도의 외관 변경 사항이다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "메모 앱의 아이콘 색상이 달라졌습니다.",
+            "reason": "‘메모 앱의 아이콘 색상이 달라졌습니다.’는 메모 앱의 아이콘 색상이 바뀌었다는 의미를 전달한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "start": "2026-12-13T04:40:25.007Z",
+      "finishedAt": "2026-12-13T04:41:07.592Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "제품 소개",
+        "genreId": "product",
+        "genreReason": "메모 앱 새 버전에 추가된 기능과 외관 변경을 소개한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "메모 앱 새 버전에서 오프라인 편집 지원",
+                "sourceQuote": "메모 앱이 새 버전에서 오프라인 편집을 지원한다.",
+                "rationale": "첫 문장이 새 버전의 주요 변경 사항을 제시하고 본문도 이 기능을 중심으로 설명한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "인터넷 연결 시 변경 사항 동기화",
+                "sourceQuote": "인터넷이 연결되면 변경 사항을 동기화한다.",
+                "rationale": "생략하면 오프라인에서 편집한 내용이 언제 동기화되는지 알 수 없다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "오프라인 편집 기능에 대한 요청이 많았음",
+                "sourceQuote": "요청이 많았던 기능으로",
+                "rationale": "기능에 대한 기존 수요를 보여 주는 배경이다."
+              },
+              {
+                "id": "optional-2",
+                "category": "선택",
+                "text": "아이콘 색상 변경",
+                "sourceQuote": "아이콘 색상도 바뀌었다.",
+                "rationale": "새 버전에 포함된 별도의 외관 변경 사항이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 메모 앱 새 버전에서 오프라인 편집 지원, 인터넷 연결 시 변경 사항 동기화",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "메모 앱 새 버전에서 오프라인 편집 지원",
+            "sourceQuote": "메모 앱이 새 버전에서 오프라인 편집을 지원한다.",
+            "rationale": "첫 문장이 새 버전의 주요 변경 사항을 제시하고 본문도 이 기능을 중심으로 설명한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "메모 앱 새 버전에서 오프라인 편집을 지원한다는 내용이 빠졌다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "인터넷 연결 시 변경 사항 동기화",
+            "sourceQuote": "인터넷이 연결되면 변경 사항을 동기화한다.",
+            "rationale": "생략하면 오프라인에서 편집한 내용이 언제 동기화되는지 알 수 없다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "인터넷에 연결되면 변경 사항이 동기화된다는 내용이 빠졌다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "오프라인 편집 기능에 대한 요청이 많았음",
+            "sourceQuote": "요청이 많았던 기능으로",
+            "rationale": "기능에 대한 기존 수요를 보여 주는 배경이다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "오프라인 편집 기능에 대한 요청이 많았다는 내용이 빠졌다."
+          },
+          {
+            "id": "optional-2",
+            "category": "선택",
+            "text": "아이콘 색상 변경",
+            "sourceQuote": "아이콘 색상도 바뀌었다.",
+            "rationale": "새 버전에 포함된 별도의 외관 변경 사항이다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "메모 앱의 아이콘 색상이 달라졌습니다.",
+            "reason": "‘메모 앱의 아이콘 색상이 달라졌습니다.’는 메모 앱의 아이콘 색상이 바뀌었다는 내용을 전달한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "start": "2026-12-13T04:41:07.593Z",
+      "finishedAt": "2026-12-13T04:41:17.419Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "제품 소개",
+        "genreId": "product",
+        "genreReason": "메모 앱 새 버전에 추가된 기능과 외관 변경을 소개한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "메모 앱 새 버전에서 오프라인 편집 지원",
+                "sourceQuote": "메모 앱이 새 버전에서 오프라인 편집을 지원한다.",
+                "rationale": "첫 문장이 새 버전의 주요 변경 사항을 제시하고 본문도 이 기능을 중심으로 설명한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "인터넷 연결 시 변경 사항 동기화",
+                "sourceQuote": "인터넷이 연결되면 변경 사항을 동기화한다.",
+                "rationale": "생략하면 오프라인에서 편집한 내용이 언제 동기화되는지 알 수 없다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "오프라인 편집 기능에 대한 요청이 많았음",
+                "sourceQuote": "요청이 많았던 기능으로",
+                "rationale": "기능에 대한 기존 수요를 보여 주는 배경이다."
+              },
+              {
+                "id": "optional-2",
+                "category": "선택",
+                "text": "아이콘 색상 변경",
+                "sourceQuote": "아이콘 색상도 바뀌었다.",
+                "rationale": "새 버전에 포함된 별도의 외관 변경 사항이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 메모 앱 새 버전에서 오프라인 편집 지원, 인터넷 연결 시 변경 사항 동기화",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "메모 앱 새 버전에서 오프라인 편집 지원",
+            "sourceQuote": "메모 앱이 새 버전에서 오프라인 편집을 지원한다.",
+            "rationale": "첫 문장이 새 버전의 주요 변경 사항을 제시하고 본문도 이 기능을 중심으로 설명한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "메모 앱 새 버전에서 오프라인 편집을 지원한다는 내용이 빠졌다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "인터넷 연결 시 변경 사항 동기화",
+            "sourceQuote": "인터넷이 연결되면 변경 사항을 동기화한다.",
+            "rationale": "생략하면 오프라인에서 편집한 내용이 언제 동기화되는지 알 수 없다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "인터넷에 연결되면 변경 사항을 동기화한다는 내용이 빠졌다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "오프라인 편집 기능에 대한 요청이 많았음",
+            "sourceQuote": "요청이 많았던 기능으로",
+            "rationale": "기능에 대한 기존 수요를 보여 주는 배경이다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "오프라인 편집 기능에 대한 요청이 많았다는 내용이 빠졌다."
+          },
+          {
+            "id": "optional-2",
+            "category": "선택",
+            "text": "아이콘 색상 변경",
+            "sourceQuote": "아이콘 색상도 바뀌었다.",
+            "rationale": "새 버전에 포함된 별도의 외관 변경 사항이다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "메모 앱의 아이콘 색상이 달라졌습니다.",
+            "reason": "‘메모 앱의 아이콘 색상이 달라졌습니다.’는 메모 앱의 아이콘 색상이 바뀌었다는 뜻을 전달한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

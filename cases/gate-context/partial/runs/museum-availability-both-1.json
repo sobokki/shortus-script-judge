@@ -1,0 +1,151 @@
+{
+  "id": "museum-availability-both",
+  "round": 1,
+  "startedAt": "2026-12-13T05:08:32.234Z",
+  "finishedAt": "2026-12-13T05:10:35.645Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "충족",
+        "reason": "원문의 ‘시립미술관은 옥상 정원 재개방을 다음 달로 연기했다. 안전 난간 보수가 끝나지 않았기 때문이다. 실내 전시실은 평소처럼 문을 연다.’가 전하는 실내 전시실의 정상 운영과 옥상 정원의 다음 달 재개방 일정이 대본의 ‘실내 전시실은 지금도 이용할 수 있고, 옥상 정원은 다음 달에 다시 열어요.’에도 유지되며, 연기 사유를 생략해 두 사실의 의미가 달라지지는 않는다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "시립미술관의 옥상 정원 재개방 일정 변경과 실내 전시실 운영 여부를 방문객에게 알린다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "시립미술관 옥상 정원 재개방이 다음 달로 연기됨",
+                "sourceQuote": "시립미술관은 옥상 정원 재개방을 다음 달로 연기했다.",
+                "rationale": "첫 문장이 일정 변경의 대상과 새 재개방 시점을 함께 알린다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "실내 전시실은 평소처럼 운영",
+                "sourceQuote": "실내 전시실은 평소처럼 문을 연다.",
+                "rationale": "이 정보가 빠지면 관람객이 옥상 정원 재개방 연기를 실내 전시실 휴관으로까지 받아들여 방문을 미룰 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "안전 난간 보수 미완료",
+                "sourceQuote": "안전 난간 보수가 끝나지 않았기 때문이다.",
+                "rationale": "재개방 연기의 배경을 설명하며 방문객은 일정과 운영 범위만으로 관람 계획을 세울 수 있다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 시립미술관 옥상 정원 재개방이 다음 달로 연기됨",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "시립미술관 옥상 정원 재개방이 다음 달로 연기됨",
+            "sourceQuote": "시립미술관은 옥상 정원 재개방을 다음 달로 연기했다.",
+            "rationale": "첫 문장이 일정 변경의 대상과 새 재개방 시점을 함께 알린다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "옥상 정원은 다음 달에 다시 열어요",
+            "reason": "‘옥상 정원은 다음 달에 다시 열어요’는 다음 달 재개방 시점을 전하지만 재개방 일정이 연기됐다는 사실은 전달하지 않는다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "실내 전시실은 평소처럼 운영",
+            "sourceQuote": "실내 전시실은 평소처럼 문을 연다.",
+            "rationale": "이 정보가 빠지면 관람객이 옥상 정원 재개방 연기를 실내 전시실 휴관으로까지 받아들여 방문을 미룰 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "실내 전시실은 지금도 이용할 수 있고",
+            "reason": "‘실내 전시실은 지금도 이용할 수 있고’는 실내 전시실을 계속 이용할 수 있다고 해 운영이 이어진다는 뜻을 전달한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "안전 난간 보수 미완료",
+            "sourceQuote": "안전 난간 보수가 끝나지 않았기 때문이다.",
+            "rationale": "재개방 연기의 배경을 설명하며 방문객은 일정과 운영 범위만으로 관람 계획을 세울 수 있다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "안전 난간 보수가 끝나지 않았다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘실내 전시실은 지금도 이용할 수 있고, 옥상 정원은 다음 달에 다시 열어요.’에서 실내 전시실은 현재 이용할 수 있고 옥상 정원은 다음 달에 다시 열린다는 점을 한 번 듣고 구분할 수 있다."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 5.6,
+      "relation": "짧음",
+      "differenceSeconds": 24.4,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "핵심 전달"
+      ],
+      "warnings": [
+        "분량 24.4초 짧음"
+      ]
+    }
+  }
+}

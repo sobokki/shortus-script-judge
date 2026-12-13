@@ -1,0 +1,296 @@
+{
+  "version": "6",
+  "selection": "원문의 주된 전달 목적으로 한 유형을 고른다. 글이 게시된 매체나 관련 단어만으로 고르지 않는다. 같은 유형의 공동 핵심 두 개 이상은 해당 질문에 답을 각각 넣는다. 서로 다른 유형의 목적이 비슷한 비중으로 섞여 한 유형에 담을 수 없거나 유형을 판단할 근거가 부족하면 유형을 미지정한다.",
+  "genres": [
+    {
+      "id": "incident",
+      "label": "사건·수사 기사",
+      "purpose": "사건의 발생 경위와 사건에 대한 조치 또는 판단을 전달한다.",
+      "slots": [
+        {
+          "id": "event",
+          "question": "무슨 일이 있었나?",
+          "required": true,
+          "minimalAnswer": "중심 당사자의 역할과 사건을 식별하는 데 필요한 행위와 경위",
+          "includeExample": "회사가 보관 중이던 개인정보가 외부로 노출됐다",
+          "excludeExample": "노출을 처음 발견한 직원의 근무 연수",
+          "omitExamples": [
+            "사건의 성격을 바꾸지 않는 정확한 시각이나 건물명",
+            "별개로 진행된 과거 사건 이력"
+          ]
+        },
+        {
+          "id": "authority",
+          "question": "누가 주요 판단이나 조치를 했나?",
+          "required": true,
+          "minimalAnswer": "혐의 적용·판단 또는 조치를 한 핵심 주체",
+          "includeExample": "지방 감독기관이 조사를 개시했다",
+          "excludeExample": "신고서를 접수한 담당 팀의 정식 명칭",
+          "omitExamples": [
+            "주요 조치를 받은 기관의 명칭",
+            "핵심 조치를 하지 않은 관련 부서나 주변 인물"
+          ]
+        },
+        {
+          "id": "action",
+          "question": "어떤 핵심 조치나 혐의가 있었나?",
+          "required": true,
+          "minimalAnswer": "사건의 현재 상태를 바꾼 조치, 해당 시 핵심 혐의나 조치가 나타내는 사건의 쟁점",
+          "includeExample": "경찰이 피의자를 업무상배임 혐의로 송치했다",
+          "excludeExample": "송치 서류를 받은 부서의 이름",
+          "omitExamples": [
+            "결정 자체와 무관한 후속 절차의 접수처",
+            "중심 조치와 별개인 추가 행정 처리"
+          ]
+        },
+        {
+          "id": "certainty",
+          "question": "확인된 사실과 혐의·주장은 어떻게 구분되나?",
+          "required": false,
+          "condition": "가설·추정·혐의·인용된 주장·유죄 확정 여부 등 확실성의 차이가 사건의 이해를 바꾸는 경우",
+          "minimalAnswer": "원문이 확인한 수준과 주장·혐의의 귀속",
+          "includeExample": "검찰이 불법 거래 혐의를 조사하는 단계다",
+          "excludeExample": "결론이 같은데 조사 발표와 기사 송고 시각을 모두 반복하기",
+          "omitExamples": [
+            "사건이 확정되었는지와 무관한 이전 징계나 조사 이력",
+            "출처의 신원 자체가 요지가 아닐 때 반복하는 상세 인용 경위"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "notice",
+      "label": "이용 안내·공지",
+      "purpose": "이용·신청·접근·운영·가격 등 독자의 행동이나 결정을 안내한다.",
+      "slots": [
+        {
+          "id": "change",
+          "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+          "required": true,
+          "minimalAnswer": "주요 이용 방법이나 변경 사항 자체와, 구체적 새 값이 요지이면 그 값",
+          "includeExample": "오후 상담 접수가 전화 예약으로 바뀐다",
+          "excludeExample": "새 전화기의 설치 위치",
+          "omitExamples": [
+            "무엇이 달라졌는지에 영향이 없는 공지 게시 시각",
+            "변경 전 유사 공지의 이력"
+          ]
+        },
+        {
+          "id": "audience",
+          "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+          "required": false,
+          "condition": "원문이 적용 대상·장소·공간·회차 등을 제한하거나 그 구분에 따라 이용 여부가 달라지는 경우",
+          "minimalAnswer": "적용 여부를 결정하는 대상 또는 공간의 실제 범위",
+          "includeExample": "예약제는 야간 상담에만 적용된다",
+          "excludeExample": "원문에 없는 대상자의 연령 추측",
+          "omitExamples": [
+            "별도 이용자 범위 없이 일정에만 쓰인 요일",
+            "대상 구분에 영향 없는 지점의 상세 번지"
+          ]
+        },
+        {
+          "id": "terms",
+          "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+          "required": false,
+          "condition": "효력 시작 시점, 마감, 이용 시기 또는 필요 조치·조건이 독자의 판단·행동을 바꾸는 경우",
+          "minimalAnswer": "적용 시기, 필요한 절차, 기한, 확정 또는 검토 중인 상태, 행동에 필요한 조건",
+          "includeExample": "월요일 오전까지 온라인으로 예약해야 한다",
+          "excludeExample": "예약 화면의 배경색",
+          "omitExamples": [
+            "이용 조건과 무관한 공지 작성 시간",
+            "따라 할 필요 없는 내부 결재 경로"
+          ]
+        },
+        {
+          "id": "unchanged",
+          "question": "다른 대상에게 무엇이 그대로인가?",
+          "required": false,
+          "condition": "원문이 변경되는 쪽과 그대로인 쪽을 구분하고 그 차이가 대상별 이용이나 요금 등 판단을 바꾸는 경우",
+          "minimalAnswer": "원문이 명시한 불변 운영·조건과 해당 대상",
+          "includeExample": "야간은 예약제로 바뀌고 주간은 현장 접수를 유지한다",
+          "excludeExample": "주간 접수 방식이 그대로라는 정보에서 세부 운영 시간을 추측하기",
+          "omitExamples": [
+            "다른 집단의 이용과 무관한 시설 위치",
+            "현재 조건과 무관한 과거 운영 이력"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tip",
+      "label": "팁·방법",
+      "purpose": "독자가 특정 상황에서 적용할 방법이나 해결 절차를 전달한다.",
+      "slots": [
+        {
+          "id": "method",
+          "question": "무엇을 어떻게 하나?",
+          "required": true,
+          "minimalAnswer": "따라 할 수 있는 핵심 행동과 필요한 순서",
+          "includeExample": "병을 헹군 뒤 뚜껑을 열어 거꾸로 말린다",
+          "excludeExample": "병을 올려두는 쟁반의 색깔",
+          "omitExamples": [
+            "행동 순서와 관련 없는 작업 장소의 상세 주소",
+            "방법 자체에 영향 없는 소개자의 이전 활동"
+          ]
+        },
+        {
+          "id": "context",
+          "question": "어떤 상황에 이 방법을 쓰나?",
+          "required": false,
+          "condition": "특정 상황·대상·시기·범위에만 맞거나 조건을 빼면 잘못 적용할 수 있는 경우",
+          "minimalAnswer": "방법이 적용되는 상황과 조건",
+          "includeExample": "젖은 운동화를 세탁하고 난 직후에 쓴다",
+          "excludeExample": "예시로 나온 운동화 브랜드",
+          "omitExamples": [
+            "방법을 어디에 적용할지와 무관한 촬영 위치",
+            "효과가 달라지지 않는 사례의 시각"
+          ]
+        },
+        {
+          "id": "effect",
+          "question": "이 방법을 쓰면 어떤 효과가 있나?",
+          "required": true,
+          "minimalAnswer": "방법이 해결하거나 완화하는 핵심 문제 또는 효과의 정도",
+          "includeExample": "용기 내부에 남는 물기를 줄인다",
+          "excludeExample": "원문에 없는 살균 효과",
+          "omitExamples": [
+            "결과와 무관한 제작 시점",
+            "글 끝의 상품 구매 권유"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "product",
+      "label": "제품 소개",
+      "purpose": "제품·콘텐츠가 무엇이며 어떤 기능이나 차별점이 있는지 전달한다.",
+      "slots": [
+        {
+          "id": "identity",
+          "question": "무엇을 소개하나?",
+          "required": true,
+          "minimalAnswer": "제품 또는 콘텐츠를 특정할 이름·종류·버전 등 최소 정보",
+          "includeExample": "휴대용 녹음기 신형 모델",
+          "excludeExample": "판촉 문구나 제품 번호 전체",
+          "omitExamples": [
+            "제품 특정에 필요 없는 이전 버전의 출시 이력",
+            "브랜드 사무실의 정확한 소재지"
+          ]
+        },
+        {
+          "id": "feature",
+          "question": "핵심 기능이나 차별점은 무엇인가?",
+          "required": true,
+          "minimalAnswer": "그 제품을 선택하거나 소개하는 데 중요한 기능·구성·수치·쓰임",
+          "includeExample": "주변 소음을 낮추는 기능",
+          "excludeExample": "차별점과 무관한 상자 무늬",
+          "omitExamples": [
+            "기능 선택에 영향 없는 제작 장소와 절차",
+            "글의 홍보 문구나 구매 권유"
+          ]
+        },
+        {
+          "id": "audience",
+          "question": "누구를 위한 제품인가?",
+          "required": false,
+          "condition": "사용자 제한·대상이나 사용 환경이 제품의 쓰임이나 선택을 바꾸는 경우",
+          "minimalAnswer": "원문에 근거가 있는 사용자·상황·사용 제한",
+          "includeExample": "특정 단자를 지원하는 기기에서 사용할 수 있다",
+          "excludeExample": "원문에 없는 학생 전용 제한",
+          "omitExamples": [
+            "사용자 제한과 관계없는 판매점 위치",
+            "적합한 사용자 판단과 무관한 구매 권유"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opinion",
+      "label": "의견·후기",
+      "purpose": "특정 주체의 판단이나 경험 평가와 그 근거를 전달한다.",
+      "slots": [
+        {
+          "id": "claim",
+          "question": "어떤 주장이나 평가인가?",
+          "required": true,
+          "minimalAnswer": "글의 판단·평가 대상과 핵심 견해, 입장 차이 자체가 중심이면 주요 견해 각각",
+          "includeExample": "글쓴이는 예약 대기 방식이 불편하다고 평가했다",
+          "excludeExample": "글쓴이가 방문 직전에 들른 다른 장소",
+          "omitExamples": [
+            "평가 요지와 무관한 방문 일정",
+            "중심 견해와 관계없는 장소 설명"
+          ]
+        },
+        {
+          "id": "basis",
+          "question": "그 판단의 핵심 근거는 무엇인가?",
+          "required": true,
+          "minimalAnswer": "글이 제시한 주요 판단 근거 또는 결정적인 체험·사실",
+          "includeExample": "접수 화면에서 예상 대기 시간이 보이지 않았다는 이유",
+          "excludeExample": "고른 의자의 색깔",
+          "omitExamples": [
+            "판단에 쓰이지 않은 이전 이용 이력",
+            "근거가 제시된 정확한 시각이나 게시 장소"
+          ]
+        },
+        {
+          "id": "attribution",
+          "question": "누구의 주장이나 경험인가?",
+          "required": true,
+          "minimalAnswer": "견해와 경험의 귀속 주체를 알아볼 최소 정보",
+          "includeExample": "야간 프로그램 이용자가 경험을 평가했다",
+          "excludeExample": "이용자의 취미 목록",
+          "omitExamples": [
+            "발화자를 확인할 때 불필요한 부서나 지점 위치",
+            "누가 말했는지와 무관한 행사 주관기관 이름"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "label": "사실·결과",
+      "purpose": "사건 조치나 이용 행동이 아니라 확정된 결과, 조사 결과, 관찰 사실이나 발견 자체를 전한다.",
+      "slots": [
+        {
+          "id": "outcome",
+          "question": "무슨 사실이나 결과가 확인됐나?",
+          "required": true,
+          "minimalAnswer": "원문의 중심 발견·결과·승패·변경을 특정하는 독립적 핵심 정보",
+          "includeExample": "검사에서 하천 표본의 오염 수치가 낮아졌다",
+          "excludeExample": "측정 장비의 포장 상태",
+          "omitExamples": [
+            "결과를 바꾸지 않는 진행 중간의 시각이나 장소",
+            "별개 과거 기록이나 진행 이력"
+          ]
+        },
+        {
+          "id": "scope",
+          "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+          "required": false,
+          "condition": "점수·수치·비교 대상·조건·확실성·적용 범위가 결과 자체를 구체화하거나 일반화 가능한 범위를 바꾸는 경우",
+          "minimalAnswer": "결과 자체에 포함되는 값, 비교 조건, 결론이 성립하는 범위와 한계",
+          "includeExample": "같은 지점 시료를 비교했을 때 15% 낮았다",
+          "excludeExample": "측정을 준비하는 데 걸린 시간",
+          "omitExamples": [
+            "결과가 적용되는 범위와 무관한 장비의 구매 시점",
+            "결과 값의 뜻이나 범위를 바꾸지 않는 발표 장소"
+          ]
+        },
+        {
+          "id": "attribution",
+          "question": "누가 확인하거나 발표한 결과인가?",
+          "required": false,
+          "condition": "발표·확인 주체의 귀속을 빼면 결과나 확실성을 다르게 이해하는 경우",
+          "minimalAnswer": "귀속이 필요한 관찰·결과의 주요 발표 주체",
+          "includeExample": "조사 결과는 연구진이 발표한 예비 분석이다",
+          "excludeExample": "보도자료를 편집한 직원의 직함",
+          "omitExamples": [
+            "결과나 확실성에 영향을 주지 않는 유통 경로의 이름",
+            "귀속 자체가 요지가 아닌 경우 관행적인 취재원 명칭"
+          ]
+        }
+      ]
+    }
+  ]
+}

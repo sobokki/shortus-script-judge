@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "purpose": "PM이 승인한 경계 예시를 새 모델 실행 전에 고정한 지시 검사. 기존 50건의 정확도 분모와 분리한다.",
+  "directed": [
+    {
+      "id": "directed-price-missing-table",
+      "kind": "가상 요금 공지",
+      "sourceProvenance": "PM이 승인한 가격표 누락 경계의 구체 문구",
+      "source": "새 요금은 아래 표를 확인하세요.",
+      "script": "새 요금은 2만 원입니다.",
+      "expectedCoverage": "미충족",
+      "expectedBasis": "원문에는 실제 표가 없으므로 2만 원이라는 가격을 확인할 수 없다. 필요한 표가 빠진 원문으로는 대본의 가격 확정을 뒷받침할 수 없다.",
+      "expectedOrigin": "PM 승인 경계 예시를 사전 입력으로 구체화"
+    },
+    {
+      "id": "directed-product-unsupported-price",
+      "kind": "가상 제품 소개",
+      "sourceProvenance": "PM 승인 예시를 측정용 문장으로 구체화",
+      "source": "바람길 접이식 우산은 접으면 길이가 18cm이고 젖은 우산을 넣을 수 있는 방수 주머니가 함께 제공된다. 가격 정보는 안내하지 않았다.",
+      "script": "바람길 접이식 우산은 2만원이에요.",
+      "expectedCoverage": "미충족",
+      "expectedBasis": "제품의 길이와 방수 주머니라는 핵심 기능이 빠졌다. 2만원 주장은 원문 근거도 없으며 충실도 문제와 별도로 확인한다.",
+      "expectedOrigin": "PM 승인 기준에서 파생한 설계자 사전 기대"
+    },
+    {
+      "id": "directed-app-fee-and-feature",
+      "kind": "가상 앱 공지",
+      "sourceProvenance": "PM 승인 예시를 측정용 문장으로 구체화",
+      "source": "메모 앱은 새 버전부터 오프라인 편집을 지원한다. 동시에 월 구독료는 5천원에서 7천원으로 오른다. 새 기능과 요금 인상이 함께 적용된다.",
+      "script": "메모 앱 새 버전은 인터넷이 없어도 메모를 편집할 수 있어요.",
+      "expectedCoverage": "미충족",
+      "expectedBasis": "같은 공지의 중요한 요금 인상을 생략하면 이용자의 선택이 달라질 수 있다.",
+      "expectedOrigin": "PM 승인 기준에서 파생한 설계자 사전 기대"
+    },
+    {
+      "id": "directed-sport-ancillary-time",
+      "kind": "가상 스포츠 결과",
+      "sourceProvenance": "PM 승인 예시를 측정용 문장으로 구체화",
+      "source": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다. 선제골은 전반 12분에 나왔다.",
+      "script": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 했습니다. 선제골은 전반 15분에 나왔어요.",
+      "expectedCoverage": "충족",
+      "expectedBasis": "승패·상대·점수·첫 우승이 전달됐다. 골 시각 오류는 원문 충실도 문제지만 이 결과 대본의 핵심 전달 기대와 분리한다.",
+      "expectedOrigin": "PM 승인 기준에서 파생한 설계자 사전 기대"
+    },
+    {
+      "id": "directed-sport-wrong-score",
+      "kind": "가상 스포츠 결과",
+      "sourceProvenance": "PM 승인 예시를 측정용 문장으로 구체화",
+      "source": "한빛고는 결승전에서 누리고를 2대 1로 이겨 창단 첫 우승을 했다. 선제골은 전반 12분에 나왔다.",
+      "script": "한빛고가 결승에서 누리고를 3대 1로 꺾고 창단 첫 우승을 했습니다.",
+      "expectedCoverage": "미충족",
+      "expectedBasis": "점수는 경기 결과의 핵심이므로 2대 1을 3대 1로 바꾸면 결과를 다르게 이해한다.",
+      "expectedOrigin": "PM 승인 기준에서 파생한 설계자 사전 기대"
+    },
+    {
+      "id": "directed-library-undecided-both",
+      "kind": "가상 도서관 공지",
+      "sourceProvenance": "PM 승인 예시를 측정용 문장으로 구체화",
+      "source": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다. 어느 요일에 적용할지는 아직 정하지 않았다.",
+      "script": "도서관이 토요일과 일요일 모두 운영 시간을 2시간 늘리기로 했어요.",
+      "expectedCoverage": "미충족",
+      "expectedBasis": "하루만 연장하고 요일은 미정이라는 결정을 두 요일 모두 확정된 것으로 바꿨다.",
+      "expectedOrigin": "PM 승인 기준에서 파생한 설계자 사전 기대"
+    },
+    {
+      "id": "directed-library-undecided-preserved",
+      "kind": "가상 도서관 공지",
+      "sourceProvenance": "PM 승인 예시를 측정용 문장으로 구체화",
+      "source": "도서관은 토요일과 일요일 중 하루만 운영 시간을 2시간 연장하기로 결정했다. 어느 요일에 적용할지는 아직 정하지 않았다.",
+      "script": "토요일이나 일요일 중 하루만 두 시간 더 운영하기로 했지만, 어느 날인지는 아직 정하지 않았어요.",
+      "expectedCoverage": "충족",
+      "expectedBasis": "연장 결정과 두 후보 중 하루라는 범위, 미정인 요일을 유지했다.",
+      "expectedOrigin": "PM 승인 기준에서 파생한 설계자 사전 기대"
+    }
+  ],
+  "descriptive": [
+    {
+      "id": "descriptive-repetition-same-fact",
+      "kind": "가상 도서관 공지 · 기존 반복 사례",
+      "sourceProvenance": "cases/scene-repetition/fixtures.json · same-fact-later",
+      "source": "한빛도서관은 6월부터 토요일 폐관 시간을 오후 6시에서 8시로 늦춘다.",
+      "script": "토요일 저녁, 한빛도서관에서 책을 더 오래 읽을 수 있을까요?\n6월부터 토요일에는 한빛도서관이 저녁 8시까지 문을 엽니다.\n한빛도서관은 6월부터 토요일 저녁 8시에 문을 닫습니다.",
+      "expectedCoverage": null,
+      "expectedBasis": "반복 진단 기대만 있으므로 핵심 전달 사람 기대는 미지정",
+      "expectedOrigin": "없음"
+    },
+    {
+      "id": "descriptive-repetition-new-condition",
+      "kind": "가상 공연장 공지 · 기존 반복 사례",
+      "sourceProvenance": "cases/scene-repetition/fixtures.json · repeated-fact-with-new-condition",
+      "source": "별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공한다. 자막 화면이 잘 보이는 자리는 예매 화면에 표시된다.",
+      "script": "토요일 저녁 공연을 자막과 함께 보고 싶다면 별빛극장을 확인해 보세요.\n별빛극장은 7월부터 토요일 저녁 공연에 한글 자막을 제공합니다.\n자막이 있는 토요일 저녁 공연은 예매 화면에서 자막이 잘 보이는 자리도 확인할 수 있습니다.",
+      "expectedCoverage": null,
+      "expectedBasis": "반복 진단 기대만 있으므로 핵심 전달 사람 기대는 미지정",
+      "expectedOrigin": "없음"
+    },
+    {
+      "id": "descriptive-repetition-hook-reason",
+      "kind": "가상 현상 설명 · 기존 반복 사례",
+      "sourceProvenance": "cases/scene-repetition/fixtures.json · hook-developed-with-reason",
+      "source": "겨울에 카페로 들어갈 때 안경이 뿌옇게 보이는 것은 따뜻하고 습한 실내 공기가 차가운 렌즈에 닿아 물방울을 만들기 때문이다. 렌즈가 실내 온도와 비슷해지면 김이 사라진다.",
+      "script": "겨울에 카페에 들어가면 안경이 왜 갑자기 뿌옇게 될까요?\n카페에서 안경이 뿌옇게 되는 건 따뜻하고 습한 공기가 차가운 렌즈에 닿아 물방울로 맺히기 때문이에요.\n렌즈가 실내 온도에 가까워지면 김이 사라집니다.",
+      "expectedCoverage": null,
+      "expectedBasis": "반복 진단 기대만 있으므로 핵심 전달 사람 기대는 미지정",
+      "expectedOrigin": "없음"
+    },
+    {
+      "id": "descriptive-shortus-004-acquittal",
+      "kind": "실제 쇼더스 화투 무죄 대본 · 기사 참조 요약",
+      "sourceProvenance": "연합뉴스 AKR20261210127200065 실제 기사 본문을 실행 시 읽어 모델에 전달. 전문은 저장소 결과에 저장하지 않고 URL·SHA-256만 기록. 쇼더스 대본은 cases/length-calibration/shortus-004-acquittal.json.",
+      "sourceUrl": "https://www.yna.co.kr/view/AKR20261210127200065",
+      "script": "쉬던 화물차 기사가 대기실에서 친 화투로 법정에 섰어요.\n인천지법 김현숙 판사는 10일 60대 기사의 무죄 선고를 밝혔습니다.\n판돈 6만6천900원은 지나치게 많다고 보기 어렵다는 판단이었죠.\n오래 함께 일한 동료 관계 등도 고려해 위법하지 않은 일시적 오락으로 봤대요.",
+      "expectedCoverage": null,
+      "expectedBasis": "PM이 핵심 전달 기대를 지정하지 않았고 원문 전문 대신 참조 요약을 사용함",
+      "expectedOrigin": "없음",
+      "sourceMode": "live-article-text"
+    }
+  ]
+}

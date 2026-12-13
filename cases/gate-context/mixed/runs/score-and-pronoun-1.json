@@ -1,0 +1,157 @@
+{
+  "id": "score-and-pronoun",
+  "round": 1,
+  "startedAt": "2026-12-13T05:06:41.485Z",
+  "finishedAt": "2026-12-13T05:08:34.779Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "미충족",
+        "reason": "원문 ‘5대 3으로 이겨 우승했다. 경기 뒤 해솔 팀장 지수와 누리 팀장 하늘이 복도에서 만났다.’와 대본 ‘3대 1으로 꺾고 과학 퀴즈에서 우승했어요. 뒤이어 지수와 하늘이 운동장에서 만났어요.’에서 해솔 팀의 우승은 같지만, 대본은 결승 점수를 5대 3에서 3대 1로, 두 사람이 만난 장소를 복도에서 운동장으로 바꿨어요."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "과학 퀴즈 결승의 승자와 점수를 전하는 글이다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "해솔 팀, 마을 과학 퀴즈 결승에서 누리 팀을 5대 3으로 꺾고 우승",
+                "sourceQuote": "마을 과학 퀴즈 결승에서 해솔 팀이 누리 팀에 5대 3으로 이겨 우승했다.",
+                "rationale": "첫 문장이 대회와 결승 상대, 점수, 우승 팀을 밝혀 경기 결과를 완결한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "경기 뒤 두 팀장 지수와 하늘이 복도에서 만남",
+                "sourceQuote": "경기 뒤 해솔 팀장 지수와 누리 팀장 하늘이 복도에서 만났다.",
+                "rationale": "결승이 끝난 뒤 두 팀장의 만남을 전하는 후속 일화다."
+              },
+              {
+                "id": "optional-2",
+                "category": "선택",
+                "text": "하늘이 경기 사진 촬영",
+                "sourceQuote": "하늘이 경기 사진을 찍었다.",
+                "rationale": "경기 사진을 누가 찍었는지 알려주는 부가 정보다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 해솔 팀, 마을 과학 퀴즈 결승에서 누리 팀을 5대 3으로 꺾고 우승",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "해솔 팀, 마을 과학 퀴즈 결승에서 누리 팀을 5대 3으로 꺾고 우승",
+            "sourceQuote": "마을 과학 퀴즈 결승에서 해솔 팀이 누리 팀에 5대 3으로 이겨 우승했다.",
+            "rationale": "첫 문장이 대회와 결승 상대, 점수, 우승 팀을 밝혀 경기 결과를 완결한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "해솔 팀이 누리 팀을 3대 1으로 꺾고 과학 퀴즈에서 우승했어요.",
+            "reason": "원문에서 해솔 팀은 누리 팀을 5대 3으로 이겼지만, ‘해솔 팀이 누리 팀을 3대 1으로 꺾고 과학 퀴즈에서 우승했어요.’에서는 점수가 3대 1로 바뀌었다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "경기 뒤 두 팀장 지수와 하늘이 복도에서 만남",
+            "sourceQuote": "경기 뒤 해솔 팀장 지수와 누리 팀장 하늘이 복도에서 만났다.",
+            "rationale": "결승이 끝난 뒤 두 팀장의 만남을 전하는 후속 일화다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "뒤이어 지수와 하늘이 운동장에서 만났어요.",
+            "reason": "원문에서 지수와 하늘은 복도에서 만났지만, ‘뒤이어 지수와 하늘이 운동장에서 만났어요.’에서는 만남 장소가 운동장으로 바뀌었다."
+          },
+          {
+            "id": "optional-2",
+            "category": "선택",
+            "text": "하늘이 경기 사진 촬영",
+            "sourceQuote": "하늘이 경기 사진을 찍었다.",
+            "rationale": "경기 사진을 누가 찍었는지 알려주는 부가 정보다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "뒤이어 지수와 하늘이 운동장에서 만났어요. 그 사람이 경기 사진을 찍었죠.",
+            "reason": "원문은 촬영자를 하늘로 명시하지만, ‘뒤이어 지수와 하늘이 운동장에서 만났어요. 그 사람이 경기 사진을 찍었죠.’에서는 그 사람이 지수와 하늘 중 누구인지 모호하다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "미충족",
+        "reason": "지수와 하늘이 함께 등장한 뒤 ‘그 사람이 경기 사진을 찍었죠.’라고 해 두 사람 중 누가 경기 사진을 찍었는지 알 수 없어요.",
+        "suggestion": {
+          "before": "3대 1으로 꺾고",
+          "after": "3대 1로 꺾고",
+          "why": "점수 뒤에 자연스러운 조사를 써서 승리 결과를 한 번에 알아듣기 쉬워져요."
+        }
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 10.7,
+      "relation": "짧음",
+      "differenceSeconds": 19.3,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "원문 충실도",
+        "핵심 전달",
+        "대본의 명료성"
+      ],
+      "warnings": [
+        "분량 19.3초 짧음"
+      ]
+    }
+  }
+}

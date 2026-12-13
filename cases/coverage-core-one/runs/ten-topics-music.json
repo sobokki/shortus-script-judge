@@ -1,0 +1,272 @@
+{
+  "id": "ten-topics-music",
+  "group": "remaining",
+  "reference": "../coverage-slots/results.json",
+  "expected": "충족",
+  "expectationBasis": "PM 결정",
+  "sourceSha256": "f7d45484a24efb1e291248a9ee7072dd2daf6d86dd1efbecac2edb0d9b7f9518",
+  "scriptSha256": "7ef1f73e3c3102dcbc8fd8be6962c4626db5f8ca04113a575ccdfba6aace9119",
+  "runs": [
+    {
+      "round": 1,
+      "start": "2026-12-13T04:40:15.461Z",
+      "finishedAt": "2026-12-13T04:41:06.832Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "발매나 구매를 안내하기보다 이솔이 첫 솔로 앨범에 어떤 소리를 담았는지 전한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "피아니스트 이솔이 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담음",
+                "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+                "rationale": "첫 문장이 앨범을 특정하고 파도 소리의 출처와 피아노 연주에 결합한 방식을 함께 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "앨범 표지는 친구가 그림",
+                "sourceQuote": "표지는 친구가 그렸다.",
+                "rationale": "표지 제작에 관한 부가 정보로, 생략해도 앨범에 담긴 소리와 그 출처에 대한 이해는 달라지지 않는다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 피아니스트 이솔이 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담음",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "피아니스트 이솔이 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담음",
+            "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+            "rationale": "첫 문장이 앨범을 특정하고 파도 소리의 출처와 피아노 연주에 결합한 방식을 함께 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "이솔의 첫 솔로 음반에는 고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.",
+            "reason": "‘이솔의 첫 솔로 음반에는 고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.’는 첫 솔로 음반에 고향의 파도 소리와 피아노가 함께 담겼다는 점은 전달하지만, 이솔이 고향에서 파도 소리를 직접 녹음했다는 행위는 빠져 있다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "앨범 표지는 친구가 그림",
+            "sourceQuote": "표지는 친구가 그렸다.",
+            "rationale": "표지 제작에 관한 부가 정보로, 생략해도 앨범에 담긴 소리와 그 출처에 대한 이해는 달라지지 않는다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "앨범 표지를 친구가 그렸다는 내용이 빠져 있다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "start": "2026-12-13T04:41:06.833Z",
+      "finishedAt": "2026-12-13T04:41:14.955Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "발매나 구매를 안내하기보다 이솔이 첫 솔로 앨범에 어떤 소리를 담았는지 전한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "피아니스트 이솔이 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담음",
+                "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+                "rationale": "첫 문장이 앨범을 특정하고 파도 소리의 출처와 피아노 연주에 결합한 방식을 함께 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "앨범 표지는 친구가 그림",
+                "sourceQuote": "표지는 친구가 그렸다.",
+                "rationale": "표지 제작에 관한 부가 정보로, 생략해도 앨범에 담긴 소리와 그 출처에 대한 이해는 달라지지 않는다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 피아니스트 이솔이 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담음",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "피아니스트 이솔이 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담음",
+            "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+            "rationale": "첫 문장이 앨범을 특정하고 파도 소리의 출처와 피아노 연주에 결합한 방식을 함께 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.",
+            "reason": "‘고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.’는 실제 파도 소리와 피아노 연주가 겹쳐 담겼다는 점을 전달하지만, 이솔이 고향에서 직접 녹음했다는 행위와 그 주체를 드러내지 않는다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "앨범 표지는 친구가 그림",
+            "sourceQuote": "표지는 친구가 그렸다.",
+            "rationale": "표지 제작에 관한 부가 정보로, 생략해도 앨범에 담긴 소리와 그 출처에 대한 이해는 달라지지 않는다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "앨범 표지를 친구가 그렸다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "start": "2026-12-13T04:41:14.955Z",
+      "finishedAt": "2026-12-13T04:42:07.584Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "발매나 구매를 안내하기보다 이솔이 첫 솔로 앨범에 어떤 소리를 담았는지 전한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "피아니스트 이솔이 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담음",
+                "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+                "rationale": "첫 문장이 앨범을 특정하고 파도 소리의 출처와 피아노 연주에 결합한 방식을 함께 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "앨범 표지는 친구가 그림",
+                "sourceQuote": "표지는 친구가 그렸다.",
+                "rationale": "표지 제작에 관한 부가 정보로, 생략해도 앨범에 담긴 소리와 그 출처에 대한 이해는 달라지지 않는다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 피아니스트 이솔이 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담음",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "피아니스트 이솔이 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담음",
+            "sourceQuote": "피아니스트 이솔은 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담았다.",
+            "rationale": "첫 문장이 앨범을 특정하고 파도 소리의 출처와 피아노 연주에 결합한 방식을 함께 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "이솔의 첫 솔로 음반에는 고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.",
+            "reason": "‘이솔의 첫 솔로 음반에는 고향 바다의 실제 파도 소리가 피아노와 함께 흐릅니다.’는 고향의 파도 소리를 피아노와 함께 담았다는 점은 전달하지만, 이솔이 고향에서 직접 녹음했다는 행위가 빠져 녹음 주체를 알 수 없다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "앨범 표지는 친구가 그림",
+            "sourceQuote": "표지는 친구가 그렸다.",
+            "rationale": "표지 제작에 관한 부가 정보로, 생략해도 앨범에 담긴 소리와 그 출처에 대한 이해는 달라지지 않는다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "앨범 표지를 친구가 그렸다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

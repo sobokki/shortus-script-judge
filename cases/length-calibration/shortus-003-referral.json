@@ -1,0 +1,30 @@
+{
+  "case_id": "shortus-003-referral",
+  "source_note": "사용자가 대화에서 제공한 쇼더스 스튜디오 캡처의 네 장면에서 대사와 표시 시간을 확인했다. 화면에 전체 러닝타임은 없어서 네 장면의 표시 시간을 합산했다. 대사는 기존 d034-crime-full-script 기록과 일치한다.",
+  "article_url": "https://www.yna.co.kr/view/AKR20261210145600065?section=society/accident&site=hot_news_view_swipe01",
+  "script_reference": "../validation/existing.json",
+  "script_reference_id": "d034-crime-full-script",
+  "summed_displayed_seconds": 32.2,
+  "sections": [
+    {
+      "role": "훅",
+      "text": "아버지가 숨진 뒤 20여 일 동안 아들은 지인들에게 아버지인 척 답장을 보냈어요.",
+      "duration_seconds": 6.4
+    },
+    {
+      "role": "포인트",
+      "text": "인천 서부경찰서는 수면제가 든 음료를 마시게 해 아버지를 살해하고 시신을 유기한 30대 남성 A씨를 구속 송치했습니다.",
+      "duration_seconds": 9.4
+    },
+    {
+      "role": "포인트",
+      "text": "A씨는 사망 확인 후 시신을 침낭에 넣어 베란다에 방치하고 아버지 계좌에서 1천100만원을 이체해 생활비로 썼습니다.",
+      "duration_seconds": 9.3
+    },
+    {
+      "role": "포인트",
+      "text": "경찰은 A씨에게 거액의 채무가 있는 점을 고려해 재산을 노린 강도살인 혐의를 적용했습니다.",
+      "duration_seconds": 7.1
+    }
+  ]
+}

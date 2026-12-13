@@ -1,0 +1,151 @@
+{
+  "id": "ten-topics-science",
+  "round": 1,
+  "startedAt": "2026-12-13T05:11:34.452Z",
+  "finishedAt": "2026-12-13T05:12:36.857Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "충족",
+        "reason": "원문의 ‘연구팀은 실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다. 야외에서도 같은 결과가 나올지는 확인되지 않았다.’를 대본의 ‘실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요. 야외에서도 효과가 같을지는 아직 모릅니다.’로 옮기면서 실험실이라는 조건, 흰빛을 받은 묘목을 기준으로 한 평균 12%의 성장 차이, 야외에서 같은 결과가 나올지에 대한 불확실성을 모두 유지했다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "연구팀이 발표한 묘목 생장 실험의 비교 결과를 전한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 연구팀이 발표",
+                "sourceQuote": "연구팀은 실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+                "rationale": "실험 환경과 비교 대상, 평균 생장 차이, 발표 주체를 담은 중심 결과다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "야외에서 같은 결과가 나올지는 미확인",
+                "sourceQuote": "야외에서도 같은 결과가 나올지는 확인되지 않았다.",
+                "rationale": "생략하면 실험실에서 관찰한 생장 차이가 야외에서도 재현된다고 받아들일 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "실험실은 지난봄 이전",
+                "sourceQuote": "실험실은 지난봄 이전했다.",
+                "rationale": "실험실의 이전 이력이며 생장 차이나 결과의 적용 범위를 바꾸지 않는다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 연구팀이 발표",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 연구팀이 발표",
+            "sourceQuote": "연구팀은 실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+            "rationale": "실험 환경과 비교 대상, 평균 생장 차이, 발표 주체를 담은 중심 결과다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요.",
+            "reason": "‘실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요.’는 실험 조건과 성장 차이를 전달하지만 연구팀이 발표한 결과라는 귀속을 생략했다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "야외에서 같은 결과가 나올지는 미확인",
+            "sourceQuote": "야외에서도 같은 결과가 나올지는 확인되지 않았다.",
+            "rationale": "생략하면 실험실에서 관찰한 생장 차이가 야외에서도 재현된다고 받아들일 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "야외에서도 효과가 같을지는 아직 모릅니다.",
+            "reason": "‘야외에서도 효과가 같을지는 아직 모릅니다.’는 야외에서 같은 결과가 나올지 아직 확인되지 않았다는 뜻을 전달한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "실험실은 지난봄 이전",
+            "sourceQuote": "실험실은 지난봄 이전했다.",
+            "rationale": "실험실의 이전 이력이며 생장 차이나 결과의 적용 범위를 바꾸지 않는다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "실험실이 지난봄에 이전했다는 정보가 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요.’에서 실험 조건과 비교 대상, 성장 차이가 분명하고 이어지는 문장에서 야외에서도 같은 효과가 나타날지는 아직 모른다고 밝혀 결과의 적용 범위를 이해할 수 있습니다."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 9.6,
+      "relation": "짧음",
+      "differenceSeconds": 20.4,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "핵심 전달"
+      ],
+      "warnings": [
+        "분량 20.4초 짧음"
+      ]
+    }
+  }
+}

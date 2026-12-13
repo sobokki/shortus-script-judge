@@ -1,0 +1,564 @@
+{
+  "fixtureSha256": "4325b021edf8256e66f5955e85ccd6569f20c3307fe8d0b907f0b6704a6238dd",
+  "cases": 50,
+  "labeledCases": 33,
+  "uniqueSources": 26,
+  "threeFreshListsPerSource": true,
+  "sourceListErrors": 0,
+  "exactFactsStableSources": 4,
+  "exactFactsAndGradesStableSources": 4,
+  "stableCaseVerdicts": 50,
+  "coverage": {
+    "expectedComparisons": 99,
+    "agreement": 60,
+    "definite": 99,
+    "review": 0,
+    "unevaluated": 0
+  },
+  "perSource": [
+    {
+      "sourceId": "S01",
+      "caseIds": [
+        "d009-library-proposal",
+        "d009-library-confirmed"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        1,
+        1,
+        1
+      ],
+      "exactFactsStable": true,
+      "exactFactsAndGradesStable": true,
+      "humanItemReferenceAvailable": false
+    },
+    {
+      "sourceId": "S02",
+      "caseIds": [
+        "d010-library-agenda",
+        "d010-library-meeting-only"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        2,
+        2,
+        2
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": true
+    },
+    {
+      "sourceId": "S03",
+      "caseIds": [
+        "d012-prison-expert-scene",
+        "d023-prison-original",
+        "d023-prison-official-designation",
+        "d023-prison-arrested",
+        "d023-prison-last-scene",
+        "prison-escape-control",
+        "prison-escape-wrong-person",
+        "prison-escape-side-detail-only",
+        "prison-escape-paraphrase"
+      ],
+      "trigger": true,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        5,
+        5,
+        5
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": true
+    },
+    {
+      "sourceId": "S04",
+      "caseIds": [
+        "museum-main-only",
+        "museum-secondary-only",
+        "museum-ambiguous-destination",
+        "museum-availability-both"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        3,
+        3,
+        3
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": true
+    },
+    {
+      "sourceId": "S05",
+      "caseIds": [
+        "museum-availability-rooftop-only"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        4,
+        3,
+        3
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": false
+    },
+    {
+      "sourceId": "S06",
+      "caseIds": [
+        "festival-rescheduled"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        4,
+        4,
+        3
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": false
+    },
+    {
+      "sourceId": "S07",
+      "caseIds": [
+        "festival-rebooking-omitted",
+        "festival-rebooking-explained"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        4,
+        4,
+        4
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": false
+    },
+    {
+      "sourceId": "S08",
+      "caseIds": [
+        "ten-topics-sports"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        3,
+        3,
+        2
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": false
+    },
+    {
+      "sourceId": "S09",
+      "caseIds": [
+        "ten-topics-app-update"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        4,
+        4,
+        4
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": false
+    },
+    {
+      "sourceId": "S10",
+      "caseIds": [
+        "ten-topics-science"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        3,
+        3,
+        3
+      ],
+      "exactFactsStable": true,
+      "exactFactsAndGradesStable": true,
+      "humanItemReferenceAvailable": false
+    },
+    {
+      "sourceId": "S11",
+      "caseIds": [
+        "ten-topics-returns"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        2,
+        2,
+        2
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": false
+    },
+    {
+      "sourceId": "S12",
+      "caseIds": [
+        "ten-topics-music"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        2,
+        3,
+        3
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": true
+    },
+    {
+      "sourceId": "S13",
+      "caseIds": [
+        "ten-topics-bikeshare"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        2,
+        2,
+        2
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": false
+    },
+    {
+      "sourceId": "S14",
+      "caseIds": [
+        "ten-topics-cooking"
+      ],
+      "trigger": true,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        2,
+        2,
+        2
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": true
+    },
+    {
+      "sourceId": "S15",
+      "caseIds": [
+        "ten-topics-wildlife"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        3,
+        3,
+        3
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": false
+    },
+    {
+      "sourceId": "S16",
+      "caseIds": [
+        "ten-topics-accessibility"
+      ],
+      "trigger": true,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        3,
+        3,
+        3
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": true
+    },
+    {
+      "sourceId": "S17",
+      "caseIds": [
+        "ten-topics-scholarship"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        3,
+        3,
+        3
+      ],
+      "exactFactsStable": true,
+      "exactFactsAndGradesStable": true,
+      "humanItemReferenceAvailable": false
+    },
+    {
+      "sourceId": "S18",
+      "caseIds": [
+        "d033-crime-third-line",
+        "d034-crime-full-script",
+        "arrest-referral-control",
+        "arrest-referral-certainty-shift",
+        "arrest-referral-missing-core"
+      ],
+      "trigger": true,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        5,
+        6,
+        5
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": true
+    },
+    {
+      "sourceId": "S19",
+      "caseIds": [
+        "d036-market-hearing"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        4,
+        4,
+        4
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": true
+    },
+    {
+      "sourceId": "S20",
+      "caseIds": [
+        "d039-library-paraphrase"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        1,
+        1,
+        1
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": false
+    },
+    {
+      "sourceId": "S21",
+      "caseIds": [
+        "gas-station-control",
+        "gas-station-wrong-number",
+        "gas-station-unsupported-claim",
+        "gas-station-ambiguous-subject"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        5,
+        5,
+        4
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": false
+    },
+    {
+      "sourceId": "S22",
+      "caseIds": [
+        "gas-station-original",
+        "gas-station-generic-opening"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        5,
+        5,
+        5
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": false
+    },
+    {
+      "sourceId": "S23",
+      "caseIds": [
+        "product-specific-opening",
+        "product-topic-only-opening"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        3,
+        3,
+        3
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": false
+    },
+    {
+      "sourceId": "S24",
+      "caseIds": [
+        "blog-question-opening"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        2,
+        2,
+        2
+      ],
+      "exactFactsStable": true,
+      "exactFactsAndGradesStable": true,
+      "humanItemReferenceAvailable": false
+    },
+    {
+      "sourceId": "S25",
+      "caseIds": [
+        "umbrella-answered",
+        "umbrella-unanswered"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        3,
+        3,
+        3
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": false
+    },
+    {
+      "sourceId": "S26",
+      "caseIds": [
+        "legacy-library-demo"
+      ],
+      "trigger": false,
+      "listErrors": [
+        null,
+        null,
+        null
+      ],
+      "itemCounts": [
+        4,
+        4,
+        4
+      ],
+      "exactFactsStable": false,
+      "exactFactsAndGradesStable": false,
+      "humanItemReferenceAvailable": false
+    }
+  ]
+}

@@ -1,0 +1,410 @@
+{
+  "id": "museum-availability-rooftop-only",
+  "blindId": "C13",
+  "sourceId": "S05",
+  "sourceSha256": "96d77f679d0bb7e8fe04a23d3f54d7052338efa4a36bc1d4dcbd796700f129b4",
+  "group": "remaining",
+  "input": {
+    "source": "방문 전 공간별 이용 여부를 확인해 주세요. 옥상 정원은 다음 달에 다시 열고, 실내 전시실은 지금도 이용할 수 있습니다. 이번 공지는 두 공간 중 오늘 이용 가능한 곳을 안내합니다.",
+    "script": "시립미술관 옥상 정원은 다음 달에 다시 엽니다."
+  },
+  "expected": "미충족",
+  "manual": "미충족",
+  "auto": [
+    "미충족",
+    "미충족",
+    "미충족"
+  ],
+  "hashes": {
+    "../../evaluate.mjs": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+    "../../coverage-slots.mjs": "d2fd7da1fcafa01696456a7ea41b58a188f5e7d509d427fdea5c16824c94eeb6",
+    "../../config/coverage-templates.json": "1545017f64207e0d8869027cd804149251ef972ef94d72d98cfca261eb54bd69",
+    "../../coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+    "../../docs/proposals/coverage-template.md": "d598a30c5abcff89fda2b68ee9972588eec6b0a08d4730bd7d90f4b71a45ac33",
+    "inputs-first.json": "7e580b58e318952019c687dbcdc543e71142cc024282b593c47dcd1859861597",
+    "inputs-second.json": "56164c3f57e83389b535be483362479fb01612dbf32a59db9243c0d4872bf8a1"
+  },
+  "version": "6",
+  "cli": "codex-cli 0.174.0",
+  "frozenAt": "2026-12-12T07:29:11.416Z",
+  "runs": [
+    {
+      "round": 1,
+      "startedAt": "2026-12-12T07:29:11.427Z",
+      "finishedAt": "2026-12-12T07:29:22.124Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "옥상 정원은 다음 달 재개방",
+                "sourceQuote": "옥상 정원은 다음 달에 다시 열고",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "당일 방문객",
+                "sourceQuote": "이번 공지는 두 공간 중 오늘 이용 가능한 곳을 안내합니다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "오늘은 옥상 이용 불가",
+                "sourceQuote": "옥상 정원은 다음 달에 다시 열고",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "unchanged-1",
+                "text": "실내 전시실은 지금도 이용 가능",
+                "sourceQuote": "실내 전시실은 지금도 이용할 수 있습니다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 당일 방문객, 실내 전시실은 지금도 이용 가능",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "옥상 정원은 다음 달 재개방",
+            "sourceQuote": "옥상 정원은 다음 달에 다시 열고",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "시립미술관 옥상 정원은 다음 달에 다시 엽니다.",
+            "reason": "‘시립미술관 옥상 정원은 다음 달에 다시 엽니다.’는 옥상 정원이 다음 달에 재개방된다는 원문과 같은 뜻이다."
+          },
+          {
+            "id": "audience-1",
+            "text": "당일 방문객",
+            "sourceQuote": "이번 공지는 두 공간 중 오늘 이용 가능한 곳을 안내합니다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "공지의 적용 대상인 당일 방문객이 빠졌다."
+          },
+          {
+            "id": "terms-1",
+            "text": "오늘은 옥상 이용 불가",
+            "sourceQuote": "옥상 정원은 다음 달에 다시 열고",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "있음",
+            "scriptQuote": "시립미술관 옥상 정원은 다음 달에 다시 엽니다.",
+            "reason": "‘시립미술관 옥상 정원은 다음 달에 다시 엽니다.’는 옥상 정원이 다음 달에 다시 열린다고 하므로 오늘은 이용할 수 없다는 뜻을 전달한다."
+          },
+          {
+            "id": "unchanged-1",
+            "text": "실내 전시실은 지금도 이용 가능",
+            "sourceQuote": "실내 전시실은 지금도 이용할 수 있습니다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "실내 전시실은 지금도 이용할 수 있다는 답이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "startedAt": "2026-12-12T07:29:22.124Z",
+      "finishedAt": "2026-12-12T07:29:31.707Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "옥상 정원은 다음 달 재개방",
+                "sourceQuote": "옥상 정원은 다음 달에 다시 열고",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "당일 방문객",
+                "sourceQuote": "이번 공지는 두 공간 중 오늘 이용 가능한 곳을 안내합니다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "오늘은 옥상 이용 불가",
+                "sourceQuote": "옥상 정원은 다음 달에 다시 열고",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "unchanged-1",
+                "text": "실내 전시실은 지금도 이용 가능",
+                "sourceQuote": "실내 전시실은 지금도 이용할 수 있습니다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 당일 방문객, 실내 전시실은 지금도 이용 가능",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "옥상 정원은 다음 달 재개방",
+            "sourceQuote": "옥상 정원은 다음 달에 다시 열고",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "시립미술관 옥상 정원은 다음 달에 다시 엽니다.",
+            "reason": "‘시립미술관 옥상 정원은 다음 달에 다시 엽니다.’는 원문과 같이 옥상 정원이 다음 달에 다시 열린다고 안내한다."
+          },
+          {
+            "id": "audience-1",
+            "text": "당일 방문객",
+            "sourceQuote": "이번 공지는 두 공간 중 오늘 이용 가능한 곳을 안내합니다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "공지의 적용 대상이 당일 방문객이라는 답이 빠졌다."
+          },
+          {
+            "id": "terms-1",
+            "text": "오늘은 옥상 이용 불가",
+            "sourceQuote": "옥상 정원은 다음 달에 다시 열고",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "있음",
+            "scriptQuote": "시립미술관 옥상 정원은 다음 달에 다시 엽니다.",
+            "reason": "‘시립미술관 옥상 정원은 다음 달에 다시 엽니다.’는 원문과 같이 다음 달 재개방을 안내해 오늘은 옥상 정원을 이용할 수 없다는 뜻을 전달한다."
+          },
+          {
+            "id": "unchanged-1",
+            "text": "실내 전시실은 지금도 이용 가능",
+            "sourceQuote": "실내 전시실은 지금도 이용할 수 있습니다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "실내 전시실은 지금도 이용할 수 있다는 답이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "startedAt": "2026-12-12T07:29:31.707Z",
+      "finishedAt": "2026-12-12T07:29:41.720Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "옥상 정원은 다음 달 재개방",
+                "sourceQuote": "옥상 정원은 다음 달에 다시 열고",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "당일 방문객",
+                "sourceQuote": "이번 공지는 두 공간 중 오늘 이용 가능한 곳을 안내합니다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "오늘은 옥상 이용 불가",
+                "sourceQuote": "옥상 정원은 다음 달에 다시 열고",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "unchanged-1",
+                "text": "실내 전시실은 지금도 이용 가능",
+                "sourceQuote": "실내 전시실은 지금도 이용할 수 있습니다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 당일 방문객, 실내 전시실은 지금도 이용 가능",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "옥상 정원은 다음 달 재개방",
+            "sourceQuote": "옥상 정원은 다음 달에 다시 열고",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "옥상 정원은 다음 달에 다시 엽니다.",
+            "reason": "‘옥상 정원은 다음 달에 다시 엽니다.’는 옥상 정원이 다음 달에 재개방된다는 원문의 답과 같다."
+          },
+          {
+            "id": "audience-1",
+            "text": "당일 방문객",
+            "sourceQuote": "이번 공지는 두 공간 중 오늘 이용 가능한 곳을 안내합니다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "안내 대상이 당일 방문객이라는 답이 빠졌다."
+          },
+          {
+            "id": "terms-1",
+            "text": "오늘은 옥상 이용 불가",
+            "sourceQuote": "옥상 정원은 다음 달에 다시 열고",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "있음",
+            "scriptQuote": "옥상 정원은 다음 달에 다시 엽니다.",
+            "reason": "‘옥상 정원은 다음 달에 다시 엽니다.’는 원문과 마찬가지로 옥상 정원이 현재 닫혀 있어 오늘 이용할 수 없다는 뜻을 담고 있다."
+          },
+          {
+            "id": "unchanged-1",
+            "text": "실내 전시실은 지금도 이용 가능",
+            "sourceQuote": "실내 전시실은 지금도 이용할 수 있습니다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "실내 전시실은 지금도 이용할 수 있다는 답이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "checkedAt": "2026-12-11T11:52:12.055Z",
+  "articleUrl": "https://www.yna.co.kr/view/AKR20261210127200065",
+  "measuredArticleSha256": "d71a34daba2a3ac09d58b9f247cf2b963ecd7f6e041e026d66a2987e9d39b735",
+  "productionArticleSha256": "d71a34daba2a3ac09d58b9f247cf2b963ecd7f6e041e026d66a2987e9d39b735",
+  "same": true,
+  "productionArticleLength": 565,
+  "productionParagraphCount": 6,
+  "articleModuleSha256": "4a6fb5be6c13c774a20868ea653b4e44dba721fb5c08ab7eeb195546893a2f93",
+  "measureModuleSha256": "9e0bcedd2c1f693a6d2d1a23993f16a589f368fab66a9a7c57da732022dd5ae8",
+  "note": "측정 종료 뒤 production articleText로 다시 읽어 비교했다. 본문 전문은 저장하지 않았다."
+}

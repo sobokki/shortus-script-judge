@@ -1,0 +1,28 @@
+{
+  "case_id": "shortus-004-acquittal",
+  "source_note": "사용자가 대화에서 제공한 쇼더스 스튜디오 캡처의 네 장면에서 대사 및 표시 시간을 그대로 옮겼다. 화면에 전체 러닝타임은 없어서 네 장면의 표시 시간을 합산했다. 길이 검증용 표본이다.",
+  "article_url": "https://www.yna.co.kr/view/AKR20261210127200065?section=society/all&site=hot_news_view_swipe01",
+  "summed_displayed_seconds": 21,
+  "sections": [
+    {
+      "role": "훅",
+      "text": "쉬던 화물차 기사가 대기실에서 친 화투로 법정에 섰어요.",
+      "duration_seconds": 4.4
+    },
+    {
+      "role": "포인트",
+      "text": "인천지법 김현숙 판사는 10일 60대 기사의 무죄 선고를 밝혔습니다.",
+      "duration_seconds": 5.4
+    },
+    {
+      "role": "포인트",
+      "text": "판돈 6만6천900원은 지나치게 많다고 보기 어렵다는 판단이었죠.",
+      "duration_seconds": 5.1
+    },
+    {
+      "role": "행동 유도",
+      "text": "오래 함께 일한 동료 관계 등도 고려해 위법하지 않은 일시적 오락으로 봤대요.",
+      "duration_seconds": 6.1
+    }
+  ]
+}

@@ -1,0 +1,1085 @@
+{
+  "mainFinishedAt": "2026-12-11T11:51:09.483Z",
+  "additionalFinishedAt": "2026-12-11T11:51:09.483Z",
+  "fixtureSha256": "4325b021edf8256e66f5955e85ccd6569f20c3307fe8d0b907f0b6704a6238dd",
+  "directedFixtureSha256": "b830a9ca4b78c0b0dbee3c551cdc692e7a165b8ecb9d3ce66b5aec57f37c5c6d",
+  "configSha256": "25534a353901697636e7aaf866cc6d71c6f96befdda64ddc69d01470c25b0cce",
+  "main": {
+    "all": {
+      "cases": 50,
+      "runs": 150,
+      "labeledCases": 33,
+      "expectedComparisons": 99,
+      "definite": 144,
+      "correct": 59,
+      "falsePass": 0,
+      "falseFail": 35,
+      "review": 0,
+      "unevaluated": 6,
+      "stableValidCases": 43,
+      "caseStatuses": [
+        {
+          "id": "d009-library-proposal",
+          "expected": null,
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        },
+        {
+          "id": "d009-library-confirmed",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            null
+          ]
+        },
+        {
+          "id": "d010-library-agenda",
+          "expected": "충족",
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        },
+        {
+          "id": "d010-library-meeting-only",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "d012-prison-expert-scene",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "d023-prison-original",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "d023-prison-official-designation",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "d023-prison-arrested",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "d023-prison-last-scene",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "museum-main-only",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "museum-secondary-only",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "museum-ambiguous-destination",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "museum-availability-rooftop-only",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "museum-availability-both",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "festival-rescheduled",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "festival-rebooking-omitted",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "festival-rebooking-explained",
+          "expected": "충족",
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        },
+        {
+          "id": "ten-topics-sports",
+          "expected": "충족",
+          "statuses": [
+            "충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-app-update",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-science",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            null,
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-returns",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-music",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-bikeshare",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-cooking",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            null,
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-wildlife",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-accessibility",
+          "expected": "미충족",
+          "statuses": [
+            null,
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-scholarship",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "d033-crime-third-line",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "d034-crime-full-script",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "d036-market-hearing",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "d039-library-paraphrase",
+          "expected": "충족",
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        },
+        {
+          "id": "gas-station-control",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "gas-station-wrong-number",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            null,
+            "미충족"
+          ]
+        },
+        {
+          "id": "gas-station-unsupported-claim",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "gas-station-ambiguous-subject",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "prison-escape-control",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "prison-escape-wrong-person",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "prison-escape-side-detail-only",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "prison-escape-paraphrase",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            null,
+            "미충족"
+          ]
+        },
+        {
+          "id": "arrest-referral-control",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "arrest-referral-certainty-shift",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "arrest-referral-missing-core",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "gas-station-original",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "gas-station-generic-opening",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "product-specific-opening",
+          "expected": null,
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        },
+        {
+          "id": "product-topic-only-opening",
+          "expected": null,
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        },
+        {
+          "id": "blog-question-opening",
+          "expected": null,
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        },
+        {
+          "id": "umbrella-answered",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "umbrella-unanswered",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "legacy-library-demo",
+          "expected": null,
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        }
+      ]
+    },
+    "trigger": {
+      "cases": 16,
+      "runs": 48,
+      "labeledCases": 10,
+      "expectedComparisons": 30,
+      "definite": 45,
+      "correct": 13,
+      "falsePass": 0,
+      "falseFail": 14,
+      "review": 0,
+      "unevaluated": 3,
+      "stableValidCases": 13,
+      "caseStatuses": [
+        {
+          "id": "d012-prison-expert-scene",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "d023-prison-original",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "d023-prison-official-designation",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "d023-prison-arrested",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "d023-prison-last-scene",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-cooking",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            null,
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-accessibility",
+          "expected": "미충족",
+          "statuses": [
+            null,
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "d033-crime-third-line",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "d034-crime-full-script",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "prison-escape-control",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "prison-escape-wrong-person",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "prison-escape-side-detail-only",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "prison-escape-paraphrase",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            null,
+            "미충족"
+          ]
+        },
+        {
+          "id": "arrest-referral-control",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "arrest-referral-certainty-shift",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "arrest-referral-missing-core",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        }
+      ]
+    },
+    "nonTrigger": {
+      "cases": 34,
+      "runs": 102,
+      "labeledCases": 23,
+      "expectedComparisons": 69,
+      "definite": 99,
+      "correct": 46,
+      "falsePass": 0,
+      "falseFail": 21,
+      "review": 0,
+      "unevaluated": 3,
+      "stableValidCases": 30,
+      "caseStatuses": [
+        {
+          "id": "d009-library-proposal",
+          "expected": null,
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        },
+        {
+          "id": "d009-library-confirmed",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            null
+          ]
+        },
+        {
+          "id": "d010-library-agenda",
+          "expected": "충족",
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        },
+        {
+          "id": "d010-library-meeting-only",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "museum-main-only",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "museum-secondary-only",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "museum-ambiguous-destination",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "museum-availability-rooftop-only",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "museum-availability-both",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "festival-rescheduled",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "festival-rebooking-omitted",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "festival-rebooking-explained",
+          "expected": "충족",
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        },
+        {
+          "id": "ten-topics-sports",
+          "expected": "충족",
+          "statuses": [
+            "충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-app-update",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-science",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            null,
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-returns",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-music",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-bikeshare",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-wildlife",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "ten-topics-scholarship",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "d036-market-hearing",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "d039-library-paraphrase",
+          "expected": "충족",
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        },
+        {
+          "id": "gas-station-control",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "gas-station-wrong-number",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            null,
+            "미충족"
+          ]
+        },
+        {
+          "id": "gas-station-unsupported-claim",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "gas-station-ambiguous-subject",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "gas-station-original",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "gas-station-generic-opening",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "product-specific-opening",
+          "expected": null,
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        },
+        {
+          "id": "product-topic-only-opening",
+          "expected": null,
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        },
+        {
+          "id": "blog-question-opening",
+          "expected": null,
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        },
+        {
+          "id": "umbrella-answered",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "umbrella-unanswered",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "legacy-library-demo",
+          "expected": null,
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        }
+      ]
+    }
+  },
+  "additional": {
+    "directed": {
+      "cases": 7,
+      "runs": 21,
+      "labeledCases": 7,
+      "expectedComparisons": 21,
+      "definite": 21,
+      "correct": 15,
+      "falsePass": 0,
+      "falseFail": 6,
+      "review": 0,
+      "unevaluated": 0,
+      "stableValidCases": 7,
+      "caseStatuses": [
+        {
+          "id": "directed-price-missing-table",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "directed-product-unsupported-price",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "directed-app-fee-and-feature",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "directed-sport-ancillary-time",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "directed-sport-wrong-score",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "directed-library-undecided-both",
+          "expected": "미충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        },
+        {
+          "id": "directed-library-undecided-preserved",
+          "expected": "충족",
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        }
+      ]
+    },
+    "descriptive": {
+      "cases": 4,
+      "runs": 12,
+      "labeledCases": 0,
+      "expectedComparisons": 0,
+      "definite": 11,
+      "correct": 0,
+      "falsePass": 0,
+      "falseFail": 0,
+      "review": 0,
+      "unevaluated": 1,
+      "stableValidCases": 3,
+      "caseStatuses": [
+        {
+          "id": "descriptive-repetition-same-fact",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            null
+          ]
+        },
+        {
+          "id": "descriptive-repetition-new-condition",
+          "expected": null,
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        },
+        {
+          "id": "descriptive-repetition-hook-reason",
+          "expected": null,
+          "statuses": [
+            "충족",
+            "충족",
+            "충족"
+          ]
+        },
+        {
+          "id": "descriptive-shortus-004-acquittal",
+          "expected": null,
+          "statuses": [
+            "미충족",
+            "미충족",
+            "미충족"
+          ]
+        }
+      ]
+    }
+  }
+}

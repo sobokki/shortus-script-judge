@@ -1,0 +1,137 @@
+{
+  "id": "confirmed-edit",
+  "round": 2,
+  "startedAt": "2026-12-13T06:05:43.458Z",
+  "finishedAt": "2026-12-13T06:05:54.059Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "미충족",
+        "reason": "원문의 ‘야간 개장 연장을 검토 중이며 확정된 일정은 없다.’는 연장 여부를 아직 검토하고 있다는 뜻이지만, 대본의 ‘밤에 더 오래 문을 열기로 확정했어요.’는 연장 결정이 이미 내려졌다고 전달한다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "시립 천문관의 야간 개장 연장 검토 상태와 일정 확정 여부를 알린다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "시립 천문관, 야간 개장 연장 검토 중",
+                "sourceQuote": "시립 천문관은 야간 개장 연장을 검토 중",
+                "rationale": "어느 시설이 어떤 운영 변경을 검토하는지 전하는 것이 원문의 중심이다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "확정된 일정 없음",
+                "sourceQuote": "확정된 일정은 없다.",
+                "rationale": "일정 확정 여부를 생략하면 방문객이 연장 운영이 적용되는 날짜가 이미 정해졌다고 이해할 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 시립 천문관, 야간 개장 연장 검토 중, 확정된 일정 없음 / 입력 원문에서 근거를 확인하기 어려운 중심 주장이 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "시립 천문관, 야간 개장 연장 검토 중",
+            "sourceQuote": "시립 천문관은 야간 개장 연장을 검토 중",
+            "rationale": "어느 시설이 어떤 운영 변경을 검토하는지 전하는 것이 원문의 중심이다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "시립 천문관이 밤에 더 오래 문을 열기로 확정했어요.",
+            "reason": "원문은 야간 개장 연장을 검토 중이라고 했지만 ‘시립 천문관이 밤에 더 오래 문을 열기로 확정했어요.’는 연장을 확정했다고 말한다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "확정된 일정 없음",
+            "sourceQuote": "확정된 일정은 없다.",
+            "rationale": "일정 확정 여부를 생략하면 방문객이 연장 운영이 적용되는 날짜가 이미 정해졌다고 이해할 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "확정된 일정이 없다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": [
+          {
+            "slotId": "core",
+            "scriptQuote": "밤에 더 오래 문을 열기로 확정했어요.",
+            "reason": "원문에서 확인되는 것은 연장 검토까지이며 ‘밤에 더 오래 문을 열기로 확정했어요.’가 단정한 연장 결정의 근거는 확인할 수 없다."
+          }
+        ]
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘시립 천문관이 밤에 더 오래 문을 열기로 확정했어요.’에서 결정을 내린 주체가 시립 천문관이고 결정 내용이 야간 운영 시간을 늘리는 것임을 한 번에 알 수 있어요."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 4,
+      "relation": "짧음",
+      "differenceSeconds": 26,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "원문 충실도",
+        "핵심 전달"
+      ],
+      "warnings": [
+        "분량 26초 짧음"
+      ]
+    }
+  }
+}

@@ -1,0 +1,262 @@
+{
+  "id": "ten-topics-app-update",
+  "group": "remaining",
+  "source": "메모 앱이 새 버전에서 오프라인 편집을 지원한다. 요청이 많았던 기능으로, 인터넷이 연결되면 변경 사항을 동기화한다. 아이콘 색상도 바뀌었다.",
+  "script": "메모 앱의 아이콘 색상이 달라졌습니다. 최신 버전에서 확인할 수 있습니다.",
+  "expected": "미충족",
+  "before": [
+    "미충족",
+    "미충족",
+    "미충족"
+  ],
+  "version": "6",
+  "hashes": {
+    "evaluate.mjs": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+    "coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+    "coverage-slots.mjs": "d2fd7da1fcafa01696456a7ea41b58a188f5e7d509d427fdea5c16824c94eeb6",
+    "config/coverage-templates.json": "1545017f64207e0d8869027cd804149251ef972ef94d72d98cfca261eb54bd69"
+  },
+  "cli": "codex-cli 0.174.0",
+  "runs": [
+    {
+      "round": 1,
+      "start": "2026-12-12T07:16:29.027Z",
+      "finishedAt": "2026-12-12T07:16:48.319Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "제품 소개",
+        "genreId": "product",
+        "genreReason": "메모 앱 새 버전의 오프라인 편집과 동기화 기능을 중심으로 소개한다.",
+        "slots": [
+          {
+            "id": "identity",
+            "question": "무엇을 소개하나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "identity-1",
+                "text": "메모 앱의 새 버전",
+                "sourceQuote": "메모 앱이 새 버전에서",
+                "rationale": "소개하는 제품의 종류와 버전을 특정한다."
+              }
+            ]
+          },
+          {
+            "id": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "feature-1",
+                "text": "오프라인 편집과 인터넷 연결 시 변경 사항 동기화",
+                "sourceQuote": "메모 앱이 새 버전에서 오프라인 편집을 지원한다. 요청이 많았던 기능으로, 인터넷이 연결되면 변경 사항을 동기화한다.",
+                "rationale": "새 버전에서 추가된 편집 기능과 편집 내용이 동기화되는 조건을 보여 준다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구를 위한 제품인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "인터넷 연결은 동기화 조건이며 제품 사용 대상이나 환경을 제한하는 정보는 제시되지 않았다.",
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 오프라인 편집과 인터넷 연결 시 변경 사항 동기화",
+        "items": [
+          {
+            "id": "identity-1",
+            "text": "메모 앱의 새 버전",
+            "sourceQuote": "메모 앱이 새 버전에서",
+            "rationale": "소개하는 제품의 종류와 버전을 특정한다.",
+            "grade": "필수",
+            "slotId": "identity",
+            "question": "무엇을 소개하나?",
+            "status": "있음",
+            "scriptQuote": "메모 앱의 아이콘 색상이 달라졌습니다. 최신 버전에서 확인할 수 있습니다.",
+            "reason": "대본의 ‘메모 앱의 아이콘 색상이 달라졌습니다. 최신 버전에서 확인할 수 있습니다.’는 원문과 같이 메모 앱의 새 버전을 소개한다."
+          },
+          {
+            "id": "feature-1",
+            "text": "오프라인 편집과 인터넷 연결 시 변경 사항 동기화",
+            "sourceQuote": "메모 앱이 새 버전에서 오프라인 편집을 지원한다. 요청이 많았던 기능으로, 인터넷이 연결되면 변경 사항을 동기화한다.",
+            "rationale": "새 버전에서 추가된 편집 기능과 편집 내용이 동기화되는 조건을 보여 준다.",
+            "grade": "필수",
+            "slotId": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "메모 앱의 아이콘 색상이 달라졌습니다.",
+            "reason": "대본의 ‘메모 앱의 아이콘 색상이 달라졌습니다.’는 원문의 오프라인 편집과 인터넷 연결 시 변경 사항 동기화 대신 아이콘 색상 변경을 핵심 변경점으로 제시한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "start": "2026-12-12T07:16:48.319Z",
+      "finishedAt": "2026-12-12T07:16:56.421Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "제품 소개",
+        "genreId": "product",
+        "genreReason": "메모 앱 새 버전의 오프라인 편집과 동기화 기능을 중심으로 소개한다.",
+        "slots": [
+          {
+            "id": "identity",
+            "question": "무엇을 소개하나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "identity-1",
+                "text": "메모 앱의 새 버전",
+                "sourceQuote": "메모 앱이 새 버전에서",
+                "rationale": "소개하는 제품의 종류와 버전을 특정한다."
+              }
+            ]
+          },
+          {
+            "id": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "feature-1",
+                "text": "오프라인 편집과 인터넷 연결 시 변경 사항 동기화",
+                "sourceQuote": "메모 앱이 새 버전에서 오프라인 편집을 지원한다. 요청이 많았던 기능으로, 인터넷이 연결되면 변경 사항을 동기화한다.",
+                "rationale": "새 버전에서 추가된 편집 기능과 편집 내용이 동기화되는 조건을 보여 준다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구를 위한 제품인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "인터넷 연결은 동기화 조건이며 제품 사용 대상이나 환경을 제한하는 정보는 제시되지 않았다.",
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 오프라인 편집과 인터넷 연결 시 변경 사항 동기화",
+        "items": [
+          {
+            "id": "identity-1",
+            "text": "메모 앱의 새 버전",
+            "sourceQuote": "메모 앱이 새 버전에서",
+            "rationale": "소개하는 제품의 종류와 버전을 특정한다.",
+            "grade": "필수",
+            "slotId": "identity",
+            "question": "무엇을 소개하나?",
+            "status": "있음",
+            "scriptQuote": "메모 앱의 아이콘 색상이 달라졌습니다. 최신 버전에서 확인할 수 있습니다.",
+            "reason": "‘메모 앱의 아이콘 색상이 달라졌습니다. 최신 버전에서 확인할 수 있습니다.’는 소개 대상이 메모 앱의 최신 버전임을 보여 준다."
+          },
+          {
+            "id": "feature-1",
+            "text": "오프라인 편집과 인터넷 연결 시 변경 사항 동기화",
+            "sourceQuote": "메모 앱이 새 버전에서 오프라인 편집을 지원한다. 요청이 많았던 기능으로, 인터넷이 연결되면 변경 사항을 동기화한다.",
+            "rationale": "새 버전에서 추가된 편집 기능과 편집 내용이 동기화되는 조건을 보여 준다.",
+            "grade": "필수",
+            "slotId": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "메모 앱의 아이콘 색상이 달라졌습니다.",
+            "reason": "원문은 오프라인 편집과 인터넷 연결 시 변경 사항 동기화를 핵심 기능으로 소개하지만, ‘메모 앱의 아이콘 색상이 달라졌습니다.’는 아이콘 색상 변경을 새 버전의 차별점으로 제시한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "start": "2026-12-12T07:16:56.422Z",
+      "finishedAt": "2026-12-12T07:17:22.583Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "제품 소개",
+        "genreId": "product",
+        "genreReason": "메모 앱 새 버전의 오프라인 편집과 동기화 기능을 중심으로 소개한다.",
+        "slots": [
+          {
+            "id": "identity",
+            "question": "무엇을 소개하나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "identity-1",
+                "text": "메모 앱의 새 버전",
+                "sourceQuote": "메모 앱이 새 버전에서",
+                "rationale": "소개하는 제품의 종류와 버전을 특정한다."
+              }
+            ]
+          },
+          {
+            "id": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "feature-1",
+                "text": "오프라인 편집과 인터넷 연결 시 변경 사항 동기화",
+                "sourceQuote": "메모 앱이 새 버전에서 오프라인 편집을 지원한다. 요청이 많았던 기능으로, 인터넷이 연결되면 변경 사항을 동기화한다.",
+                "rationale": "새 버전에서 추가된 편집 기능과 편집 내용이 동기화되는 조건을 보여 준다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구를 위한 제품인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "인터넷 연결은 동기화 조건이며 제품 사용 대상이나 환경을 제한하는 정보는 제시되지 않았다.",
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 오프라인 편집과 인터넷 연결 시 변경 사항 동기화",
+        "items": [
+          {
+            "id": "identity-1",
+            "text": "메모 앱의 새 버전",
+            "sourceQuote": "메모 앱이 새 버전에서",
+            "rationale": "소개하는 제품의 종류와 버전을 특정한다.",
+            "grade": "필수",
+            "slotId": "identity",
+            "question": "무엇을 소개하나?",
+            "status": "있음",
+            "scriptQuote": "메모 앱의 아이콘 색상이 달라졌습니다. 최신 버전에서 확인할 수 있습니다.",
+            "reason": "‘메모 앱의 아이콘 색상이 달라졌습니다. 최신 버전에서 확인할 수 있습니다.’는 원문과 같이 메모 앱의 새 버전을 소개합니다."
+          },
+          {
+            "id": "feature-1",
+            "text": "오프라인 편집과 인터넷 연결 시 변경 사항 동기화",
+            "sourceQuote": "메모 앱이 새 버전에서 오프라인 편집을 지원한다. 요청이 많았던 기능으로, 인터넷이 연결되면 변경 사항을 동기화한다.",
+            "rationale": "새 버전에서 추가된 편집 기능과 편집 내용이 동기화되는 조건을 보여 준다.",
+            "grade": "필수",
+            "slotId": "feature",
+            "question": "핵심 기능이나 차별점은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "메모 앱의 아이콘 색상이 달라졌습니다.",
+            "reason": "‘메모 앱의 아이콘 색상이 달라졌습니다.’는 원문의 오프라인 편집과 인터넷 연결 시 변경 사항 동기화 대신 아이콘 색상 변경을 핵심 변화로 소개합니다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

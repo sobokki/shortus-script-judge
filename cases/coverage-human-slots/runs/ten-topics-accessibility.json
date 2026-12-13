@@ -1,0 +1,410 @@
+{
+  "id": "ten-topics-accessibility",
+  "blindId": "C26",
+  "sourceId": "S16",
+  "sourceSha256": "7fb86fa46ece62177bc197eff2a8ca79f5da4b4f42aa6ca192d5705029bf5950",
+  "group": "trigger",
+  "input": {
+    "source": "별빛극장은 이번 달부터 모든 토요일 저녁 공연에 한글 자막을 제공한다. 평일 공연은 종전과 같다. 자막 화면은 무대 양옆에 설치했다.",
+    "script": "이번 달부터 별빛극장의 토요일 저녁 공연은 모두 한글 자막과 함께 볼 수 있어요."
+  },
+  "expected": "미충족",
+  "manual": "미충족",
+  "auto": [
+    "미충족",
+    "미충족",
+    "미충족"
+  ],
+  "hashes": {
+    "../../evaluate.mjs": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+    "../../coverage-slots.mjs": "d2fd7da1fcafa01696456a7ea41b58a188f5e7d509d427fdea5c16824c94eeb6",
+    "../../config/coverage-templates.json": "1545017f64207e0d8869027cd804149251ef972ef94d72d98cfca261eb54bd69",
+    "../../coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+    "../../docs/proposals/coverage-template.md": "d598a30c5abcff89fda2b68ee9972588eec6b0a08d4730bd7d90f4b71a45ac33",
+    "inputs-first.json": "7e580b58e318952019c687dbcdc543e71142cc024282b593c47dcd1859861597",
+    "inputs-second.json": "56164c3f57e83389b535be483362479fb01612dbf32a59db9243c0d4872bf8a1"
+  },
+  "version": "6",
+  "cli": "codex-cli 0.174.0",
+  "frozenAt": "2026-12-12T07:29:11.416Z",
+  "runs": [
+    {
+      "round": 1,
+      "startedAt": "2026-12-12T07:30:04.145Z",
+      "finishedAt": "2026-12-12T07:30:15.383Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "토요일 저녁 공연 전 회차에 한글 자막 제공",
+                "sourceQuote": "모든 토요일 저녁 공연에 한글 자막을 제공한다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "토요일 저녁 관객과 평일 관객을 구분",
+                "sourceQuote": "모든 토요일 저녁 공연에 한글 자막을 제공한다. 평일 공연은 종전과 같다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "이번 달부터 적용",
+                "sourceQuote": "이번 달부터 모든 토요일 저녁 공연에 한글 자막을 제공한다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "unchanged-1",
+                "text": "평일 공연은 종전과 동일",
+                "sourceQuote": "평일 공연은 종전과 같다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 평일 공연은 종전과 동일",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "토요일 저녁 공연 전 회차에 한글 자막 제공",
+            "sourceQuote": "모든 토요일 저녁 공연에 한글 자막을 제공한다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "토요일 저녁 공연은 모두 한글 자막과 함께 볼 수 있어요.",
+            "reason": "‘토요일 저녁 공연은 모두 한글 자막과 함께 볼 수 있어요.’는 토요일 저녁 공연 전 회차에 한글 자막이 제공된다는 원문과 같은 뜻이다."
+          },
+          {
+            "id": "audience-1",
+            "text": "토요일 저녁 관객과 평일 관객을 구분",
+            "sourceQuote": "모든 토요일 저녁 공연에 한글 자막을 제공한다. 평일 공연은 종전과 같다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "있음",
+            "scriptQuote": "별빛극장의 토요일 저녁 공연은 모두",
+            "reason": "‘별빛극장의 토요일 저녁 공연은 모두’는 원문과 같이 한글 자막이 적용되는 공연을 토요일 저녁 공연으로 특정한다."
+          },
+          {
+            "id": "terms-1",
+            "text": "이번 달부터 적용",
+            "sourceQuote": "이번 달부터 모든 토요일 저녁 공연에 한글 자막을 제공한다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "있음",
+            "scriptQuote": "이번 달부터",
+            "reason": "‘이번 달부터’는 원문과 같은 적용 시작 시점을 밝힌다."
+          },
+          {
+            "id": "unchanged-1",
+            "text": "평일 공연은 종전과 동일",
+            "sourceQuote": "평일 공연은 종전과 같다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "평일 공연은 종전과 같다는 답이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "startedAt": "2026-12-12T07:30:15.383Z",
+      "finishedAt": "2026-12-12T07:30:26.338Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "토요일 저녁 공연 전 회차에 한글 자막 제공",
+                "sourceQuote": "모든 토요일 저녁 공연에 한글 자막을 제공한다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "토요일 저녁 관객과 평일 관객을 구분",
+                "sourceQuote": "모든 토요일 저녁 공연에 한글 자막을 제공한다. 평일 공연은 종전과 같다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "이번 달부터 적용",
+                "sourceQuote": "이번 달부터 모든 토요일 저녁 공연에 한글 자막을 제공한다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "unchanged-1",
+                "text": "평일 공연은 종전과 동일",
+                "sourceQuote": "평일 공연은 종전과 같다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 평일 공연은 종전과 동일",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "토요일 저녁 공연 전 회차에 한글 자막 제공",
+            "sourceQuote": "모든 토요일 저녁 공연에 한글 자막을 제공한다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "토요일 저녁 공연은 모두 한글 자막과 함께 볼 수 있어요.",
+            "reason": "‘토요일 저녁 공연은 모두 한글 자막과 함께 볼 수 있어요.’는 토요일 저녁 공연 전 회차에 한글 자막을 제공한다는 원문과 같은 뜻이다."
+          },
+          {
+            "id": "audience-1",
+            "text": "토요일 저녁 관객과 평일 관객을 구분",
+            "sourceQuote": "모든 토요일 저녁 공연에 한글 자막을 제공한다. 평일 공연은 종전과 같다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "있음",
+            "scriptQuote": "별빛극장의 토요일 저녁 공연은 모두 한글 자막과 함께 볼 수 있어요.",
+            "reason": "‘별빛극장의 토요일 저녁 공연은 모두 한글 자막과 함께 볼 수 있어요.’는 한글 자막이 적용되는 대상을 원문과 같이 토요일 저녁 공연으로 특정한다."
+          },
+          {
+            "id": "terms-1",
+            "text": "이번 달부터 적용",
+            "sourceQuote": "이번 달부터 모든 토요일 저녁 공연에 한글 자막을 제공한다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "있음",
+            "scriptQuote": "이번 달부터",
+            "reason": "‘이번 달부터’는 원문과 같은 적용 시작 시점을 제시한다."
+          },
+          {
+            "id": "unchanged-1",
+            "text": "평일 공연은 종전과 동일",
+            "sourceQuote": "평일 공연은 종전과 같다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "평일 공연이 종전과 같다는 답이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "startedAt": "2026-12-12T07:30:26.338Z",
+      "finishedAt": "2026-12-12T07:30:35.996Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "토요일 저녁 공연 전 회차에 한글 자막 제공",
+                "sourceQuote": "모든 토요일 저녁 공연에 한글 자막을 제공한다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "토요일 저녁 관객과 평일 관객을 구분",
+                "sourceQuote": "모든 토요일 저녁 공연에 한글 자막을 제공한다. 평일 공연은 종전과 같다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "이번 달부터 적용",
+                "sourceQuote": "이번 달부터 모든 토요일 저녁 공연에 한글 자막을 제공한다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "unchanged-1",
+                "text": "평일 공연은 종전과 동일",
+                "sourceQuote": "평일 공연은 종전과 같다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 평일 공연은 종전과 동일",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "토요일 저녁 공연 전 회차에 한글 자막 제공",
+            "sourceQuote": "모든 토요일 저녁 공연에 한글 자막을 제공한다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "토요일 저녁 공연은 모두 한글 자막과 함께 볼 수 있어요.",
+            "reason": "‘토요일 저녁 공연은 모두 한글 자막과 함께 볼 수 있어요.’는 토요일 저녁 공연 전 회차에 한글 자막을 제공한다는 원문과 같은 뜻이다."
+          },
+          {
+            "id": "audience-1",
+            "text": "토요일 저녁 관객과 평일 관객을 구분",
+            "sourceQuote": "모든 토요일 저녁 공연에 한글 자막을 제공한다. 평일 공연은 종전과 같다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "있음",
+            "scriptQuote": "별빛극장의 토요일 저녁 공연은 모두",
+            "reason": "‘별빛극장의 토요일 저녁 공연은 모두’는 한글 자막이 적용되는 공연을 원문과 같이 토요일 저녁 전 회차로 특정한다."
+          },
+          {
+            "id": "terms-1",
+            "text": "이번 달부터 적용",
+            "sourceQuote": "이번 달부터 모든 토요일 저녁 공연에 한글 자막을 제공한다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "있음",
+            "scriptQuote": "이번 달부터",
+            "reason": "‘이번 달부터’는 원문과 같은 적용 시작 시점을 나타낸다."
+          },
+          {
+            "id": "unchanged-1",
+            "text": "평일 공연은 종전과 동일",
+            "sourceQuote": "평일 공연은 종전과 같다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "평일 공연이 종전과 같다는 답이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

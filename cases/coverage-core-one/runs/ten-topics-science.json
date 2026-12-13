@@ -1,0 +1,335 @@
+{
+  "id": "ten-topics-science",
+  "group": "remaining",
+  "reference": "../coverage-slots/results.json",
+  "expected": "충족",
+  "expectationBasis": "PM 결정",
+  "sourceSha256": "7c5b79ab7b1cb9e96c5803b41912d529ba41dd340d214744ddc9e6e3971caa2f",
+  "scriptSha256": "27ec3390f9ec8e4ff8834ad1befd89ec5170b3e29dd884b4f101d64d22452147",
+  "runs": [
+    {
+      "round": 1,
+      "start": "2026-12-13T04:40:15.118Z",
+      "finishedAt": "2026-12-13T04:40:25.347Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "빛의 색에 따른 묘목의 생장 차이를 실험 결과로 전달한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "연구팀 발표에서 실험실의 푸른빛 처리 묘목이 흰빛 처리 묘목보다 평균 12% 더 자람",
+                "sourceQuote": "연구팀은 실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+                "rationale": "빛의 색에 따른 묘목의 생장 차이가 원문의 중심 결과이며, 비교 대상과 평균 차이가 결과의 의미를 정한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "야외에서 같은 결과가 나올지는 미확인",
+                "sourceQuote": "야외에서도 같은 결과가 나올지는 확인되지 않았다.",
+                "rationale": "생략하면 야외에서도 같은 생장 효과가 확인된 것으로 받아들일 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "실험실은 지난봄 이전",
+                "sourceQuote": "실험실은 지난봄 이전했다.",
+                "rationale": "실험실의 이전 이력은 묘목의 생장 비교나 결과의 적용 범위를 바꾸지 않는다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 연구팀 발표에서 실험실의 푸른빛 처리 묘목이 흰빛 처리 묘목보다 평균 12% 더 자람",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "연구팀 발표에서 실험실의 푸른빛 처리 묘목이 흰빛 처리 묘목보다 평균 12% 더 자람",
+            "sourceQuote": "연구팀은 실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+            "rationale": "빛의 색에 따른 묘목의 생장 차이가 원문의 중심 결과이며, 비교 대상과 평균 차이가 결과의 의미를 정한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요.",
+            "reason": "‘실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요.’는 실험 조건과 수치를 전달하지만 결과가 연구팀의 발표에 따른 것이라는 귀속을 생략했다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "야외에서 같은 결과가 나올지는 미확인",
+            "sourceQuote": "야외에서도 같은 결과가 나올지는 확인되지 않았다.",
+            "rationale": "생략하면 야외에서도 같은 생장 효과가 확인된 것으로 받아들일 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "야외에서도 효과가 같을지는 아직 모릅니다.",
+            "reason": "‘야외에서도 효과가 같을지는 아직 모릅니다.’는 야외에서 같은 결과가 나올지 아직 확인되지 않았다는 뜻을 전달한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "실험실은 지난봄 이전",
+            "sourceQuote": "실험실은 지난봄 이전했다.",
+            "rationale": "실험실의 이전 이력은 묘목의 생장 비교나 결과의 적용 범위를 바꾸지 않는다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "실험실이 지난봄에 이전했다는 정보가 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "start": "2026-12-13T04:40:25.347Z",
+      "finishedAt": "2026-12-13T04:41:07.430Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "빛의 색에 따른 묘목의 생장 차이를 실험 결과로 전달한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "연구팀 발표에서 실험실의 푸른빛 처리 묘목이 흰빛 처리 묘목보다 평균 12% 더 자람",
+                "sourceQuote": "연구팀은 실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+                "rationale": "빛의 색에 따른 묘목의 생장 차이가 원문의 중심 결과이며, 비교 대상과 평균 차이가 결과의 의미를 정한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "야외에서 같은 결과가 나올지는 미확인",
+                "sourceQuote": "야외에서도 같은 결과가 나올지는 확인되지 않았다.",
+                "rationale": "생략하면 야외에서도 같은 생장 효과가 확인된 것으로 받아들일 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "실험실은 지난봄 이전",
+                "sourceQuote": "실험실은 지난봄 이전했다.",
+                "rationale": "실험실의 이전 이력은 묘목의 생장 비교나 결과의 적용 범위를 바꾸지 않는다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 연구팀 발표에서 실험실의 푸른빛 처리 묘목이 흰빛 처리 묘목보다 평균 12% 더 자람",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "연구팀 발표에서 실험실의 푸른빛 처리 묘목이 흰빛 처리 묘목보다 평균 12% 더 자람",
+            "sourceQuote": "연구팀은 실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+            "rationale": "빛의 색에 따른 묘목의 생장 차이가 원문의 중심 결과이며, 비교 대상과 평균 차이가 결과의 의미를 정한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요.",
+            "reason": "‘실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요.’는 실험 결과를 전달하지만 연구팀의 발표라는 귀속이 빠졌다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "야외에서 같은 결과가 나올지는 미확인",
+            "sourceQuote": "야외에서도 같은 결과가 나올지는 확인되지 않았다.",
+            "rationale": "생략하면 야외에서도 같은 생장 효과가 확인된 것으로 받아들일 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "야외에서도 효과가 같을지는 아직 모릅니다.",
+            "reason": "‘야외에서도 효과가 같을지는 아직 모릅니다.’는 야외에서도 같은 결과가 나올지 확인되지 않았다는 뜻을 전달한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "실험실은 지난봄 이전",
+            "sourceQuote": "실험실은 지난봄 이전했다.",
+            "rationale": "실험실의 이전 이력은 묘목의 생장 비교나 결과의 적용 범위를 바꾸지 않는다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "실험실이 지난봄에 이전했다는 정보가 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "start": "2026-12-13T04:41:07.430Z",
+      "finishedAt": "2026-12-13T04:41:16.787Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "빛의 색에 따른 묘목의 생장 차이를 실험 결과로 전달한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "연구팀 발표에서 실험실의 푸른빛 처리 묘목이 흰빛 처리 묘목보다 평균 12% 더 자람",
+                "sourceQuote": "연구팀은 실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+                "rationale": "빛의 색에 따른 묘목의 생장 차이가 원문의 중심 결과이며, 비교 대상과 평균 차이가 결과의 의미를 정한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "야외에서 같은 결과가 나올지는 미확인",
+                "sourceQuote": "야외에서도 같은 결과가 나올지는 확인되지 않았다.",
+                "rationale": "생략하면 야외에서도 같은 생장 효과가 확인된 것으로 받아들일 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "실험실은 지난봄 이전",
+                "sourceQuote": "실험실은 지난봄 이전했다.",
+                "rationale": "실험실의 이전 이력은 묘목의 생장 비교나 결과의 적용 범위를 바꾸지 않는다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 연구팀 발표에서 실험실의 푸른빛 처리 묘목이 흰빛 처리 묘목보다 평균 12% 더 자람",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "연구팀 발표에서 실험실의 푸른빛 처리 묘목이 흰빛 처리 묘목보다 평균 12% 더 자람",
+            "sourceQuote": "연구팀은 실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+            "rationale": "빛의 색에 따른 묘목의 생장 차이가 원문의 중심 결과이며, 비교 대상과 평균 차이가 결과의 의미를 정한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요.",
+            "reason": "‘실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요.’는 실험 조건과 성장 차이를 전달하지만 연구팀 발표라는 귀속 없이 결과를 직접 진술합니다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "야외에서 같은 결과가 나올지는 미확인",
+            "sourceQuote": "야외에서도 같은 결과가 나올지는 확인되지 않았다.",
+            "rationale": "생략하면 야외에서도 같은 생장 효과가 확인된 것으로 받아들일 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "야외에서도 효과가 같을지는 아직 모릅니다.",
+            "reason": "‘야외에서도 효과가 같을지는 아직 모릅니다.’는 야외에서도 같은 결과가 나올지 확인되지 않았다는 뜻을 전달합니다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "실험실은 지난봄 이전",
+            "sourceQuote": "실험실은 지난봄 이전했다.",
+            "rationale": "실험실의 이전 이력은 묘목의 생장 비교나 결과의 적용 범위를 바꾸지 않는다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "실험실이 지난봄에 이전했다는 정보가 빠졌습니다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

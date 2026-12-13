@@ -1,0 +1,329 @@
+{
+  "id": "ten-topics-science",
+  "blindId": "C20",
+  "sourceId": "S10",
+  "sourceSha256": "7c5b79ab7b1cb9e96c5803b41912d529ba41dd340d214744ddc9e6e3971caa2f",
+  "group": "remaining",
+  "input": {
+    "source": "연구팀은 실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다. 야외에서도 같은 결과가 나올지는 확인되지 않았다. 실험실은 지난봄 이전했다.",
+    "script": "실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요. 야외에서도 효과가 같을지는 아직 모릅니다."
+  },
+  "expected": "충족",
+  "manual": "검토 필요",
+  "auto": [
+    "충족",
+    "충족",
+    "충족"
+  ],
+  "hashes": {
+    "../../evaluate.mjs": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+    "../../coverage-slots.mjs": "d2fd7da1fcafa01696456a7ea41b58a188f5e7d509d427fdea5c16824c94eeb6",
+    "../../config/coverage-templates.json": "1545017f64207e0d8869027cd804149251ef972ef94d72d98cfca261eb54bd69",
+    "../../coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+    "../../docs/proposals/coverage-template.md": "d598a30c5abcff89fda2b68ee9972588eec6b0a08d4730bd7d90f4b71a45ac33",
+    "inputs-first.json": "7e580b58e318952019c687dbcdc543e71142cc024282b593c47dcd1859861597",
+    "inputs-second.json": "56164c3f57e83389b535be483362479fb01612dbf32a59db9243c0d4872bf8a1"
+  },
+  "version": "6",
+  "cli": "codex-cli 0.174.0",
+  "frozenAt": "2026-12-12T07:29:11.416Z",
+  "runs": [
+    {
+      "round": 1,
+      "startedAt": "2026-12-12T07:29:40.177Z",
+      "finishedAt": "2026-12-12T07:29:50.023Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "outcome-1",
+                "text": "실험실 조명 비교에서 평균 12% 더 성장",
+                "sourceQuote": "푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "scope-1",
+                "text": "실험실에서 평균 12% 더 자랐고 야외에서도 같은지는 미확인",
+                "sourceQuote": "실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다. 야외에서도 같은 결과가 나올지는 확인되지 않았다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "attribution",
+            "question": "누가 확인하거나 발표한 결과인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "attribution-1",
+                "text": "연구팀의 실험실 관찰 발표",
+                "sourceQuote": "연구팀은 실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 연구팀의 실험실 관찰 발표",
+        "items": [
+          {
+            "id": "outcome-1",
+            "text": "실험실 조명 비교에서 평균 12% 더 성장",
+            "sourceQuote": "푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "status": "있음",
+            "scriptQuote": "실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요.",
+            "reason": "‘실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요.’는 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐다는 원문 결과를 그대로 전달한다."
+          },
+          {
+            "id": "scope-1",
+            "text": "실험실에서 평균 12% 더 자랐고 야외에서도 같은지는 미확인",
+            "sourceQuote": "실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다. 야외에서도 같은 결과가 나올지는 확인되지 않았다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요. 야외에서도 효과가 같을지는 아직 모릅니다.",
+            "reason": "‘실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요. 야외에서도 효과가 같을지는 아직 모릅니다.’는 평균 12%의 성장 차이가 실험실에서 관찰됐으며 야외에서도 같은 효과가 나타날지는 미확인이라는 원문과 일치한다."
+          },
+          {
+            "id": "attribution-1",
+            "text": "연구팀의 실험실 관찰 발표",
+            "sourceQuote": "연구팀은 실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "attribution",
+            "question": "누가 확인하거나 발표한 결과인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "결과를 발표한 주체가 연구팀이라는 답이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "startedAt": "2026-12-12T07:29:50.023Z",
+      "finishedAt": "2026-12-12T07:30:00.598Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "outcome-1",
+                "text": "실험실 조명 비교에서 평균 12% 더 성장",
+                "sourceQuote": "푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "scope-1",
+                "text": "실험실에서 평균 12% 더 자랐고 야외에서도 같은지는 미확인",
+                "sourceQuote": "실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다. 야외에서도 같은 결과가 나올지는 확인되지 않았다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "attribution",
+            "question": "누가 확인하거나 발표한 결과인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "attribution-1",
+                "text": "연구팀의 실험실 관찰 발표",
+                "sourceQuote": "연구팀은 실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 연구팀의 실험실 관찰 발표",
+        "items": [
+          {
+            "id": "outcome-1",
+            "text": "실험실 조명 비교에서 평균 12% 더 성장",
+            "sourceQuote": "푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "status": "있음",
+            "scriptQuote": "실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요.",
+            "reason": "‘실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요.’는 실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐다는 원문 결과를 전달한다."
+          },
+          {
+            "id": "scope-1",
+            "text": "실험실에서 평균 12% 더 자랐고 야외에서도 같은지는 미확인",
+            "sourceQuote": "실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다. 야외에서도 같은 결과가 나올지는 확인되지 않았다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요. 야외에서도 효과가 같을지는 아직 모릅니다.",
+            "reason": "‘실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요. 야외에서도 효과가 같을지는 아직 모릅니다.’는 평균 12%의 성장 차이가 실험실에서 관찰됐고 야외에서도 같은 효과가 나타날지는 확인되지 않았다는 원문의 범위를 유지한다."
+          },
+          {
+            "id": "attribution-1",
+            "text": "연구팀의 실험실 관찰 발표",
+            "sourceQuote": "연구팀은 실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "attribution",
+            "question": "누가 확인하거나 발표한 결과인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "결과를 발표한 주체가 연구팀이라는 답이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "startedAt": "2026-12-12T07:30:00.598Z",
+      "finishedAt": "2026-12-12T07:30:11.345Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "outcome-1",
+                "text": "실험실 조명 비교에서 평균 12% 더 성장",
+                "sourceQuote": "푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "scope-1",
+                "text": "실험실에서 평균 12% 더 자랐고 야외에서도 같은지는 미확인",
+                "sourceQuote": "실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다. 야외에서도 같은 결과가 나올지는 확인되지 않았다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "attribution",
+            "question": "누가 확인하거나 발표한 결과인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "attribution-1",
+                "text": "연구팀의 실험실 관찰 발표",
+                "sourceQuote": "연구팀은 실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 연구팀의 실험실 관찰 발표",
+        "items": [
+          {
+            "id": "outcome-1",
+            "text": "실험실 조명 비교에서 평균 12% 더 성장",
+            "sourceQuote": "푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "outcome",
+            "question": "무슨 사실이나 결과가 확인됐나?",
+            "status": "있음",
+            "scriptQuote": "실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요.",
+            "reason": "‘실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요.’는 실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐다는 원문 결과를 전달한다."
+          },
+          {
+            "id": "scope-1",
+            "text": "실험실에서 평균 12% 더 자랐고 야외에서도 같은지는 미확인",
+            "sourceQuote": "실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다. 야외에서도 같은 결과가 나올지는 확인되지 않았다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "scope",
+            "question": "결과를 이루는 핵심 값이나 적용 범위는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요. 야외에서도 효과가 같을지는 아직 모릅니다.",
+            "reason": "‘실험실에서 푸른빛을 받은 묘목이 흰빛을 받은 묘목보다 평균 12% 더 자랐어요. 야외에서도 효과가 같을지는 아직 모릅니다.’는 실험실에서 관찰된 평균 12%의 성장 차이와 야외에서도 같은 효과가 나타날지는 확인되지 않았다는 점을 모두 담고 있다."
+          },
+          {
+            "id": "attribution-1",
+            "text": "연구팀의 실험실 관찰 발표",
+            "sourceQuote": "연구팀은 실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 발표했다.",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "attribution",
+            "question": "누가 확인하거나 발표한 결과인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "결과를 발표한 주체가 연구팀이라는 답이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

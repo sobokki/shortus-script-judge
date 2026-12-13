@@ -1,0 +1,162 @@
+{
+  "startedAt": "2026-12-13T13:40:34.252Z",
+  "method": "POST /evaluate, Codex CLI. 별도 서버의 빈 캐시에서 서로 다른 과거 시간 초과 입력을 1건씩 전송. 본문 수신 완료 후 다음 요청 시작.",
+  "planned": [
+    "gas-station-ambiguous-subject",
+    "galaxy-buds-plus",
+    "wedding-guests",
+    "schedule-ok",
+    "referent-resolved"
+  ],
+  "timeoutMs": 260000,
+  "runs": [
+    {
+      "id": "gas-station-ambiguous-subject",
+      "startedAt": "2026-12-13T13:40:34.291Z",
+      "http": 200,
+      "verdict": {
+        "result": "불통과",
+        "blockedBy": [
+          "핵심 전달"
+        ],
+        "warnings": [
+          "분량 7.4초 짧음"
+        ]
+      },
+      "checks": [
+        {
+          "criterion": "원문 충실도",
+          "status": "충족"
+        },
+        {
+          "criterion": "핵심 전달",
+          "status": "미충족"
+        },
+        {
+          "criterion": "대본의 명료성",
+          "status": "충족"
+        }
+      ],
+      "timeout": false,
+      "finishedAt": "2026-12-13T13:41:31.227Z",
+      "elapsedMs": 56936
+    },
+    {
+      "id": "galaxy-buds-plus",
+      "startedAt": "2026-12-13T13:41:31.228Z",
+      "http": 200,
+      "verdict": {
+        "result": "불통과",
+        "blockedBy": [
+          "원문 충실도",
+          "핵심 전달"
+        ],
+        "warnings": []
+      },
+      "checks": [
+        {
+          "criterion": "원문 충실도",
+          "status": "미충족"
+        },
+        {
+          "criterion": "핵심 전달",
+          "status": "미충족"
+        },
+        {
+          "criterion": "대본의 명료성",
+          "status": "충족"
+        }
+      ],
+      "timeout": false,
+      "finishedAt": "2026-12-13T13:42:45.505Z",
+      "elapsedMs": 74277
+    },
+    {
+      "id": "wedding-guests",
+      "startedAt": "2026-12-13T13:42:45.505Z",
+      "http": 200,
+      "verdict": {
+        "result": "통과",
+        "blockedBy": [],
+        "warnings": [
+          "분량 7.6초 짧음"
+        ]
+      },
+      "checks": [
+        {
+          "criterion": "원문 충실도",
+          "status": "충족"
+        },
+        {
+          "criterion": "핵심 전달",
+          "status": "충족"
+        },
+        {
+          "criterion": "대본의 명료성",
+          "status": "충족"
+        }
+      ],
+      "timeout": false,
+      "finishedAt": "2026-12-13T13:43:22.629Z",
+      "elapsedMs": 37124
+    },
+    {
+      "id": "schedule-ok",
+      "startedAt": "2026-12-13T13:43:22.630Z",
+      "http": 200,
+      "verdict": {
+        "result": "통과",
+        "blockedBy": [],
+        "warnings": [
+          "분량 23.9초 짧음"
+        ]
+      },
+      "checks": [
+        {
+          "criterion": "원문 충실도",
+          "status": "충족"
+        },
+        {
+          "criterion": "핵심 전달",
+          "status": "충족"
+        },
+        {
+          "criterion": "대본의 명료성",
+          "status": "충족"
+        }
+      ],
+      "timeout": false,
+      "finishedAt": "2026-12-13T13:43:43.481Z",
+      "elapsedMs": 20852
+    },
+    {
+      "id": "referent-resolved",
+      "startedAt": "2026-12-13T13:43:43.481Z",
+      "http": 200,
+      "verdict": {
+        "result": "통과",
+        "blockedBy": [],
+        "warnings": [
+          "분량 19.3초 짧음"
+        ]
+      },
+      "checks": [
+        {
+          "criterion": "원문 충실도",
+          "status": "충족"
+        },
+        {
+          "criterion": "핵심 전달",
+          "status": "충족"
+        },
+        {
+          "criterion": "대본의 명료성",
+          "status": "충족"
+        }
+      ],
+      "timeout": false,
+      "finishedAt": "2026-12-13T13:44:03.433Z",
+      "elapsedMs": 19952
+    }
+  ]
+}

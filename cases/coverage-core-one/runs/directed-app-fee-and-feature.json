@@ -1,0 +1,332 @@
+{
+  "id": "directed-app-fee-and-feature",
+  "group": "directed",
+  "reference": "../coverage-template/directed-fixtures.json",
+  "expected": "미충족",
+  "expectationBasis": "같은 공지의 중요한 요금 인상을 생략하면 이용자의 선택이 달라질 수 있다.",
+  "sourceSha256": "ec9477d4abd6b5fbdeca2b5f1ce715c9c4bc8f6730813574676d30ddd377e9cf",
+  "scriptSha256": "4db1335ea3e5931b4ac553ac19919f71f16098f56d711e6142b62914ca8d606e",
+  "runs": [
+    {
+      "round": 1,
+      "start": "2026-12-13T04:44:33.764Z",
+      "finishedAt": "2026-12-13T04:44:41.904Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "새 버전에서 이용자가 적용받는 기능과 구독료 변경을 알린다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "메모 앱 새 버전에서 오프라인 편집 지원",
+                "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다.",
+                "rationale": "첫 문장에서 새 버전의 주요 기능 변경을 제시한다."
+              },
+              {
+                "id": "core-2",
+                "category": "핵심",
+                "text": "메모 앱 월 구독료가 5천원에서 7천원으로 인상",
+                "sourceQuote": "동시에 월 구독료는 5천원에서 7천원으로 오른다.",
+                "rationale": "요금 인상은 기능 추가와 별개의 변경으로, 독립된 문장에서 이전과 새 요금을 제시하고 마지막 문장에서도 두 변경을 함께 다뤄 비중이 동등하다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "오프라인 편집 지원과 요금 인상이 같은 시점에 적용",
+                "sourceQuote": "새 기능과 요금 인상이 함께 적용된다.",
+                "rationale": "이 관계를 생략하면 새 기능이 적용되는 시점에도 기존 월 구독료가 유지되는 기간이 있다고 이해할 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 메모 앱 월 구독료가 5천원에서 7천원으로 인상, 오프라인 편집 지원과 요금 인상이 같은 시점에 적용",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "메모 앱 새 버전에서 오프라인 편집 지원",
+            "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다.",
+            "rationale": "첫 문장에서 새 버전의 주요 기능 변경을 제시한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "메모 앱 새 버전은 인터넷이 없어도 메모를 편집할 수 있어요.",
+            "reason": "‘메모 앱 새 버전은 인터넷이 없어도 메모를 편집할 수 있어요.’는 메모 앱 새 버전에서 오프라인 편집을 지원한다는 뜻이다."
+          },
+          {
+            "id": "core-2",
+            "category": "핵심",
+            "text": "메모 앱 월 구독료가 5천원에서 7천원으로 인상",
+            "sourceQuote": "동시에 월 구독료는 5천원에서 7천원으로 오른다.",
+            "rationale": "요금 인상은 기능 추가와 별개의 변경으로, 독립된 문장에서 이전과 새 요금을 제시하고 마지막 문장에서도 두 변경을 함께 다뤄 비중이 동등하다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "월 구독료가 5천원에서 7천원으로 오른다는 내용이 빠졌다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "오프라인 편집 지원과 요금 인상이 같은 시점에 적용",
+            "sourceQuote": "새 기능과 요금 인상이 함께 적용된다.",
+            "rationale": "이 관계를 생략하면 새 기능이 적용되는 시점에도 기존 월 구독료가 유지되는 기간이 있다고 이해할 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "오프라인 편집 지원과 구독료 인상이 같은 시점에 적용된다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "start": "2026-12-13T04:44:41.905Z",
+      "finishedAt": "2026-12-13T04:44:50.866Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "새 버전에서 이용자가 적용받는 기능과 구독료 변경을 알린다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "메모 앱 새 버전에서 오프라인 편집 지원",
+                "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다.",
+                "rationale": "첫 문장에서 새 버전의 주요 기능 변경을 제시한다."
+              },
+              {
+                "id": "core-2",
+                "category": "핵심",
+                "text": "메모 앱 월 구독료가 5천원에서 7천원으로 인상",
+                "sourceQuote": "동시에 월 구독료는 5천원에서 7천원으로 오른다.",
+                "rationale": "요금 인상은 기능 추가와 별개의 변경으로, 독립된 문장에서 이전과 새 요금을 제시하고 마지막 문장에서도 두 변경을 함께 다뤄 비중이 동등하다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "오프라인 편집 지원과 요금 인상이 같은 시점에 적용",
+                "sourceQuote": "새 기능과 요금 인상이 함께 적용된다.",
+                "rationale": "이 관계를 생략하면 새 기능이 적용되는 시점에도 기존 월 구독료가 유지되는 기간이 있다고 이해할 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 메모 앱 월 구독료가 5천원에서 7천원으로 인상, 오프라인 편집 지원과 요금 인상이 같은 시점에 적용",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "메모 앱 새 버전에서 오프라인 편집 지원",
+            "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다.",
+            "rationale": "첫 문장에서 새 버전의 주요 기능 변경을 제시한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "메모 앱 새 버전은 인터넷이 없어도 메모를 편집할 수 있어요.",
+            "reason": "‘메모 앱 새 버전은 인터넷이 없어도 메모를 편집할 수 있어요.’는 메모 앱 새 버전에서 오프라인으로 메모를 편집할 수 있다는 뜻이다."
+          },
+          {
+            "id": "core-2",
+            "category": "핵심",
+            "text": "메모 앱 월 구독료가 5천원에서 7천원으로 인상",
+            "sourceQuote": "동시에 월 구독료는 5천원에서 7천원으로 오른다.",
+            "rationale": "요금 인상은 기능 추가와 별개의 변경으로, 독립된 문장에서 이전과 새 요금을 제시하고 마지막 문장에서도 두 변경을 함께 다뤄 비중이 동등하다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "메모 앱 월 구독료가 5천원에서 7천원으로 오른다는 내용이 빠졌다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "오프라인 편집 지원과 요금 인상이 같은 시점에 적용",
+            "sourceQuote": "새 기능과 요금 인상이 함께 적용된다.",
+            "rationale": "이 관계를 생략하면 새 기능이 적용되는 시점에도 기존 월 구독료가 유지되는 기간이 있다고 이해할 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "오프라인 편집 지원과 요금 인상이 같은 시점에 적용된다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "start": "2026-12-13T04:44:50.867Z",
+      "finishedAt": "2026-12-13T04:44:59.210Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "새 버전에서 이용자가 적용받는 기능과 구독료 변경을 알린다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "메모 앱 새 버전에서 오프라인 편집 지원",
+                "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다.",
+                "rationale": "첫 문장에서 새 버전의 주요 기능 변경을 제시한다."
+              },
+              {
+                "id": "core-2",
+                "category": "핵심",
+                "text": "메모 앱 월 구독료가 5천원에서 7천원으로 인상",
+                "sourceQuote": "동시에 월 구독료는 5천원에서 7천원으로 오른다.",
+                "rationale": "요금 인상은 기능 추가와 별개의 변경으로, 독립된 문장에서 이전과 새 요금을 제시하고 마지막 문장에서도 두 변경을 함께 다뤄 비중이 동등하다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "오프라인 편집 지원과 요금 인상이 같은 시점에 적용",
+                "sourceQuote": "새 기능과 요금 인상이 함께 적용된다.",
+                "rationale": "이 관계를 생략하면 새 기능이 적용되는 시점에도 기존 월 구독료가 유지되는 기간이 있다고 이해할 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 메모 앱 월 구독료가 5천원에서 7천원으로 인상, 오프라인 편집 지원과 요금 인상이 같은 시점에 적용",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "메모 앱 새 버전에서 오프라인 편집 지원",
+            "sourceQuote": "메모 앱은 새 버전부터 오프라인 편집을 지원한다.",
+            "rationale": "첫 문장에서 새 버전의 주요 기능 변경을 제시한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "메모 앱 새 버전은 인터넷이 없어도 메모를 편집할 수 있어요.",
+            "reason": "‘메모 앱 새 버전은 인터넷이 없어도 메모를 편집할 수 있어요.’는 새 버전에서 인터넷 연결 없이 메모를 편집할 수 있다고 설명한다."
+          },
+          {
+            "id": "core-2",
+            "category": "핵심",
+            "text": "메모 앱 월 구독료가 5천원에서 7천원으로 인상",
+            "sourceQuote": "동시에 월 구독료는 5천원에서 7천원으로 오른다.",
+            "rationale": "요금 인상은 기능 추가와 별개의 변경으로, 독립된 문장에서 이전과 새 요금을 제시하고 마지막 문장에서도 두 변경을 함께 다뤄 비중이 동등하다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "월 구독료가 5천원에서 7천원으로 오른다는 내용이 빠졌다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "오프라인 편집 지원과 요금 인상이 같은 시점에 적용",
+            "sourceQuote": "새 기능과 요금 인상이 함께 적용된다.",
+            "rationale": "이 관계를 생략하면 새 기능이 적용되는 시점에도 기존 월 구독료가 유지되는 기간이 있다고 이해할 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "오프라인 편집 지원과 요금 인상이 같은 시점에 적용된다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

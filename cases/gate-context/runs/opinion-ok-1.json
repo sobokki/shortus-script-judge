@@ -1,0 +1,130 @@
+{
+  "id": "opinion-ok",
+  "round": 1,
+  "startedAt": "2026-12-13T05:14:39.392Z",
+  "finishedAt": "2026-12-13T05:16:39.612Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "충족",
+        "reason": "원문의 ‘독서 모임이 손님을 늘렸다고 생각한다고 말했다.’와 대본의 ‘독서 모임 덕분에 손님이 늘었다고 봐요.’는 모두 독서 모임으로 손님이 늘었다는 판단을 책방 주인에게 귀속하며, 대본도 그 판단을 뒷받침할 방문객 통계가 없다고 전한다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "의견·후기",
+        "genreId": "opinion",
+        "genreReason": "독서 모임이 손님 증가에 영향을 주었다는 책방 주인의 판단을 전한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "동네 책방 주인은 독서 모임이 손님을 늘렸다고 본다",
+                "sourceQuote": "동네 책방 주인은 독서 모임이 손님을 늘렸다고 생각한다고 말했다.",
+                "rationale": "첫 문장이 전하는 중심 내용으로, 손님 증가를 독서 모임의 효과로 보는 판단이 책방 주인에게 귀속된다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "방문객 통계는 아직 없다",
+                "sourceQuote": "방문객 통계는 아직 없다.",
+                "rationale": "생략하면 시청자가 주인의 판단과 별개로 손님 증가 자체는 방문객 통계로 확인됐다고 받아들일 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 방문객 통계는 아직 없다",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "동네 책방 주인은 독서 모임이 손님을 늘렸다고 본다",
+            "sourceQuote": "동네 책방 주인은 독서 모임이 손님을 늘렸다고 생각한다고 말했다.",
+            "rationale": "첫 문장이 전하는 중심 내용으로, 손님 증가를 독서 모임의 효과로 보는 판단이 책방 주인에게 귀속된다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "책방 주인은 독서 모임 덕분에 손님이 늘었다고 봐요.",
+            "reason": "‘책방 주인은 독서 모임 덕분에 손님이 늘었다고 봐요.’는 책방 주인이 독서 모임 덕분에 손님이 늘었다고 판단한다는 뜻을 전달한다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "방문객 통계는 아직 없다",
+            "sourceQuote": "방문객 통계는 아직 없다.",
+            "rationale": "생략하면 시청자가 주인의 판단과 별개로 손님 증가 자체는 방문객 통계로 확인됐다고 받아들일 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "실제로 얼마나 늘었는지 보여 주는 통계는 없어요.",
+            "reason": "‘실제로 얼마나 늘었는지 보여 주는 통계는 없어요.’는 방문객 통계 전반이 없다는 조건을 방문객 증가 규모를 보여 주는 통계가 없다는 조건으로 좁힌다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘책방 주인은 독서 모임 덕분에 손님이 늘었다고 봐요.’에서 독서 모임이 손님 증가에 영향을 줬다고 보는 사람이 책방 주인임을 알 수 있고, 이어지는 문장에서 증가 폭을 보여 주는 통계가 없다는 점도 분명해요."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 7.9,
+      "relation": "짧음",
+      "differenceSeconds": 22.1,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "핵심 전달"
+      ],
+      "warnings": [
+        "분량 22.1초 짧음"
+      ]
+    }
+  }
+}

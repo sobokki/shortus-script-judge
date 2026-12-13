@@ -1,0 +1,168 @@
+{
+  "id": "festival-rescheduled",
+  "round": 1,
+  "startedAt": "2026-12-13T05:08:32.979Z",
+  "finishedAt": "2026-12-13T05:10:35.357Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "충족",
+        "reason": "‘별빛축제 개막 공연이 폭우로 토요일에서 일요일로 연기됐습니다.’는 ‘별빛축제 개막 공연이 폭우로 토요일에서 일요일로 연기됐다.’와 같은 공연이 폭우로 토요일에서 일요일로 연기됐다는 사실을 전달하며, 첫 일정 변경이라는 점과 기존 예매자 문자 통지는 생략했다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "관람객이 방문 일정을 조정할 수 있도록 개막 공연 날짜 변경을 알리는 것이 주된 목적이다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "별빛축제 개막 공연이 토요일에서 일요일로 연기",
+                "sourceQuote": "별빛축제 개막 공연이 폭우로 토요일에서 일요일로 연기됐다.",
+                "rationale": "어떤 공연의 날짜가 어떻게 바뀌었는지 알려 관람객의 방문 일정을 결정하는 핵심이다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "연기 사유는 폭우",
+                "sourceQuote": "폭우로",
+                "rationale": "일정이 바뀐 배경이며 관람객이 방문할 날짜는 그대로 일요일이다."
+              },
+              {
+                "id": "optional-2",
+                "category": "선택",
+                "text": "축제 시작 이래 첫 일정 변경",
+                "sourceQuote": "이번 일정 변경은 축제가 시작된 뒤 처음이다.",
+                "rationale": "일정 변경의 전례를 설명하는 배경 정보다."
+              },
+              {
+                "id": "optional-3",
+                "category": "선택",
+                "text": "주최 측이 기존 예매자에게 변경 사실을 문자로 안내",
+                "sourceQuote": "주최 측은 기존 예매자에게도 변경 사실을 문자로 알렸다.",
+                "rationale": "기존 예매자에게 변경 사실을 전달한 경로를 덧붙인다."
+              }
+            ]
+          }
+        ],
+        "status": "충족",
+        "reason": "원문의 핵심과 의미를 바꾸는 조건이 대본에 담겨 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "별빛축제 개막 공연이 토요일에서 일요일로 연기",
+            "sourceQuote": "별빛축제 개막 공연이 폭우로 토요일에서 일요일로 연기됐다.",
+            "rationale": "어떤 공연의 날짜가 어떻게 바뀌었는지 알려 관람객의 방문 일정을 결정하는 핵심이다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "별빛축제 개막 공연이 폭우로 토요일에서 일요일로 연기됐습니다.",
+            "reason": "‘별빛축제 개막 공연이 폭우로 토요일에서 일요일로 연기됐습니다.’는 별빛축제 개막 공연이 토요일에서 일요일로 연기됐다는 내용을 전달합니다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "연기 사유는 폭우",
+            "sourceQuote": "폭우로",
+            "rationale": "일정이 바뀐 배경이며 관람객이 방문할 날짜는 그대로 일요일이다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "폭우로",
+            "reason": "‘폭우로’는 공연이 연기된 이유가 폭우였음을 밝힙니다."
+          },
+          {
+            "id": "optional-2",
+            "category": "선택",
+            "text": "축제 시작 이래 첫 일정 변경",
+            "sourceQuote": "이번 일정 변경은 축제가 시작된 뒤 처음이다.",
+            "rationale": "일정 변경의 전례를 설명하는 배경 정보다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "이번 일정 변경이 축제 시작 이래 처음이라는 내용이 빠졌습니다."
+          },
+          {
+            "id": "optional-3",
+            "category": "선택",
+            "text": "주최 측이 기존 예매자에게 변경 사실을 문자로 안내",
+            "sourceQuote": "주최 측은 기존 예매자에게도 변경 사실을 문자로 알렸다.",
+            "rationale": "기존 예매자에게 변경 사실을 전달한 경로를 덧붙인다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "주최 측이 기존 예매자에게 변경 사실을 문자로 안내했다는 내용이 빠졌습니다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘별빛축제 개막 공연이 폭우로 토요일에서 일요일로 연기됐습니다.’에서 연기된 공연과 그 이유, 기존 요일과 변경된 요일을 한 번에 파악할 수 있습니다."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 5.2,
+      "relation": "짧음",
+      "differenceSeconds": 24.8,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "통과",
+      "blockedBy": [],
+      "warnings": [
+        "분량 24.8초 짧음"
+      ]
+    }
+  }
+}

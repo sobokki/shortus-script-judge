@@ -1,0 +1,56 @@
+{
+  "id": "arrest-referral-missing-core",
+  "round": 1,
+  "startedAt": "2026-12-13T05:08:53.573Z",
+  "finishedAt": "2026-12-13T05:10:23.583Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "충족",
+        "reason": "원문의 ‘20여일간 마치 B씨가 살아있는 것처럼 B씨 행세를 하며 지인들의 연락에 답한 것으로 드러났다.’를 대본의 ‘아버지가 숨진 뒤 20여 일 동안 아들은 지인들에게 아버지인 척 답장을 보냈어요.’가 같은 기간 동안 아들이 아버지를 사칭해 연락에 응답한 일로 전달하며, 살해·시신 유기 혐의와 이체 금액, 경찰이 채무를 근거로 강도살인 혐의를 적용했다는 점도 유지한다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "status": null,
+        "reason": "Codex CLI 응답을 확인할 수 없어요. 터미널에서 codex login status와 사용 가능 여부를 확인해 주세요."
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "첫 문장의 아들이 뒤이어 ‘30대 남성 A씨’로 소개되며, 같은 인물이 아버지인 척 답장을 보내고 살해와 시신 유기 혐의를 받는다는 흐름을 따라갈 수 있습니다.",
+        "suggestion": {
+          "before": "A씨는 사망 확인 후",
+          "after": "A씨는 아버지가 숨진 것을 확인한 뒤",
+          "why": "누가 숨졌고 누가 그 사실을 확인했는지 한 번에 알 수 있습니다."
+        }
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 31.8,
+      "relation": "범위 안",
+      "differenceSeconds": 0,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "핵심 전달"
+      ],
+      "warnings": []
+    }
+  }
+}

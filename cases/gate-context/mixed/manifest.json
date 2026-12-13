@@ -1,0 +1,15 @@
+{
+  "startedAt": "2026-12-13T05:06:41.475Z",
+  "route": "POST /evaluate",
+  "modelPath": "Codex CLI",
+  "fixtureSha256": "bbb9810d8477126ff6b512377baca87983c4db03ac2161cc2625510aeb0bebb4",
+  "hashes": {
+    "evaluate.mjs": "d4fda1c184982570125eeb2cd383e7ea71e501a70a7c0951778cef393469ee3c",
+    "coverage-core-one.mjs": "65057d3202790f1f4dc8f2daef7296b60d132fd93b427ef5d6582072b17b6adb",
+    "config/coverage-core-one.json": "ac34f03752888c9f4b12f49bcb58c68832af9729bc2b559ad39e9dccb0466768",
+    "verdict.mjs": "fda5a2d0a95056413b1aecb68e9752ee527c852c1ccafd4c3d0cbfac1c70eed4",
+    "server.mjs": "58064535e41bee9042cde3b711edc6d2cad23a5b6c8e89326a40327f4224cd5a"
+  },
+  "combinations": 3000,
+  "finishedAt": "2026-12-13T05:09:35.114Z"
+}

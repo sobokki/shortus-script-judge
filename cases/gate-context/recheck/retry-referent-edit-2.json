@@ -1,0 +1,156 @@
+{
+  "id": "referent-edit",
+  "startedAt": "2026-12-13T06:44:54.207Z",
+  "finishedAt": "2026-12-13T06:45:13.691Z",
+  "method": "현재 로컬 웹 서비스에서 별도 확인. 최초 측정 분모에 합산하지 않는다.",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "미충족",
+        "reason": "원문의 ‘민지가 기념사진을 찍었다.’는 사진을 찍은 사람이 민지라고 명시하지만, 대본의 ‘그 사람이 기념사진을 찍었어요.’는 무대에 남은 두 사람 중 누구를 가리키는지 분명히 밝히지 않아 촬영 주체가 불명확합니다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "교내 디자인 대회에서 누가 우승했는지 전달하는 것이 주된 목적이다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "수아의 교내 디자인 대회 우승",
+                "sourceQuote": "수아가 교내 디자인 대회에서 우승했다.",
+                "rationale": "첫 문장이 대회와 우승자를 명시하고, 이어지는 내용은 시상식 뒤의 상황을 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "시상식 뒤 수아와 민지가 무대에 남음",
+                "sourceQuote": "시상식 뒤 수아와 민지는 무대에 남았고",
+                "rationale": "시상식 이후의 상황을 보여 주는 후속 정보다."
+              },
+              {
+                "id": "optional-2",
+                "category": "선택",
+                "text": "민지가 기념사진을 찍음",
+                "sourceQuote": "민지가 기념사진을 찍었다.",
+                "rationale": "시상식 이후 민지가 한 행동을 덧붙이는 정보다."
+              }
+            ]
+          }
+        ],
+        "status": "충족",
+        "reason": "원문의 핵심과 의미를 바꾸는 조건이 대본에 담겨 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "수아의 교내 디자인 대회 우승",
+            "sourceQuote": "수아가 교내 디자인 대회에서 우승했다.",
+            "rationale": "첫 문장이 대회와 우승자를 명시하고, 이어지는 내용은 시상식 뒤의 상황을 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "교내 디자인 대회에서 수아가 우승했어요.",
+            "reason": "‘교내 디자인 대회에서 수아가 우승했어요.’에서 수아가 교내 디자인 대회에서 우승했다는 사실을 전달한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "시상식 뒤 수아와 민지가 무대에 남음",
+            "sourceQuote": "시상식 뒤 수아와 민지는 무대에 남았고",
+            "rationale": "시상식 이후의 상황을 보여 주는 후속 정보다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "수아와 민지는 무대에 남았고",
+            "reason": "‘수아와 민지는 무대에 남았고’에서 수아와 민지가 무대에 남았다는 사실은 전달하지만 시상식 뒤라는 시점이 빠졌다."
+          },
+          {
+            "id": "optional-2",
+            "category": "선택",
+            "text": "민지가 기념사진을 찍음",
+            "sourceQuote": "민지가 기념사진을 찍었다.",
+            "rationale": "시상식 이후 민지가 한 행동을 덧붙이는 정보다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "수아와 민지는 무대에 남았고, 그 사람이 기념사진을 찍었어요.",
+            "reason": "‘수아와 민지는 무대에 남았고, 그 사람이 기념사진을 찍었어요.’에서 그 사람이 수아와 민지 중 누구를 가리키는지 모호해 사진을 찍은 사람이 민지인지 확인할 수 없다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "미충족",
+        "reason": "두 사람이 무대에 남았다고 한 뒤 ‘그 사람이 기념사진을 찍었어요.’라고 해서 사진을 찍은 사람이 수아인지 민지인지, 아니면 다른 사람인지 알 수 없어요.",
+        "suggestion": {
+          "before": "그 사람이 기념사진을 찍었어요.",
+          "after": "기념사진을 찍었어요.",
+          "why": "사진을 찍은 사람을 특정하지 않으면서 기념사진을 찍었다는 사실을 바로 전달해요."
+        }
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 8.1,
+      "relation": "짧음",
+      "differenceSeconds": 21.9,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "원문 충실도",
+        "대본의 명료성"
+      ],
+      "warnings": [
+        "분량 21.9초 짧음"
+      ]
+    }
+  }
+}

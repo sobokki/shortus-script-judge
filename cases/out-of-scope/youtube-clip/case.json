@@ -1,0 +1,69 @@
+{
+  "case_id": "youtube-clip-001",
+  "collected_on": "2026-12-12",
+  "source_url": "https://www.youtube.com/watch?v=eHSAdUSoD58",
+  "scope": "범위 밖",
+  "include_in_holdout": false,
+  "evidence": "사용자 제공 쇼더스 편집 단계 자막 탭 캡처 및 자막 전사",
+  "screenshot": "screenshot.png",
+  "editor_note": "자막 문구와 줄 나눔을 손봐요. 원본 대사는 그대로 남아요.",
+  "candidate_count": 4,
+  "candidate": {
+    "number": 1,
+    "title_as_displayed": "소원 얘기에 무한상사가 왜 …",
+    "title_truncated": true,
+    "duration_as_displayed": "0:23",
+    "preview_title_lines": [
+      "단 하루를 산다면",
+      "상사들 커피 타기"
+    ],
+    "preview_duration_seconds": 23.3
+  },
+  "source_clip": {
+    "start_seconds": null,
+    "end_seconds": null,
+    "note": "자막 탭에는 편집 구간의 정확한 시작·끝이 표시되지 않는다. 아래 시각은 원본 영상 기준 각 자막의 표시 시각이다."
+  },
+  "subtitles": [
+    {
+      "source_timestamp": "0:22.6",
+      "text": "만약에 단 하루를 산다면 뭘 가장 하고 싶습니까?"
+    },
+    {
+      "source_timestamp": "0:26.5",
+      "text": "어 무한 상사에서 직장 상사들의 예."
+    },
+    {
+      "source_timestamp": "0:30.2",
+      "text": "커피를 타고 싶습니다."
+    },
+    {
+      "source_timestamp": "0:31.4",
+      "text": "노동식 씨 하루를 산다면 뭘 하고 싶으세요?"
+    },
+    {
+      "source_timestamp": "0:33.5",
+      "text": "사과나무를 심겠습니다."
+    },
+    {
+      "source_timestamp": "0:34.7",
+      "text": "하이브리드"
+    },
+    {
+      "source_timestamp": "0:36.0",
+      "text": "하루를 산다면 뭘 하고 싶습니까?"
+    },
+    {
+      "source_timestamp": "0:40.3",
+      "text": "너무 기다려, 너무 기다려."
+    },
+    {
+      "source_timestamp": "0:42.2",
+      "text": "저기"
+    },
+    {
+      "source_timestamp": "0:43.3",
+      "text": "가장 감명깊게 읽었던 책 하나만 얘기해봐요."
+    }
+  ]
+}

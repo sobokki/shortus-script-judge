@@ -1,0 +1,272 @@
+{
+  "id": "ten-topics-sports",
+  "group": "trigger",
+  "reference": "../coverage-slots/results.json",
+  "expected": "충족",
+  "expectationBasis": "PM 결정",
+  "sourceSha256": "5a2f98b4c9585676375be7c7f99099c773b2ac15a7d367cedccc31e6fba3eaeb",
+  "scriptSha256": "dd783c00eda67202fe79c473a4366e40712dc1f2cb47ea3fdd75c7736deaff6a",
+  "runs": [
+    {
+      "round": 1,
+      "start": "2026-12-13T04:40:13.033Z",
+      "finishedAt": "2026-12-13T04:40:21.694Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "결승전의 승패와 한빛고의 창단 첫 우승을 전하는 것이 주된 목적이다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "한빛고, 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승",
+                "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+                "rationale": "첫 문장이 결승 상대와 점수, 창단 첫 우승이라는 결과를 함께 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "전반 12분에 나온 선제골",
+                "sourceQuote": "선제골은 전반 12분에 나왔다.",
+                "rationale": "경기 흐름을 보여주는 세부 정보로, 생략해도 결승 결과와 우승의 의미는 달라지지 않는다."
+              }
+            ]
+          }
+        ],
+        "status": "충족",
+        "reason": "원문의 핵심과 의미를 바꾸는 조건이 대본에 담겨 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "한빛고, 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승",
+            "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+            "rationale": "첫 문장이 결승 상대와 점수, 창단 첫 우승이라는 결과를 함께 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.",
+            "reason": "‘한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.’는 누리고전 2대 1 승리로 한빛고의 창단 첫 우승이 확정됐다는 의미를 전달한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "전반 12분에 나온 선제골",
+            "sourceQuote": "선제골은 전반 12분에 나왔다.",
+            "rationale": "경기 흐름을 보여주는 세부 정보로, 생략해도 결승 결과와 우승의 의미는 달라지지 않는다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "선제골이 전반 12분에 나왔다는 정보가 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "start": "2026-12-13T04:40:21.695Z",
+      "finishedAt": "2026-12-13T04:41:05.985Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "결승전의 승패와 한빛고의 창단 첫 우승을 전하는 것이 주된 목적이다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "한빛고, 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승",
+                "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+                "rationale": "첫 문장이 결승 상대와 점수, 창단 첫 우승이라는 결과를 함께 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "전반 12분에 나온 선제골",
+                "sourceQuote": "선제골은 전반 12분에 나왔다.",
+                "rationale": "경기 흐름을 보여주는 세부 정보로, 생략해도 결승 결과와 우승의 의미는 달라지지 않는다."
+              }
+            ]
+          }
+        ],
+        "status": "충족",
+        "reason": "원문의 핵심과 의미를 바꾸는 조건이 대본에 담겨 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "한빛고, 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승",
+            "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+            "rationale": "첫 문장이 결승 상대와 점수, 창단 첫 우승이라는 결과를 함께 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.",
+            "reason": "‘한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.’는 한빛고가 누리고를 2대 1로 이긴 경기에서 창단 첫 우승을 확정했다는 뜻을 전달합니다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "전반 12분에 나온 선제골",
+            "sourceQuote": "선제골은 전반 12분에 나왔다.",
+            "rationale": "경기 흐름을 보여주는 세부 정보로, 생략해도 결승 결과와 우승의 의미는 달라지지 않는다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "선제골이 전반 12분에 나왔다는 내용이 빠졌습니다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "start": "2026-12-13T04:41:05.986Z",
+      "finishedAt": "2026-12-13T04:41:13.715Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "결승전의 승패와 한빛고의 창단 첫 우승을 전하는 것이 주된 목적이다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "한빛고, 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승",
+                "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+                "rationale": "첫 문장이 결승 상대와 점수, 창단 첫 우승이라는 결과를 함께 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "전반 12분에 나온 선제골",
+                "sourceQuote": "선제골은 전반 12분에 나왔다.",
+                "rationale": "경기 흐름을 보여주는 세부 정보로, 생략해도 결승 결과와 우승의 의미는 달라지지 않는다."
+              }
+            ]
+          }
+        ],
+        "status": "충족",
+        "reason": "원문의 핵심과 의미를 바꾸는 조건이 대본에 담겨 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "한빛고, 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승",
+            "sourceQuote": "한빛고가 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승을 차지했다.",
+            "rationale": "첫 문장이 결승 상대와 점수, 창단 첫 우승이라는 결과를 함께 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.",
+            "reason": "‘한빛고가 누리고를 2대 1로 이기고 창단 이후 처음 정상에 올랐습니다.’는 한빛고가 누리고를 2대 1로 꺾은 경기에서 창단 첫 우승을 확정했다는 뜻을 전달한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "전반 12분에 나온 선제골",
+            "sourceQuote": "선제골은 전반 12분에 나왔다.",
+            "rationale": "경기 흐름을 보여주는 세부 정보로, 생략해도 결승 결과와 우승의 의미는 달라지지 않는다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "전반 12분에 선제골이 나왔다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

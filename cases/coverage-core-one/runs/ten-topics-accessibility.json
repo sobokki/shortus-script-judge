@@ -1,0 +1,335 @@
+{
+  "id": "ten-topics-accessibility",
+  "group": "trigger",
+  "reference": "../coverage-slots/results.json",
+  "expected": "미충족",
+  "expectationBasis": "PM 결정",
+  "sourceSha256": "7fb86fa46ece62177bc197eff2a8ca79f5da4b4f42aa6ca192d5705029bf5950",
+  "scriptSha256": "4ba0e12674348dd0597f23215f936ab64551da50f76ce4994581be276b33c63d",
+  "runs": [
+    {
+      "round": 1,
+      "start": "2026-12-13T04:41:16.788Z",
+      "finishedAt": "2026-12-13T04:42:07.789Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "극장이 관객에게 자막 제공 시작 시점과 적용 회차를 알린다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "별빛극장, 이번 달부터 모든 토요일 저녁 공연에 한글 자막 제공",
+                "sourceQuote": "별빛극장은 이번 달부터 모든 토요일 저녁 공연에 한글 자막을 제공한다.",
+                "rationale": "관객이 한글 자막을 이용할 수 있는 극장과 시작 시점, 적용 회차를 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "자막 화면은 무대 양옆에 설치",
+                "sourceQuote": "자막 화면은 무대 양옆에 설치했다.",
+                "rationale": "관객이 공연 중 자막을 읽으려면 무대 양옆의 화면을 보면 된다는 점을 알려 준다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "평일 공연은 종전과 동일",
+                "sourceQuote": "평일 공연은 종전과 같다.",
+                "rationale": "평일 공연 운영이 유지된다는 설명이며 새 자막 제공 대상은 토요일 저녁으로 이미 명시돼 있다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 자막 화면은 무대 양옆에 설치",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "별빛극장, 이번 달부터 모든 토요일 저녁 공연에 한글 자막 제공",
+            "sourceQuote": "별빛극장은 이번 달부터 모든 토요일 저녁 공연에 한글 자막을 제공한다.",
+            "rationale": "관객이 한글 자막을 이용할 수 있는 극장과 시작 시점, 적용 회차를 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "이번 달부터 별빛극장의 토요일 저녁 공연은 모두 한글 자막과 함께 볼 수 있어요.",
+            "reason": "‘이번 달부터 별빛극장의 토요일 저녁 공연은 모두 한글 자막과 함께 볼 수 있어요.’는 별빛극장이 이번 달부터 모든 토요일 저녁 공연에 한글 자막을 제공한다는 뜻을 전달한다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "자막 화면은 무대 양옆에 설치",
+            "sourceQuote": "자막 화면은 무대 양옆에 설치했다.",
+            "rationale": "관객이 공연 중 자막을 읽으려면 무대 양옆의 화면을 보면 된다는 점을 알려 준다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "자막 화면이 무대 양옆에 설치됐다는 정보가 빠졌다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "평일 공연은 종전과 동일",
+            "sourceQuote": "평일 공연은 종전과 같다.",
+            "rationale": "평일 공연 운영이 유지된다는 설명이며 새 자막 제공 대상은 토요일 저녁으로 이미 명시돼 있다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "평일 공연은 종전과 같다는 정보가 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "start": "2026-12-13T04:42:07.789Z",
+      "finishedAt": "2026-12-13T04:42:16.698Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "극장이 관객에게 자막 제공 시작 시점과 적용 회차를 알린다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "별빛극장, 이번 달부터 모든 토요일 저녁 공연에 한글 자막 제공",
+                "sourceQuote": "별빛극장은 이번 달부터 모든 토요일 저녁 공연에 한글 자막을 제공한다.",
+                "rationale": "관객이 한글 자막을 이용할 수 있는 극장과 시작 시점, 적용 회차를 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "자막 화면은 무대 양옆에 설치",
+                "sourceQuote": "자막 화면은 무대 양옆에 설치했다.",
+                "rationale": "관객이 공연 중 자막을 읽으려면 무대 양옆의 화면을 보면 된다는 점을 알려 준다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "평일 공연은 종전과 동일",
+                "sourceQuote": "평일 공연은 종전과 같다.",
+                "rationale": "평일 공연 운영이 유지된다는 설명이며 새 자막 제공 대상은 토요일 저녁으로 이미 명시돼 있다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 자막 화면은 무대 양옆에 설치",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "별빛극장, 이번 달부터 모든 토요일 저녁 공연에 한글 자막 제공",
+            "sourceQuote": "별빛극장은 이번 달부터 모든 토요일 저녁 공연에 한글 자막을 제공한다.",
+            "rationale": "관객이 한글 자막을 이용할 수 있는 극장과 시작 시점, 적용 회차를 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "이번 달부터 별빛극장의 토요일 저녁 공연은 모두 한글 자막과 함께 볼 수 있어요.",
+            "reason": "‘이번 달부터 별빛극장의 토요일 저녁 공연은 모두 한글 자막과 함께 볼 수 있어요.’는 이번 달부터 별빛극장의 모든 토요일 저녁 공연에서 한글 자막을 제공한다는 뜻을 전달한다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "자막 화면은 무대 양옆에 설치",
+            "sourceQuote": "자막 화면은 무대 양옆에 설치했다.",
+            "rationale": "관객이 공연 중 자막을 읽으려면 무대 양옆의 화면을 보면 된다는 점을 알려 준다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "자막 화면이 무대 양옆에 설치됐다는 정보가 빠졌다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "평일 공연은 종전과 동일",
+            "sourceQuote": "평일 공연은 종전과 같다.",
+            "rationale": "평일 공연 운영이 유지된다는 설명이며 새 자막 제공 대상은 토요일 저녁으로 이미 명시돼 있다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "평일 공연이 종전과 같다는 정보가 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "start": "2026-12-13T04:42:16.698Z",
+      "finishedAt": "2026-12-13T04:42:25.183Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "극장이 관객에게 자막 제공 시작 시점과 적용 회차를 알린다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "별빛극장, 이번 달부터 모든 토요일 저녁 공연에 한글 자막 제공",
+                "sourceQuote": "별빛극장은 이번 달부터 모든 토요일 저녁 공연에 한글 자막을 제공한다.",
+                "rationale": "관객이 한글 자막을 이용할 수 있는 극장과 시작 시점, 적용 회차를 전한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "자막 화면은 무대 양옆에 설치",
+                "sourceQuote": "자막 화면은 무대 양옆에 설치했다.",
+                "rationale": "관객이 공연 중 자막을 읽으려면 무대 양옆의 화면을 보면 된다는 점을 알려 준다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "평일 공연은 종전과 동일",
+                "sourceQuote": "평일 공연은 종전과 같다.",
+                "rationale": "평일 공연 운영이 유지된다는 설명이며 새 자막 제공 대상은 토요일 저녁으로 이미 명시돼 있다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 자막 화면은 무대 양옆에 설치",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "별빛극장, 이번 달부터 모든 토요일 저녁 공연에 한글 자막 제공",
+            "sourceQuote": "별빛극장은 이번 달부터 모든 토요일 저녁 공연에 한글 자막을 제공한다.",
+            "rationale": "관객이 한글 자막을 이용할 수 있는 극장과 시작 시점, 적용 회차를 전한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "이번 달부터 별빛극장의 토요일 저녁 공연은 모두 한글 자막과 함께 볼 수 있어요.",
+            "reason": "‘이번 달부터 별빛극장의 토요일 저녁 공연은 모두 한글 자막과 함께 볼 수 있어요.’는 별빛극장이 이번 달부터 모든 토요일 저녁 공연에 한글 자막을 제공한다는 뜻을 전달한다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "자막 화면은 무대 양옆에 설치",
+            "sourceQuote": "자막 화면은 무대 양옆에 설치했다.",
+            "rationale": "관객이 공연 중 자막을 읽으려면 무대 양옆의 화면을 보면 된다는 점을 알려 준다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "자막 화면이 무대 양옆에 설치됐다는 정보가 빠졌다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "평일 공연은 종전과 동일",
+            "sourceQuote": "평일 공연은 종전과 같다.",
+            "rationale": "평일 공연 운영이 유지된다는 설명이며 새 자막 제공 대상은 토요일 저녁으로 이미 명시돼 있다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "평일 공연이 종전과 같다는 정보가 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

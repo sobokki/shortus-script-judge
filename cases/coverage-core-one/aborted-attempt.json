@@ -1,0 +1,11 @@
+{
+  "startedAt": "2026-12-13T04:37:44.881Z",
+  "abortedAt": "2026-12-13T04:38:32.336Z",
+  "codeSha256": {
+    "evaluate.mjs": "0f28a78b06fd1d62163104ca148a53fc155cccf2d074d5e8331a2a05034d56f1",
+    "coverage-core-one.mjs": "65057d3202790f1f4dc8f2daef7296b60d132fd93b427ef5d6582072b17b6adb",
+    "config/coverage-core-one.json": "018ea6ba8973761944f289ab92041284f293e5f7941ee3d0b54acbd778c77ce6",
+    "coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76"
+  },
+  "reason": "측정 시작 신호와 최종 프롬프트 동결 시점이 엇갈려 재시작. 이전 결과는 분석에서 제외."
+}

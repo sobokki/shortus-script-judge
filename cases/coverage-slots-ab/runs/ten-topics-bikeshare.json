@@ -1,0 +1,400 @@
+{
+  "id": "ten-topics-bikeshare",
+  "group": "remaining",
+  "source": "시가 공유 자전거 이용 요금을 개편한다. 기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+  "script": "시의 공유 자전거는 기본 30분 요금을 그대로 유지합니다.",
+  "expected": "미충족",
+  "before": [
+    "미충족",
+    "미충족",
+    "미충족"
+  ],
+  "version": "6",
+  "hashes": {
+    "evaluate.mjs": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+    "coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+    "coverage-slots.mjs": "d2fd7da1fcafa01696456a7ea41b58a188f5e7d509d427fdea5c16824c94eeb6",
+    "config/coverage-templates.json": "1545017f64207e0d8869027cd804149251ef972ef94d72d98cfca261eb54bd69"
+  },
+  "cli": "codex-cli 0.174.0",
+  "runs": [
+    {
+      "round": 1,
+      "start": "2026-12-12T07:16:40.547Z",
+      "finishedAt": "2026-12-12T07:17:04.435Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "공유 자전거 이용 시간이 30분을 넘을 때 부담할 요금이 어떻게 바뀌는지 안내한다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "공유 자전거의 기본 30분 이후 추가 요금이 두 배로 인상",
+                "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+                "rationale": "인상되는 요금 항목과 인상 폭을 알려 준다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "시 공유 자전거의 기본 30분 초과 이용분",
+                "sourceQuote": "시가 공유 자전거 이용 요금을 개편한다. 기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+                "rationale": "원문은 기본 30분과 그 이후를 구분해 인상 범위를 초과 이용분으로 한정한다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "이용 시간이 30분을 넘으면 인상된 추가 요금 적용",
+                "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+                "rationale": "기본 30분을 넘기는지가 인상된 추가 요금을 부담하는 조건이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "unchanged-1",
+                "text": "공유 자전거의 기본 30분 요금 유지",
+                "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+                "rationale": "원문은 추가 요금이 오르더라도 기본 30분 요금은 유지된다고 명시한다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 공유 자전거의 기본 30분 이후 추가 요금이 두 배로 인상, 시 공유 자전거의 기본 30분 초과 이용분, 이용 시간이 30분을 넘으면 인상된 추가 요금 적용",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "공유 자전거의 기본 30분 이후 추가 요금이 두 배로 인상",
+            "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+            "rationale": "인상되는 요금 항목과 인상 폭을 알려 준다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "기본 30분 이후 추가 요금이 두 배로 오른다는 답이 빠졌다."
+          },
+          {
+            "id": "audience-1",
+            "text": "시 공유 자전거의 기본 30분 초과 이용분",
+            "sourceQuote": "시가 공유 자전거 이용 요금을 개편한다. 기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+            "rationale": "원문은 기본 30분과 그 이후를 구분해 인상 범위를 초과 이용분으로 한정한다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "요금 인상이 시 공유 자전거의 기본 30분 초과 이용분에 적용된다는 답이 빠졌다."
+          },
+          {
+            "id": "terms-1",
+            "text": "이용 시간이 30분을 넘으면 인상된 추가 요금 적용",
+            "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+            "rationale": "기본 30분을 넘기는지가 인상된 추가 요금을 부담하는 조건이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "이용 시간이 30분을 넘으면 인상된 추가 요금이 적용된다는 답이 빠졌다."
+          },
+          {
+            "id": "unchanged-1",
+            "text": "공유 자전거의 기본 30분 요금 유지",
+            "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+            "rationale": "원문은 추가 요금이 오르더라도 기본 30분 요금은 유지된다고 명시한다.",
+            "grade": "필수",
+            "slotId": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "status": "있음",
+            "scriptQuote": "시의 공유 자전거는 기본 30분 요금을 그대로 유지합니다.",
+            "reason": "‘시의 공유 자전거는 기본 30분 요금을 그대로 유지합니다.’는 공유 자전거의 기본 30분 요금이 유지된다는 원문과 같은 뜻이다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "start": "2026-12-12T07:17:04.435Z",
+      "finishedAt": "2026-12-12T07:17:14.767Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "공유 자전거 이용 시간이 30분을 넘을 때 부담할 요금이 어떻게 바뀌는지 안내한다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "공유 자전거의 기본 30분 이후 추가 요금이 두 배로 인상",
+                "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+                "rationale": "인상되는 요금 항목과 인상 폭을 알려 준다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "시 공유 자전거의 기본 30분 초과 이용분",
+                "sourceQuote": "시가 공유 자전거 이용 요금을 개편한다. 기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+                "rationale": "원문은 기본 30분과 그 이후를 구분해 인상 범위를 초과 이용분으로 한정한다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "이용 시간이 30분을 넘으면 인상된 추가 요금 적용",
+                "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+                "rationale": "기본 30분을 넘기는지가 인상된 추가 요금을 부담하는 조건이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "unchanged-1",
+                "text": "공유 자전거의 기본 30분 요금 유지",
+                "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+                "rationale": "원문은 추가 요금이 오르더라도 기본 30분 요금은 유지된다고 명시한다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 공유 자전거의 기본 30분 이후 추가 요금이 두 배로 인상, 시 공유 자전거의 기본 30분 초과 이용분, 이용 시간이 30분을 넘으면 인상된 추가 요금 적용",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "공유 자전거의 기본 30분 이후 추가 요금이 두 배로 인상",
+            "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+            "rationale": "인상되는 요금 항목과 인상 폭을 알려 준다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "기본 30분 이후의 추가 요금이 두 배로 인상된다는 답이 빠졌다."
+          },
+          {
+            "id": "audience-1",
+            "text": "시 공유 자전거의 기본 30분 초과 이용분",
+            "sourceQuote": "시가 공유 자전거 이용 요금을 개편한다. 기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+            "rationale": "원문은 기본 30분과 그 이후를 구분해 인상 범위를 초과 이용분으로 한정한다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "요금 인상이 시 공유 자전거의 기본 30분 초과 이용분에 적용된다는 답이 빠졌다."
+          },
+          {
+            "id": "terms-1",
+            "text": "이용 시간이 30분을 넘으면 인상된 추가 요금 적용",
+            "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+            "rationale": "기본 30분을 넘기는지가 인상된 추가 요금을 부담하는 조건이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "이용 시간이 30분을 넘으면 인상된 추가 요금이 적용된다는 답이 빠졌다."
+          },
+          {
+            "id": "unchanged-1",
+            "text": "공유 자전거의 기본 30분 요금 유지",
+            "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+            "rationale": "원문은 추가 요금이 오르더라도 기본 30분 요금은 유지된다고 명시한다.",
+            "grade": "필수",
+            "slotId": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "status": "있음",
+            "scriptQuote": "시의 공유 자전거는 기본 30분 요금을 그대로 유지합니다.",
+            "reason": "‘시의 공유 자전거는 기본 30분 요금을 그대로 유지합니다.’는 원문과 같이 공유 자전거의 기본 30분 요금이 유지된다고 답한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "start": "2026-12-12T07:17:14.767Z",
+      "finishedAt": "2026-12-12T07:17:24.458Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "공유 자전거 이용 시간이 30분을 넘을 때 부담할 요금이 어떻게 바뀌는지 안내한다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "공유 자전거의 기본 30분 이후 추가 요금이 두 배로 인상",
+                "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+                "rationale": "인상되는 요금 항목과 인상 폭을 알려 준다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "시 공유 자전거의 기본 30분 초과 이용분",
+                "sourceQuote": "시가 공유 자전거 이용 요금을 개편한다. 기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+                "rationale": "원문은 기본 30분과 그 이후를 구분해 인상 범위를 초과 이용분으로 한정한다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "이용 시간이 30분을 넘으면 인상된 추가 요금 적용",
+                "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+                "rationale": "기본 30분을 넘기는지가 인상된 추가 요금을 부담하는 조건이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "unchanged-1",
+                "text": "공유 자전거의 기본 30분 요금 유지",
+                "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+                "rationale": "원문은 추가 요금이 오르더라도 기본 30분 요금은 유지된다고 명시한다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 공유 자전거의 기본 30분 이후 추가 요금이 두 배로 인상, 시 공유 자전거의 기본 30분 초과 이용분, 이용 시간이 30분을 넘으면 인상된 추가 요금 적용",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "공유 자전거의 기본 30분 이후 추가 요금이 두 배로 인상",
+            "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+            "rationale": "인상되는 요금 항목과 인상 폭을 알려 준다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "기본 30분 이후 추가 요금이 두 배로 오른다는 변경 사항이 빠졌다."
+          },
+          {
+            "id": "audience-1",
+            "text": "시 공유 자전거의 기본 30분 초과 이용분",
+            "sourceQuote": "시가 공유 자전거 이용 요금을 개편한다. 기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+            "rationale": "원문은 기본 30분과 그 이후를 구분해 인상 범위를 초과 이용분으로 한정한다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "요금 인상이 시 공유 자전거의 기본 30분 초과 이용분에 적용된다는 답이 빠졌다."
+          },
+          {
+            "id": "terms-1",
+            "text": "이용 시간이 30분을 넘으면 인상된 추가 요금 적용",
+            "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+            "rationale": "기본 30분을 넘기는지가 인상된 추가 요금을 부담하는 조건이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "이용 시간이 30분을 넘으면 인상된 추가 요금이 적용된다는 조건이 빠졌다."
+          },
+          {
+            "id": "unchanged-1",
+            "text": "공유 자전거의 기본 30분 요금 유지",
+            "sourceQuote": "기본 30분 요금은 그대로지만 이후 추가 요금은 두 배로 오른다.",
+            "rationale": "원문은 추가 요금이 오르더라도 기본 30분 요금은 유지된다고 명시한다.",
+            "grade": "필수",
+            "slotId": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "status": "있음",
+            "scriptQuote": "시의 공유 자전거는 기본 30분 요금을 그대로 유지합니다.",
+            "reason": "‘시의 공유 자전거는 기본 30분 요금을 그대로 유지합니다.’는 공유 자전거의 기본 30분 요금이 유지된다는 원문과 같은 뜻이다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

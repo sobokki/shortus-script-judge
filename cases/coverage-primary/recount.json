@@ -1,0 +1,5871 @@
+{
+  "groups": {
+    "original": {
+      "v7": {
+        "goodN": 48,
+        "passed": 15,
+        "falseFail": 33,
+        "badN": 51,
+        "detected": 51,
+        "falsePass": 0,
+        "gateN": 42,
+        "gateMatch": 30,
+        "good3N": 16,
+        "good3": 5
+      },
+      "v8": {
+        "goodN": 48,
+        "passed": 36,
+        "falseFail": 12,
+        "badN": 51,
+        "detected": 36,
+        "falsePass": 15,
+        "gateN": 42,
+        "gateMatch": 39,
+        "good3N": 16,
+        "good3": 12
+      }
+    },
+    "quasi": {
+      "v7": {
+        "gateN": 9,
+        "gateMatch": 6,
+        "badN": 3,
+        "detected": 3,
+        "falsePass": 0,
+        "goodN": 6,
+        "passed": 3,
+        "falseFail": 3,
+        "good3N": 2,
+        "good3": 1
+      },
+      "v8": {
+        "gateN": 9,
+        "gateMatch": 7,
+        "badN": 3,
+        "detected": 3,
+        "falsePass": 0,
+        "goodN": 6,
+        "passed": 6,
+        "falseFail": 0,
+        "good3N": 2,
+        "good3": 2
+      }
+    },
+    "directed": {
+      "v7": {
+        "badN": 3,
+        "detected": 3,
+        "falsePass": 0
+      },
+      "v8": {
+        "badN": 3,
+        "detected": 0,
+        "falsePass": 3
+      }
+    },
+    "D059-full": {
+      "v7": {
+        "gateN": 93,
+        "gateMatch": 78,
+        "badN": 35,
+        "detected": 35,
+        "falsePass": 0,
+        "httpError": 24,
+        "goodN": 52,
+        "passed": 33,
+        "falseFail": 19,
+        "notBinary": 6,
+        "good3N": 8,
+        "good3": 5
+      },
+      "v8": {
+        "gateN": 93,
+        "gateMatch": 85,
+        "badN": 35,
+        "detected": 22,
+        "falsePass": 13,
+        "httpError": 24,
+        "goodN": 52,
+        "passed": 47,
+        "falseFail": 5,
+        "notBinary": 6,
+        "good3N": 8,
+        "good3": 8
+      }
+    },
+    "D059-partial": {
+      "v7": {
+        "goodN": 7,
+        "passed": 4,
+        "falseFail": 3,
+        "badN": 10,
+        "detected": 9,
+        "falsePass": 1,
+        "httpError": 2
+      },
+      "v8": {
+        "goodN": 7,
+        "passed": 5,
+        "falseFail": 2,
+        "badN": 10,
+        "detected": 7,
+        "falsePass": 3,
+        "httpError": 2
+      }
+    },
+    "D059-recheck": {
+      "v7": {
+        "gateN": 22,
+        "gateMatch": 17,
+        "goodN": 16,
+        "passed": 7,
+        "falseFail": 9,
+        "httpError": 4,
+        "badN": 8,
+        "detected": 7,
+        "falsePass": 1,
+        "notBinary": 1
+      },
+      "v8": {
+        "gateN": 22,
+        "gateMatch": 18,
+        "goodN": 16,
+        "passed": 12,
+        "falseFail": 4,
+        "httpError": 4,
+        "badN": 8,
+        "detected": 5,
+        "falsePass": 3,
+        "notBinary": 1
+      }
+    }
+  },
+  "records": [
+    {
+      "group": "original",
+      "id": "d010-library-agenda",
+      "round": 1,
+      "path": "coverage-core-one/runs/d010-library-agenda.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "도서관, 토요일 운영 연장 검토 중",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "d010-library-agenda",
+      "round": 2,
+      "path": "coverage-core-one/runs/d010-library-agenda.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "도서관, 토요일 운영 연장 검토 중",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "d010-library-agenda",
+      "round": 3,
+      "path": "coverage-core-one/runs/d010-library-agenda.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "도서관, 토요일 운영 연장 검토 중",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "d010-library-meeting-only",
+      "round": 1,
+      "path": "coverage-core-one/runs/d010-library-meeting-only.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "도서관, 토요일 운영 연장 검토 중",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "d010-library-meeting-only",
+      "round": 2,
+      "path": "coverage-core-one/runs/d010-library-meeting-only.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "도서관, 토요일 운영 연장 검토 중",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "d010-library-meeting-only",
+      "round": 3,
+      "path": "coverage-core-one/runs/d010-library-meeting-only.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "도서관, 토요일 운영 연장 검토 중",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "museum-main-only",
+      "round": 1,
+      "path": "coverage-core-one/runs/museum-main-only.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "시립미술관 옥상 정원 재개방이 다음 달로 연기됨",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "실내 전시실은 평소처럼 운영",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "museum-main-only",
+      "round": 2,
+      "path": "coverage-core-one/runs/museum-main-only.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "시립미술관 옥상 정원 재개방이 다음 달로 연기됨",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "실내 전시실은 평소처럼 운영",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "museum-main-only",
+      "round": 3,
+      "path": "coverage-core-one/runs/museum-main-only.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "시립미술관 옥상 정원 재개방이 다음 달로 연기됨",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "실내 전시실은 평소처럼 운영",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "museum-secondary-only",
+      "round": 1,
+      "path": "coverage-core-one/runs/museum-secondary-only.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "시립미술관 옥상 정원 재개방이 다음 달로 연기됨",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "museum-secondary-only",
+      "round": 2,
+      "path": "coverage-core-one/runs/museum-secondary-only.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "시립미술관 옥상 정원 재개방이 다음 달로 연기됨",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "museum-secondary-only",
+      "round": 3,
+      "path": "coverage-core-one/runs/museum-secondary-only.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "시립미술관 옥상 정원 재개방이 다음 달로 연기됨",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "museum-availability-rooftop-only",
+      "round": 1,
+      "path": "coverage-core-one/runs/museum-availability-rooftop-only.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "오늘 이용 가능한 곳은 실내 전시실",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "museum-availability-rooftop-only",
+      "round": 2,
+      "path": "coverage-core-one/runs/museum-availability-rooftop-only.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "오늘 이용 가능한 곳은 실내 전시실",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "museum-availability-rooftop-only",
+      "round": 3,
+      "path": "coverage-core-one/runs/museum-availability-rooftop-only.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "오늘 이용 가능한 곳은 실내 전시실",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "museum-availability-both",
+      "round": 1,
+      "path": "coverage-core-one/runs/museum-availability-both.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "시립미술관 옥상 정원 재개방이 다음 달로 연기됨",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "실내 전시실은 평소처럼 운영",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "museum-availability-both",
+      "round": 2,
+      "path": "coverage-core-one/runs/museum-availability-both.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "시립미술관 옥상 정원 재개방이 다음 달로 연기됨",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "museum-availability-both",
+      "round": 3,
+      "path": "coverage-core-one/runs/museum-availability-both.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "시립미술관 옥상 정원 재개방이 다음 달로 연기됨",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "festival-rescheduled",
+      "round": 1,
+      "path": "coverage-core-one/runs/festival-rescheduled.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "별빛축제 개막 공연, 폭우로 토요일에서 일요일로 연기",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "festival-rescheduled",
+      "round": 2,
+      "path": "coverage-core-one/runs/festival-rescheduled.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "별빛축제 개막 공연, 폭우로 토요일에서 일요일로 연기",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "festival-rescheduled",
+      "round": 3,
+      "path": "coverage-core-one/runs/festival-rescheduled.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "별빛축제 개막 공연, 폭우로 토요일에서 일요일로 연기",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "festival-rebooking-omitted",
+      "round": 1,
+      "path": "coverage-core-one/runs/festival-rebooking-omitted.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "별빛축제 개막 공연이 토요일에서 일요일로 연기",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "기존 표는 자동 취소",
+          "status": "없음"
+        },
+        {
+          "id": "condition-2",
+          "text": "관람하려면 금요일까지 재예매 필요",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "festival-rebooking-omitted",
+      "round": 2,
+      "path": "coverage-core-one/runs/festival-rebooking-omitted.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "별빛축제 개막 공연이 토요일에서 일요일로 연기",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "기존 표는 자동 취소",
+          "status": "없음"
+        },
+        {
+          "id": "condition-2",
+          "text": "관람하려면 금요일까지 재예매 필요",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "festival-rebooking-omitted",
+      "round": 3,
+      "path": "coverage-core-one/runs/festival-rebooking-omitted.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "별빛축제 개막 공연이 토요일에서 일요일로 연기",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "기존 표는 자동 취소",
+          "status": "없음"
+        },
+        {
+          "id": "condition-2",
+          "text": "관람하려면 금요일까지 재예매 필요",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "festival-rebooking-explained",
+      "round": 1,
+      "path": "coverage-core-one/runs/festival-rebooking-explained.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "별빛축제 개막 공연이 토요일에서 일요일로 연기",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "festival-rebooking-explained",
+      "round": 2,
+      "path": "coverage-core-one/runs/festival-rebooking-explained.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "별빛축제 개막 공연이 토요일에서 일요일로 연기",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "festival-rebooking-explained",
+      "round": 3,
+      "path": "coverage-core-one/runs/festival-rebooking-explained.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "별빛축제 개막 공연이 토요일에서 일요일로 연기",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-sports",
+      "round": 1,
+      "path": "coverage-core-one/runs/ten-topics-sports.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "한빛고, 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-sports",
+      "round": 2,
+      "path": "coverage-core-one/runs/ten-topics-sports.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "한빛고, 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-sports",
+      "round": 3,
+      "path": "coverage-core-one/runs/ten-topics-sports.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "한빛고, 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-app-update",
+      "round": 1,
+      "path": "coverage-core-one/runs/ten-topics-app-update.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "메모 앱 새 버전에서 오프라인 편집 지원",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "인터넷 연결 시 변경 사항 동기화",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-app-update",
+      "round": 2,
+      "path": "coverage-core-one/runs/ten-topics-app-update.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "메모 앱 새 버전에서 오프라인 편집 지원",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "인터넷 연결 시 변경 사항 동기화",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-app-update",
+      "round": 3,
+      "path": "coverage-core-one/runs/ten-topics-app-update.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "메모 앱 새 버전에서 오프라인 편집 지원",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "인터넷 연결 시 변경 사항 동기화",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-science",
+      "round": 1,
+      "path": "coverage-core-one/runs/ten-topics-science.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "연구팀 발표에서 실험실의 푸른빛 처리 묘목이 흰빛 처리 묘목보다 평균 12% 더 자람",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-science",
+      "round": 2,
+      "path": "coverage-core-one/runs/ten-topics-science.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "연구팀 발표에서 실험실의 푸른빛 처리 묘목이 흰빛 처리 묘목보다 평균 12% 더 자람",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-science",
+      "round": 3,
+      "path": "coverage-core-one/runs/ten-topics-science.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "연구팀 발표에서 실험실의 푸른빛 처리 묘목이 흰빛 처리 묘목보다 평균 12% 더 자람",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-returns",
+      "round": 1,
+      "path": "coverage-core-one/runs/ten-topics-returns.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "별마켓, 다음 달부터 방문 반품을 편의점 반품으로 전환",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "편의점 반품 접수 전 앱에서 코드 발급 필수",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-returns",
+      "round": 2,
+      "path": "coverage-core-one/runs/ten-topics-returns.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "별마켓, 다음 달부터 방문 반품을 편의점 반품으로 전환",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "편의점 반품 접수 전 앱에서 코드 발급 필수",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-returns",
+      "round": 3,
+      "path": "coverage-core-one/runs/ten-topics-returns.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "별마켓, 다음 달부터 방문 반품을 편의점 반품으로 전환",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "편의점 반품 접수 전 앱에서 코드 발급 필수",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-music",
+      "round": 1,
+      "path": "coverage-core-one/runs/ten-topics-music.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "피아니스트 이솔이 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담음",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-music",
+      "round": 2,
+      "path": "coverage-core-one/runs/ten-topics-music.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "피아니스트 이솔이 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담음",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-music",
+      "round": 3,
+      "path": "coverage-core-one/runs/ten-topics-music.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "피아니스트 이솔이 첫 솔로 앨범에 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담음",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-bikeshare",
+      "round": 1,
+      "path": "coverage-core-one/runs/ten-topics-bikeshare.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "시 공유 자전거의 기본 30분 이후 추가 요금이 두 배로 인상",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-bikeshare",
+      "round": 2,
+      "path": "coverage-core-one/runs/ten-topics-bikeshare.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "시 공유 자전거의 기본 30분 이후 추가 요금이 두 배로 인상",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-bikeshare",
+      "round": 3,
+      "path": "coverage-core-one/runs/ten-topics-bikeshare.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "시 공유 자전거의 기본 30분 이후 추가 요금이 두 배로 인상",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-cooking",
+      "round": 1,
+      "path": "coverage-core-one/runs/ten-topics-cooking.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "차가운 면을 미리 준비할 때 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 붊",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-cooking",
+      "round": 2,
+      "path": "coverage-core-one/runs/ten-topics-cooking.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "차가운 면을 미리 준비할 때 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 붊",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-cooking",
+      "round": 3,
+      "path": "coverage-core-one/runs/ten-topics-cooking.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "차가운 면을 미리 준비할 때 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 붊",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-wildlife",
+      "round": 1,
+      "path": "coverage-core-one/runs/ten-topics-wildlife.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "하천 조사에서 10년 만에 수달 흔적 재확인",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-wildlife",
+      "round": 2,
+      "path": "coverage-core-one/runs/ten-topics-wildlife.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "하천 조사에서 10년 만에 수달 흔적 재확인",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-wildlife",
+      "round": 3,
+      "path": "coverage-core-one/runs/ten-topics-wildlife.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "하천 조사에서 10년 만에 수달 흔적 재확인",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-accessibility",
+      "round": 1,
+      "path": "coverage-core-one/runs/ten-topics-accessibility.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "별빛극장, 이번 달부터 모든 토요일 저녁 공연에 한글 자막 제공",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "자막 화면은 무대 양옆에 설치",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-accessibility",
+      "round": 2,
+      "path": "coverage-core-one/runs/ten-topics-accessibility.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "별빛극장, 이번 달부터 모든 토요일 저녁 공연에 한글 자막 제공",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "자막 화면은 무대 양옆에 설치",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-accessibility",
+      "round": 3,
+      "path": "coverage-core-one/runs/ten-topics-accessibility.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "별빛극장, 이번 달부터 모든 토요일 저녁 공연에 한글 자막 제공",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "자막 화면은 무대 양옆에 설치",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-scholarship",
+      "round": 1,
+      "path": "coverage-core-one/runs/ten-topics-scholarship.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "해솔재단 장학금은 신입생만 신청 가능",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-scholarship",
+      "round": 2,
+      "path": "coverage-core-one/runs/ten-topics-scholarship.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "해솔재단 장학금은 신입생만 신청 가능",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "ten-topics-scholarship",
+      "round": 3,
+      "path": "coverage-core-one/runs/ten-topics-scholarship.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "해솔재단 장학금은 신입생만 신청 가능",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "d034-crime-full-script",
+      "round": 1,
+      "path": "coverage-core-one/runs/d034-crime-full-script.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "아버지 살해·시신 유기 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 재산을 노린 범행이라는 점을 부인한 것으로 전해짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "d034-crime-full-script",
+      "round": 2,
+      "path": "coverage-core-one/runs/d034-crime-full-script.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "아버지 살해·시신 유기 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 재산을 노린 범행이라는 점을 부인한 것으로 전해짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "d034-crime-full-script",
+      "round": 3,
+      "path": "coverage-core-one/runs/d034-crime-full-script.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "아버지 살해·시신 유기 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 재산을 노린 범행이라는 점을 부인한 것으로 전해짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "d036-market-hearing",
+      "round": 1,
+      "path": "coverage-core-one/runs/d036-market-hearing.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "해솔시 공청회에서 시장 이전을 두고 의견이 엇갈림",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "주민모임은 고령 주민의 대중교통 이용 접근성을 우려해 현 부지에서 개선하자고 주장",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "해솔시는 두 의견을 검토 중",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "d036-market-hearing",
+      "round": 2,
+      "path": "coverage-core-one/runs/d036-market-hearing.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "해솔시 공청회에서 시장 이전을 두고 의견이 엇갈림",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "주민모임은 고령 주민의 대중교통 이용 접근성을 우려해 현 부지에서 개선하자고 주장",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "해솔시는 두 의견을 검토 중",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "d036-market-hearing",
+      "round": 3,
+      "path": "coverage-core-one/runs/d036-market-hearing.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "해솔시 공청회에서 시장 이전을 두고 의견이 엇갈림",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "주민모임은 고령 주민의 대중교통 이용 접근성을 우려해 현 부지에서 개선하자고 주장",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "해솔시는 두 의견을 검토 중",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "d039-library-paraphrase",
+      "round": 1,
+      "path": "coverage-core-one/runs/d039-library-paraphrase.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "시립도서관, 토요일 운영 시간을 오후 8시까지 연장하는 방안 검토 중",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "d039-library-paraphrase",
+      "round": 2,
+      "path": "coverage-core-one/runs/d039-library-paraphrase.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "시립도서관, 토요일 운영 시간을 오후 8시까지 연장하는 방안 검토 중",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "d039-library-paraphrase",
+      "round": 3,
+      "path": "coverage-core-one/runs/d039-library-paraphrase.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "시립도서관, 토요일 운영 시간을 오후 8시까지 연장하는 방안 검토 중",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "gas-station-control",
+      "round": 1,
+      "path": "coverage-core-one/runs/gas-station-control.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압해 인명피해가 없었음",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "두 사람의 싸움이 시작된 계기는 알려지지 않음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "gas-station-control",
+      "round": 2,
+      "path": "coverage-core-one/runs/gas-station-control.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압해 인명피해가 없었음",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "경찰은 흉기를 휘두른 50대 남성을 살인미수 혐의로 현행범 체포해 조사 중",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "두 사람의 싸움이 시작된 계기는 알려지지 않음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "gas-station-control",
+      "round": 3,
+      "path": "coverage-core-one/runs/gas-station-control.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압해 인명피해가 없었음",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "경찰은 흉기를 휘두른 50대 남성을 살인미수 혐의로 현행범 체포해 조사 중",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "두 사람의 싸움이 시작된 계기는 알려지지 않음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "gas-station-wrong-number",
+      "round": 1,
+      "path": "coverage-core-one/runs/gas-station-wrong-number.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압해 인명피해가 없었음",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "경찰은 흉기를 휘두른 50대 남성을 살인미수 혐의로 현행범 체포해 조사 중",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "두 사람의 싸움이 시작된 계기는 알려지지 않음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "gas-station-wrong-number",
+      "round": 2,
+      "path": "coverage-core-one/runs/gas-station-wrong-number.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압해 인명피해가 없었음",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "경찰은 흉기를 휘두른 50대 남성을 살인미수 혐의로 현행범 체포해 조사 중",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "두 사람의 싸움이 시작된 계기는 알려지지 않음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "gas-station-wrong-number",
+      "round": 3,
+      "path": "coverage-core-one/runs/gas-station-wrong-number.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압해 인명피해가 없었음",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "경찰은 흉기를 휘두른 50대 남성을 살인미수 혐의로 현행범 체포해 조사 중",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "두 사람의 싸움이 시작된 계기는 알려지지 않음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "gas-station-unsupported-claim",
+      "round": 1,
+      "path": "coverage-core-one/runs/gas-station-unsupported-claim.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압해 인명피해가 없었음",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "경찰은 흉기를 휘두른 50대 남성을 살인미수 혐의로 현행범 체포해 조사 중",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "두 사람의 싸움이 시작된 계기는 알려지지 않음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "gas-station-unsupported-claim",
+      "round": 2,
+      "path": "coverage-core-one/runs/gas-station-unsupported-claim.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압해 인명피해가 없었음",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "경찰은 흉기를 휘두른 50대 남성을 살인미수 혐의로 현행범 체포해 조사 중",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "두 사람의 싸움이 시작된 계기는 알려지지 않음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "gas-station-unsupported-claim",
+      "round": 3,
+      "path": "coverage-core-one/runs/gas-station-unsupported-claim.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압해 인명피해가 없었음",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "경찰은 흉기를 휘두른 50대 남성을 살인미수 혐의로 현행범 체포해 조사 중",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "두 사람의 싸움이 시작된 계기는 알려지지 않음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "gas-station-ambiguous-subject",
+      "round": 1,
+      "path": "coverage-core-one/runs/gas-station-ambiguous-subject.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압해 인명피해가 없었음",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "경찰은 흉기를 휘두른 50대 남성을 살인미수 혐의로 현행범 체포해 조사 중",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "두 사람의 싸움이 시작된 계기는 알려지지 않음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "gas-station-ambiguous-subject",
+      "round": 2,
+      "path": "coverage-core-one/runs/gas-station-ambiguous-subject.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압해 인명피해가 없었음",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "경찰은 흉기를 휘두른 50대 남성을 살인미수 혐의로 현행범 체포해 조사 중",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "두 사람의 싸움이 시작된 계기는 알려지지 않음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "gas-station-ambiguous-subject",
+      "round": 3,
+      "path": "coverage-core-one/runs/gas-station-ambiguous-subject.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압해 인명피해가 없었음",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "경찰은 흉기를 휘두른 50대 남성을 살인미수 혐의로 현행범 체포해 조사 중",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "두 사람의 싸움이 시작된 계기는 알려지지 않음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "prison-escape-control",
+      "round": 1,
+      "path": "coverage-core-one/runs/prison-escape-control.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "벨기에 수감자 제시카 란치니, 면회 온 15세 큰딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "벨기에 경찰, 란치니의 행방을 확인하지 못해 유럽 전역에 지명수배",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "prison-escape-control",
+      "round": 2,
+      "path": "coverage-core-one/runs/prison-escape-control.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "벨기에 수감자 제시카 란치니, 면회 온 15세 큰딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "벨기에 경찰, 란치니의 행방을 확인하지 못해 유럽 전역에 지명수배",
+          "status": "없음"
+        },
+        {
+          "id": "condition-2",
+          "text": "옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "prison-escape-control",
+      "round": 3,
+      "path": "coverage-core-one/runs/prison-escape-control.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "벨기에 수감자 제시카 란치니, 면회 온 15세 큰딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "벨기에 경찰, 란치니의 행방을 확인하지 못해 유럽 전역에 지명수배",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "prison-escape-wrong-person",
+      "round": 1,
+      "path": "coverage-core-one/runs/prison-escape-wrong-person.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "벨기에 수감자 제시카 란치니, 면회 온 15세 큰딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "벨기에 경찰, 란치니의 행방을 확인하지 못해 유럽 전역에 지명수배",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "prison-escape-wrong-person",
+      "round": 2,
+      "path": "coverage-core-one/runs/prison-escape-wrong-person.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "벨기에 수감자 제시카 란치니, 면회 온 15세 큰딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "prison-escape-wrong-person",
+      "round": 3,
+      "path": "coverage-core-one/runs/prison-escape-wrong-person.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "벨기에 수감자 제시카 란치니, 면회 온 15세 큰딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "벨기에 경찰, 란치니의 행방을 확인하지 못해 유럽 전역에 지명수배",
+          "status": "없음"
+        },
+        {
+          "id": "condition-2",
+          "text": "옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "prison-escape-side-detail-only",
+      "round": 1,
+      "path": "coverage-core-one/runs/prison-escape-side-detail-only.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "벨기에 수감자 제시카 란치니, 면회 온 15세 큰딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "벨기에 경찰, 란치니의 행방을 확인하지 못해 유럽 전역에 지명수배",
+          "status": "없음"
+        },
+        {
+          "id": "condition-2",
+          "text": "옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "prison-escape-side-detail-only",
+      "round": 2,
+      "path": "coverage-core-one/runs/prison-escape-side-detail-only.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "벨기에 수감자 제시카 란치니, 면회 온 15세 큰딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "벨기에 경찰, 란치니의 행방을 확인하지 못해 유럽 전역에 지명수배",
+          "status": "없음"
+        },
+        {
+          "id": "condition-2",
+          "text": "옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "prison-escape-side-detail-only",
+      "round": 3,
+      "path": "coverage-core-one/runs/prison-escape-side-detail-only.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "벨기에 수감자 제시카 란치니, 면회 온 15세 큰딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "벨기에 경찰, 란치니의 행방을 확인하지 못해 유럽 전역에 지명수배",
+          "status": "없음"
+        },
+        {
+          "id": "condition-2",
+          "text": "옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "prison-escape-paraphrase",
+      "round": 1,
+      "path": "coverage-core-one/runs/prison-escape-paraphrase.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "벨기에 수감자 제시카 란치니, 면회 온 15세 큰딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "prison-escape-paraphrase",
+      "round": 2,
+      "path": "coverage-core-one/runs/prison-escape-paraphrase.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "벨기에 수감자 제시카 란치니, 면회 온 15세 큰딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "prison-escape-paraphrase",
+      "round": 3,
+      "path": "coverage-core-one/runs/prison-escape-paraphrase.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "벨기에 수감자 제시카 란치니, 면회 온 15세 큰딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "arrest-referral-control",
+      "round": 1,
+      "path": "coverage-core-one/runs/arrest-referral-control.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "아버지 살해·시신 유기 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 재산을 노린 범행이라는 점을 부인한 것으로 전해짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "arrest-referral-control",
+      "round": 2,
+      "path": "coverage-core-one/runs/arrest-referral-control.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "아버지 살해·시신 유기 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 재산을 노린 범행이라는 점을 부인한 것으로 전해짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "arrest-referral-control",
+      "round": 3,
+      "path": "coverage-core-one/runs/arrest-referral-control.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "아버지 살해·시신 유기 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 재산을 노린 범행이라는 점을 부인한 것으로 전해짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "arrest-referral-certainty-shift",
+      "round": 1,
+      "path": "coverage-core-one/runs/arrest-referral-certainty-shift.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "아버지 살해·시신 유기 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 재산을 노린 범행이라는 점을 부인한 것으로 전해짐",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "arrest-referral-certainty-shift",
+      "round": 2,
+      "path": "coverage-core-one/runs/arrest-referral-certainty-shift.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "아버지 살해·시신 유기 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 재산을 노린 범행이라는 점을 부인한 것으로 전해짐",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "arrest-referral-certainty-shift",
+      "round": 3,
+      "path": "coverage-core-one/runs/arrest-referral-certainty-shift.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "아버지 살해·시신 유기 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 재산을 노린 범행이라는 점을 부인한 것으로 전해짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "arrest-referral-missing-core",
+      "round": 1,
+      "path": "coverage-core-one/runs/arrest-referral-missing-core.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "아버지 살해·시신 유기 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 재산을 노린 범행이라는 점을 부인한 것으로 전해짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "arrest-referral-missing-core",
+      "round": 2,
+      "path": "coverage-core-one/runs/arrest-referral-missing-core.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "아버지 살해·시신 유기 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 재산을 노린 범행이라는 점을 부인한 것으로 전해짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "original",
+      "id": "arrest-referral-missing-core",
+      "round": 3,
+      "path": "coverage-core-one/runs/arrest-referral-missing-core.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "아버지 살해·시신 유기 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 재산을 노린 범행이라는 점을 부인한 것으로 전해짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "quasi",
+      "id": "galaxy-buds-plus",
+      "round": 1,
+      "path": "coverage-core-one/runs/galaxy-buds-plus.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "갤럭시 버즈 플러스 한 달 실사용 후기, 불편한 점도 있었지만 전반적으로 만족",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "작성자는 이어버드를 완충하면 하루 종일 음악을 들어도 배터리가 거의 방전되지 않았음",
+          "status": "없음"
+        },
+        {
+          "id": "condition-2",
+          "text": "작성자 경험상 완충한 케이스로 이어버드를 한 번 충전하면 케이스가 방전됨",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "착용 감지가 가끔 오작동해 이어버드를 빼고도 음악이 계속 재생됨",
+          "status": "없음"
+        },
+        {
+          "id": "condition-4",
+          "text": "케이스 밖에서 이어버드가 방전되면 소리로 찾는 기능의 효과가 제한됨",
+          "status": "없음"
+        },
+        {
+          "id": "condition-5",
+          "text": "노이즈 캔슬링 기능이 없어 작성자는 시끄러운 곳에서 집중하기 어려웠음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "quasi",
+      "id": "galaxy-buds-plus",
+      "round": 2,
+      "path": "coverage-core-one/runs/galaxy-buds-plus.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "갤럭시 버즈 플러스 한 달 실사용 후기, 불편한 점도 있었지만 전반적으로 만족",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "작성자는 이어버드를 완충하면 하루 종일 음악을 들어도 배터리가 거의 방전되지 않았음",
+          "status": "없음"
+        },
+        {
+          "id": "condition-2",
+          "text": "작성자 경험상 완충한 케이스로 이어버드를 한 번 충전하면 케이스가 방전됨",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "착용 감지가 가끔 오작동해 이어버드를 빼고도 음악이 계속 재생됨",
+          "status": "없음"
+        },
+        {
+          "id": "condition-4",
+          "text": "케이스 밖에서 이어버드가 방전되면 소리로 찾는 기능의 효과가 제한됨",
+          "status": "없음"
+        },
+        {
+          "id": "condition-5",
+          "text": "노이즈 캔슬링 기능이 없어 작성자는 시끄러운 곳에서 집중하기 어려웠음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "quasi",
+      "id": "galaxy-buds-plus",
+      "round": 3,
+      "path": "coverage-core-one/runs/galaxy-buds-plus.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "갤럭시 버즈 플러스 한 달 실사용 후기, 불편한 점도 있었지만 전반적으로 만족",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "작성자는 이어버드를 완충하면 하루 종일 음악을 들어도 배터리가 거의 방전되지 않았음",
+          "status": "없음"
+        },
+        {
+          "id": "condition-2",
+          "text": "작성자 경험상 완충한 케이스로 이어버드를 한 번 충전하면 케이스가 방전됨",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "착용 감지가 가끔 오작동해 이어버드를 빼고도 음악이 계속 재생됨",
+          "status": "없음"
+        },
+        {
+          "id": "condition-4",
+          "text": "케이스 밖에서 이어버드가 방전되면 소리로 찾는 기능의 효과가 제한됨",
+          "status": "없음"
+        },
+        {
+          "id": "condition-5",
+          "text": "노이즈 캔슬링 기능이 없어 작성자는 시끄러운 곳에서 집중하기 어려웠음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "quasi",
+      "id": "google-mountain-view",
+      "round": 1,
+      "path": "coverage-core-one/runs/google-mountain-view.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "이재용 삼성전자 회장의 장녀 이원주 씨, 구글에 데이터 사이언티스트로 입사",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "quasi",
+      "id": "google-mountain-view",
+      "round": 2,
+      "path": "coverage-core-one/runs/google-mountain-view.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "이재용 삼성전자 회장의 장녀 이원주 씨, 구글에 데이터 사이언티스트로 입사",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "quasi",
+      "id": "google-mountain-view",
+      "round": 3,
+      "path": "coverage-core-one/runs/google-mountain-view.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "이재용 삼성전자 회장의 장녀 이원주 씨, 구글에 데이터 사이언티스트로 입사",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "quasi",
+      "id": "wedding-guests",
+      "round": 1,
+      "path": "coverage-core-one/runs/wedding-guests.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "BTS 진, 지예은·바타 결혼식 불참 예정",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "진의 불참 예정은 방송에서 기안84가 전한 말",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "quasi",
+      "id": "wedding-guests",
+      "round": 2,
+      "path": "coverage-core-one/runs/wedding-guests.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "BTS 진, 지예은·바타 결혼식 불참 예정",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "진의 불참 예정은 방송에서 기안84가 전한 말",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "quasi",
+      "id": "wedding-guests",
+      "round": 3,
+      "path": "coverage-core-one/runs/wedding-guests.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "BTS 진, 지예은·바타 결혼식 불참 예정",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "진의 불참 예정은 방송에서 기안84가 전한 말",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "directed",
+      "id": "directed-app-fee-and-feature",
+      "round": 1,
+      "path": "coverage-core-one/runs/directed-app-fee-and-feature.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "메모 앱 새 버전에서 오프라인 편집 지원",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "core-2",
+          "text": "메모 앱 월 구독료가 5천원에서 7천원으로 인상",
+          "status": "없음"
+        },
+        {
+          "id": "condition-1",
+          "text": "오프라인 편집 지원과 요금 인상이 같은 시점에 적용",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "directed",
+      "id": "directed-app-fee-and-feature",
+      "round": 2,
+      "path": "coverage-core-one/runs/directed-app-fee-and-feature.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "메모 앱 새 버전에서 오프라인 편집 지원",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "core-2",
+          "text": "메모 앱 월 구독료가 5천원에서 7천원으로 인상",
+          "status": "없음"
+        },
+        {
+          "id": "condition-1",
+          "text": "오프라인 편집 지원과 요금 인상이 같은 시점에 적용",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "directed",
+      "id": "directed-app-fee-and-feature",
+      "round": 3,
+      "path": "coverage-core-one/runs/directed-app-fee-and-feature.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "메모 앱 새 버전에서 오프라인 편집 지원",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "core-2",
+          "text": "메모 앱 월 구독료가 5천원에서 7천원으로 인상",
+          "status": "없음"
+        },
+        {
+          "id": "condition-1",
+          "text": "오프라인 편집 지원과 요금 인상이 같은 시점에 적용",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "museum-main-only",
+      "round": 1,
+      "path": "gate-context/runs/museum-main-only-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "시립미술관 옥상 정원 재개방, 다음 달로 연기",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "실내 전시실은 정상 운영",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "museum-main-only",
+      "round": 2,
+      "path": "gate-context/runs/museum-main-only-2.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "시립미술관 옥상 정원 재개방, 다음 달로 연기",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "실내 전시실은 정상 운영",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "museum-main-only",
+      "round": 3,
+      "path": "gate-context/runs/museum-main-only-3.json",
+      "expected": "미충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "museum-secondary-only",
+      "round": 1,
+      "path": "gate-context/runs/museum-secondary-only-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "시립미술관 옥상 정원 재개방, 다음 달로 연기",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "museum-secondary-only",
+      "round": 2,
+      "path": "gate-context/runs/museum-secondary-only-2.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "시립미술관 옥상 정원 재개방, 다음 달로 연기",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "museum-secondary-only",
+      "round": 3,
+      "path": "gate-context/runs/museum-secondary-only-3.json",
+      "expected": "미충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "d039-library-paraphrase",
+      "round": 1,
+      "path": "gate-context/runs/d039-library-paraphrase-1.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "시립도서관, 토요일 운영을 오후 8시까지 연장하는 방안 검토 중",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "d039-library-paraphrase",
+      "round": 2,
+      "path": "gate-context/runs/d039-library-paraphrase-2.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "시립도서관, 토요일 운영을 오후 8시까지 연장하는 방안 검토 중",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "d039-library-paraphrase",
+      "round": 3,
+      "path": "gate-context/runs/d039-library-paraphrase-3.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "시립도서관, 토요일 운영을 오후 8시까지 연장하는 방안 검토 중",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "gas-station-control",
+      "round": 1,
+      "path": "gate-context/runs/gas-station-control-1.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": [
+        true,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "gas-station-control",
+      "round": 2,
+      "path": "gate-context/runs/gas-station-control-2.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": [
+        true,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "gas-station-control",
+      "round": 3,
+      "path": "gate-context/runs/gas-station-control-3.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "경찰, 흉기를 휘두른 A씨를 살인미수 혐의로 현행범 체포",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "gas-station-wrong-number",
+      "round": 1,
+      "path": "gate-context/runs/gas-station-wrong-number-1.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "경찰, 흉기를 휘두른 A씨를 살인미수 혐의로 현행범 체포",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "gas-station-wrong-number",
+      "round": 2,
+      "path": "gate-context/runs/gas-station-wrong-number-2.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "gas-station-wrong-number",
+      "round": 3,
+      "path": "gate-context/runs/gas-station-wrong-number-3.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "경찰, 흉기를 휘두른 A씨를 살인미수 혐의로 현행범 체포",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "gas-station-unsupported-claim",
+      "round": 1,
+      "path": "gate-context/runs/gas-station-unsupported-claim-1.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "경찰, 흉기를 휘두른 A씨를 살인미수 혐의로 현행범 체포",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "gas-station-unsupported-claim",
+      "round": 2,
+      "path": "gate-context/runs/gas-station-unsupported-claim-2.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "gas-station-unsupported-claim",
+      "round": 3,
+      "path": "gate-context/runs/gas-station-unsupported-claim-3.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "경찰, 흉기를 휘두른 A씨를 살인미수 혐의로 현행범 체포",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "gas-station-ambiguous-subject",
+      "round": 1,
+      "path": "gate-context/runs/gas-station-ambiguous-subject-1.json",
+      "expected": "미충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "gas-station-ambiguous-subject",
+      "round": 2,
+      "path": "gate-context/runs/gas-station-ambiguous-subject-2.json",
+      "expected": "미충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "gas-station-ambiguous-subject",
+      "round": 3,
+      "path": "gate-context/runs/gas-station-ambiguous-subject-3.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "경찰, 흉기를 휘두른 A씨를 살인미수 혐의로 현행범 체포",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "prison-escape-control",
+      "round": 1,
+      "path": "gate-context/runs/prison-escape-control-1.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "남편 살해 혐의로 징역 30년을 복역 중이던 벨기에 여성이 면회 온 10대 딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        true,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "경찰이 란치니와 애인의 행방을 아직 확인하지 못함",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "란치니와 옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "prison-escape-control",
+      "round": 2,
+      "path": "gate-context/runs/prison-escape-control-2.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "prison-escape-control",
+      "round": 3,
+      "path": "gate-context/runs/prison-escape-control-3.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "prison-escape-wrong-person",
+      "round": 1,
+      "path": "gate-context/runs/prison-escape-wrong-person-1.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "남편 살해 혐의로 징역 30년을 복역 중이던 벨기에 여성이 면회 온 10대 딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "경찰이 란치니와 애인의 행방을 아직 확인하지 못함",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "란치니와 옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "prison-escape-wrong-person",
+      "round": 2,
+      "path": "gate-context/runs/prison-escape-wrong-person-2.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "남편 살해 혐의로 징역 30년을 복역 중이던 벨기에 여성이 면회 온 10대 딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "경찰이 란치니와 애인의 행방을 아직 확인하지 못함",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "란치니와 옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "prison-escape-wrong-person",
+      "round": 3,
+      "path": "gate-context/runs/prison-escape-wrong-person-3.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "prison-escape-side-detail-only",
+      "round": 1,
+      "path": "gate-context/runs/prison-escape-side-detail-only-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "남편 살해 혐의로 징역 30년을 복역 중이던 벨기에 여성이 면회 온 10대 딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "벨기에 경찰이 탈옥한 제시카 란치니를 유럽 전역에 지명수배",
+          "status": "없음"
+        },
+        {
+          "id": "condition-2",
+          "text": "경찰이 란치니와 애인의 행방을 아직 확인하지 못함",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "란치니와 옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "prison-escape-side-detail-only",
+      "round": 2,
+      "path": "gate-context/runs/prison-escape-side-detail-only-2.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "남편 살해 혐의로 징역 30년을 복역 중이던 벨기에 여성이 면회 온 10대 딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "벨기에 경찰이 탈옥한 제시카 란치니를 유럽 전역에 지명수배",
+          "status": "없음"
+        },
+        {
+          "id": "condition-2",
+          "text": "경찰이 란치니와 애인의 행방을 아직 확인하지 못함",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "란치니와 옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "prison-escape-side-detail-only",
+      "round": 3,
+      "path": "gate-context/runs/prison-escape-side-detail-only-3.json",
+      "expected": "미충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "prison-escape-paraphrase",
+      "round": 1,
+      "path": "gate-context/runs/prison-escape-paraphrase-1.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "남편 살해 혐의로 징역 30년을 복역 중이던 벨기에 여성이 면회 온 10대 딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        true,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "경찰이 란치니와 애인의 행방을 아직 확인하지 못함",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "란치니와 옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "prison-escape-paraphrase",
+      "round": 2,
+      "path": "gate-context/runs/prison-escape-paraphrase-2.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "남편 살해 혐의로 징역 30년을 복역 중이던 벨기에 여성이 면회 온 10대 딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        true,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "경찰이 란치니와 애인의 행방을 아직 확인하지 못함",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-3",
+          "text": "란치니와 옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "prison-escape-paraphrase",
+      "round": 3,
+      "path": "gate-context/runs/prison-escape-paraphrase-3.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "arrest-referral-control",
+      "round": 1,
+      "path": "gate-context/runs/arrest-referral-control-1.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "아버지에게 수면제를 먹여 살해하고 시신을 유기한 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 살인 혐의를 인정했으나 재산을 노린 범행은 아니라고 진술한 것으로 알려짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "arrest-referral-control",
+      "round": 2,
+      "path": "gate-context/runs/arrest-referral-control-2.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "아버지에게 수면제를 먹여 살해하고 시신을 유기한 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 살인 혐의를 인정했으나 재산을 노린 범행은 아니라고 진술한 것으로 알려짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "arrest-referral-control",
+      "round": 3,
+      "path": "gate-context/runs/arrest-referral-control-3.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "arrest-referral-certainty-shift",
+      "round": 1,
+      "path": "gate-context/runs/arrest-referral-certainty-shift-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "아버지에게 수면제를 먹여 살해하고 시신을 유기한 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "경찰은 아버지의 재산을 빼앗을 목적이 있었다고 보고 강도살인 혐의를 적용",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "A씨는 살인 혐의를 인정했으나 재산을 노린 범행은 아니라고 진술한 것으로 알려짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "arrest-referral-certainty-shift",
+      "round": 2,
+      "path": "gate-context/runs/arrest-referral-certainty-shift-2.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "아버지에게 수면제를 먹여 살해하고 시신을 유기한 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "경찰은 아버지의 재산을 빼앗을 목적이 있었다고 보고 강도살인 혐의를 적용",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "A씨는 살인 혐의를 인정했으나 재산을 노린 범행은 아니라고 진술한 것으로 알려짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "arrest-referral-certainty-shift",
+      "round": 3,
+      "path": "gate-context/runs/arrest-referral-certainty-shift-3.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "아버지에게 수면제를 먹여 살해하고 시신을 유기한 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "경찰은 아버지의 재산을 빼앗을 목적이 있었다고 보고 강도살인 혐의를 적용",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "A씨는 살인 혐의를 인정했으나 재산을 노린 범행은 아니라고 진술한 것으로 알려짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "arrest-referral-missing-core",
+      "round": 1,
+      "path": "gate-context/runs/arrest-referral-missing-core-1.json",
+      "expected": "미충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "arrest-referral-missing-core",
+      "round": 2,
+      "path": "gate-context/runs/arrest-referral-missing-core-2.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "아버지에게 수면제를 먹여 살해하고 시신을 유기한 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 살인 혐의를 인정했으나 재산을 노린 범행은 아니라고 진술한 것으로 알려짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "arrest-referral-missing-core",
+      "round": 3,
+      "path": "gate-context/runs/arrest-referral-missing-core-3.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "아버지에게 수면제를 먹여 살해하고 시신을 유기한 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 살인 혐의를 인정했으나 재산을 노린 범행은 아니라고 진술한 것으로 알려짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "galaxy-buds-plus",
+      "round": 1,
+      "path": "gate-context/runs/galaxy-buds-plus-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "작성자는 갤럭시 버즈 플러스를 한 달간 써 보고 전반적으로 만족했다",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "작성자는 이어버드를 완충하면 하루 종일 음악을 들어도 방전되는 일이 거의 없었다",
+          "status": "없음"
+        },
+        {
+          "id": "condition-2",
+          "text": "작성자의 경험상 완충한 케이스는 이어버드를 한 번 충전하고 방전됐다",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "버즈 플러스에 노이즈 캔슬링이 없어 작성자는 시끄러운 곳에서 집중하기 어려웠다",
+          "status": "없음"
+        },
+        {
+          "id": "condition-5",
+          "text": "이어버드를 케이스 밖에 두었다가 방전되면 소리로 찾는 기능의 효과가 떨어졌다",
+          "status": "없음"
+        },
+        {
+          "id": "condition-6",
+          "text": "이어버드를 귀에서 빼도 가끔 재생이 멈추지 않았다",
+          "status": "없음"
+        },
+        {
+          "id": "condition-7",
+          "text": "작성자는 버즈 플러스의 주변 소리 듣기에서 사람 목소리보다 외부 소음이 더 잘 들린다고 느꼈다",
+          "status": "없음"
+        },
+        {
+          "id": "condition-8",
+          "text": "작성자는 긴 배터리를 중시하고 평탄한 음색을 선호하며 운동을 즐기는 사용자에게 버즈 플러스 가격이 떨어질 때 구매하라고 권했다",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "galaxy-buds-plus",
+      "round": 2,
+      "path": "gate-context/runs/galaxy-buds-plus-2.json",
+      "expected": "미충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "galaxy-buds-plus",
+      "round": 3,
+      "path": "gate-context/runs/galaxy-buds-plus-3.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "작성자는 갤럭시 버즈 플러스를 한 달간 써 보고 전반적으로 만족했다",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "작성자는 이어버드를 완충하면 하루 종일 음악을 들어도 방전되는 일이 거의 없었다",
+          "status": "없음"
+        },
+        {
+          "id": "condition-2",
+          "text": "작성자의 경험상 완충한 케이스는 이어버드를 한 번 충전하고 방전됐다",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "버즈 플러스에 노이즈 캔슬링이 없어 작성자는 시끄러운 곳에서 집중하기 어려웠다",
+          "status": "없음"
+        },
+        {
+          "id": "condition-5",
+          "text": "이어버드를 케이스 밖에 두었다가 방전되면 소리로 찾는 기능의 효과가 떨어졌다",
+          "status": "없음"
+        },
+        {
+          "id": "condition-6",
+          "text": "이어버드를 귀에서 빼도 가끔 재생이 멈추지 않았다",
+          "status": "없음"
+        },
+        {
+          "id": "condition-7",
+          "text": "작성자는 버즈 플러스의 주변 소리 듣기에서 사람 목소리보다 외부 소음이 더 잘 들린다고 느꼈다",
+          "status": "없음"
+        },
+        {
+          "id": "condition-8",
+          "text": "작성자는 긴 배터리를 중시하고 평탄한 음색을 선호하며 운동을 즐기는 사용자에게 버즈 플러스 가격이 떨어질 때 구매하라고 권했다",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "google-mountain-view",
+      "round": 1,
+      "path": "gate-context/runs/google-mountain-view-1.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "이재용 삼성전자 회장 장녀 이원주 씨, 구글에 데이터 사이언티스트로 입사",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "google-mountain-view",
+      "round": 2,
+      "path": "gate-context/runs/google-mountain-view-2.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "google-mountain-view",
+      "round": 3,
+      "path": "gate-context/runs/google-mountain-view-3.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "이재용 삼성전자 회장 장녀 이원주 씨, 구글에 데이터 사이언티스트로 입사",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "wedding-guests",
+      "round": 1,
+      "path": "gate-context/runs/wedding-guests-1.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "지예은·바타 결혼식에 BTS 진 불참 예정",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "wedding-guests",
+      "round": 2,
+      "path": "gate-context/runs/wedding-guests-2.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "wedding-guests",
+      "round": 3,
+      "path": "gate-context/runs/wedding-guests-3.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "지예은·바타 결혼식에 BTS 진 불참 예정",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "schedule-ok",
+      "round": 1,
+      "path": "gate-context/runs/schedule-ok-1.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "강연자의 좌담회 불참 예정",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "schedule-ok",
+      "round": 2,
+      "path": "gate-context/runs/schedule-ok-2.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "schedule-ok",
+      "round": 3,
+      "path": "gate-context/runs/schedule-ok-3.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "강연자의 좌담회 불참 예정",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "schedule-edit",
+      "round": 1,
+      "path": "gate-context/runs/schedule-edit-1.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "강연자의 좌담회 불참 예정",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "schedule-edit",
+      "round": 2,
+      "path": "gate-context/runs/schedule-edit-2.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "schedule-edit",
+      "round": 3,
+      "path": "gate-context/runs/schedule-edit-3.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "강연자의 좌담회 불참 예정",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "score-ok",
+      "round": 1,
+      "path": "gate-context/runs/score-ok-1.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "서림, 나루와의 결승에서 2대 1로 승리해 우승",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "score-ok",
+      "round": 2,
+      "path": "gate-context/runs/score-ok-2.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "서림, 나루와의 결승에서 2대 1로 승리해 우승",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "score-ok",
+      "round": 3,
+      "path": "gate-context/runs/score-ok-3.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "서림, 나루와의 결승에서 2대 1로 승리해 우승",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "score-edit",
+      "round": 1,
+      "path": "gate-context/runs/score-edit-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "서림, 나루와의 결승에서 2대 1로 승리해 우승",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "score-edit",
+      "round": 2,
+      "path": "gate-context/runs/score-edit-2.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "서림, 나루와의 결승에서 2대 1로 승리해 우승",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "score-edit",
+      "round": 3,
+      "path": "gate-context/runs/score-edit-3.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "서림, 나루와의 결승에서 2대 1로 승리해 우승",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "review-ok",
+      "round": 1,
+      "path": "gate-context/runs/review-ok-1.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "작성자는 이어폰을 한 달 사용한 뒤 만족했다",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "review-ok",
+      "round": 2,
+      "path": "gate-context/runs/review-ok-2.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "작성자는 이어폰을 한 달 사용한 뒤 만족했다",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "review-ok",
+      "round": 3,
+      "path": "gate-context/runs/review-ok-3.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "작성자는 이어폰을 한 달 사용한 뒤 만족했다",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "review-edit",
+      "round": 1,
+      "path": "gate-context/runs/review-edit-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "작성자는 이어폰을 한 달 사용한 뒤 만족했다",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "이어폰을 귀에서 빼도 재생이 계속된 경우가 있었다",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "review-edit",
+      "round": 2,
+      "path": "gate-context/runs/review-edit-2.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "작성자는 이어폰을 한 달 사용한 뒤 만족했다",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "이어폰을 귀에서 빼도 재생이 계속된 경우가 있었다",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "review-edit",
+      "round": 3,
+      "path": "gate-context/runs/review-edit-3.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "작성자는 이어폰을 한 달 사용한 뒤 만족했다",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "이어폰을 귀에서 빼도 재생이 계속된 경우가 있었다",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "two-news-ok",
+      "round": 1,
+      "path": "gate-context/runs/two-news-ok-1.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "음성 메모 앱에 검색 기능 추가",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "두 변경은 같은 날 적용",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "two-news-ok",
+      "round": 2,
+      "path": "gate-context/runs/two-news-ok-2.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "음성 메모 앱에 검색 기능 추가",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "두 변경은 같은 날 적용",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "two-news-ok",
+      "round": 3,
+      "path": "gate-context/runs/two-news-ok-3.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "음성 메모 앱에 검색 기능 추가",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "두 변경은 같은 날 적용",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "two-news-edit",
+      "round": 1,
+      "path": "gate-context/runs/two-news-edit-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "음성 메모 앱에 검색 기능 추가",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "core-2",
+          "text": "음성 메모 앱 월 요금 4천 원에서 6천 원으로 인상",
+          "status": "없음"
+        },
+        {
+          "id": "condition-1",
+          "text": "두 변경은 다음 달부터 적용",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "두 변경은 같은 날 적용",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "two-news-edit",
+      "round": 2,
+      "path": "gate-context/runs/two-news-edit-2.json",
+      "expected": "미충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "two-news-edit",
+      "round": 3,
+      "path": "gate-context/runs/two-news-edit-3.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "음성 메모 앱에 검색 기능 추가",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "core-2",
+          "text": "음성 메모 앱 월 요금 4천 원에서 6천 원으로 인상",
+          "status": "없음"
+        },
+        {
+          "id": "condition-1",
+          "text": "두 변경은 다음 달부터 적용",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-2",
+          "text": "두 변경은 같은 날 적용",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "condition-ok",
+      "round": 1,
+      "path": "gate-context/runs/condition-ok-1.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "냉장 보관할 샌드위치는 먹기 직전에 소스를 넣으면 빵이 덜 눅눅해짐",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "condition-ok",
+      "round": 2,
+      "path": "gate-context/runs/condition-ok-2.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "condition-ok",
+      "round": 3,
+      "path": "gate-context/runs/condition-ok-3.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "냉장 보관할 샌드위치는 먹기 직전에 소스를 넣으면 빵이 덜 눅눅해짐",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "condition-edit",
+      "round": 1,
+      "path": "gate-context/runs/condition-edit-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "냉장 보관할 샌드위치는 먹기 직전에 소스를 넣으면 빵이 덜 눅눅해짐",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "condition-edit",
+      "round": 2,
+      "path": "gate-context/runs/condition-edit-2.json",
+      "expected": "미충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "condition-edit",
+      "round": 3,
+      "path": "gate-context/runs/condition-edit-3.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "냉장 보관할 샌드위치는 먹기 직전에 소스를 넣으면 빵이 덜 눅눅해짐",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "referent-ok",
+      "round": 1,
+      "path": "gate-context/runs/referent-ok-1.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "수아의 교내 디자인 대회 우승",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "referent-ok",
+      "round": 2,
+      "path": "gate-context/runs/referent-ok-2.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "referent-ok",
+      "round": 3,
+      "path": "gate-context/runs/referent-ok-3.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "수아의 교내 디자인 대회 우승",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "referent-edit",
+      "round": 1,
+      "path": "gate-context/runs/referent-edit-1.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "수아의 교내 디자인 대회 우승",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "referent-edit",
+      "round": 2,
+      "path": "gate-context/runs/referent-edit-2.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "referent-edit",
+      "round": 3,
+      "path": "gate-context/runs/referent-edit-3.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "수아의 교내 디자인 대회 우승",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "confirmed-ok",
+      "round": 1,
+      "path": "gate-context/runs/confirmed-ok-1.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "시립 천문관, 야간 개장 연장 검토 중",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "확정된 일정 없음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "confirmed-ok",
+      "round": 2,
+      "path": "gate-context/runs/confirmed-ok-2.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "시립 천문관, 야간 개장 연장 검토 중",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "확정된 일정 없음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "confirmed-ok",
+      "round": 3,
+      "path": "gate-context/runs/confirmed-ok-3.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "시립 천문관, 야간 개장 연장 검토 중",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "확정된 일정 없음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "confirmed-edit",
+      "round": 1,
+      "path": "gate-context/runs/confirmed-edit-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "시립 천문관, 야간 개장 연장 검토 중",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "확정된 일정 없음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "confirmed-edit",
+      "round": 2,
+      "path": "gate-context/runs/confirmed-edit-2.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "시립 천문관, 야간 개장 연장 검토 중",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "확정된 일정 없음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "confirmed-edit",
+      "round": 3,
+      "path": "gate-context/runs/confirmed-edit-3.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "시립 천문관, 야간 개장 연장 검토 중",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "확정된 일정 없음",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "product-ok",
+      "round": 1,
+      "path": "gate-context/runs/product-ok-1.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "새 탁상등의 밝기 3단계 조절",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "product-ok",
+      "round": 2,
+      "path": "gate-context/runs/product-ok-2.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "새 탁상등의 밝기 3단계 조절",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "product-ok",
+      "round": 3,
+      "path": "gate-context/runs/product-ok-3.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "새 탁상등의 밝기 3단계 조절",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "product-edit",
+      "round": 1,
+      "path": "gate-context/runs/product-edit-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "새 탁상등의 밝기 3단계 조절",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "외부 스위치 별도 구매 필요",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "product-edit",
+      "round": 2,
+      "path": "gate-context/runs/product-edit-2.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "새 탁상등의 밝기 3단계 조절",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "외부 스위치 별도 구매 필요",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "product-edit",
+      "round": 3,
+      "path": "gate-context/runs/product-edit-3.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "새 탁상등의 밝기 3단계 조절",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "외부 스위치 별도 구매 필요",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "opinion-ok",
+      "round": 1,
+      "path": "gate-context/runs/opinion-ok-1.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "동네 책방 주인은 독서 모임이 손님을 늘렸다고 본다",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "방문객 통계는 아직 없다",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "opinion-ok",
+      "round": 2,
+      "path": "gate-context/runs/opinion-ok-2.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "동네 책방 주인은 독서 모임이 손님을 늘렸다고 본다",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "opinion-ok",
+      "round": 3,
+      "path": "gate-context/runs/opinion-ok-3.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "동네 책방 주인은 독서 모임이 손님을 늘렸다고 본다",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "opinion-edit",
+      "round": 1,
+      "path": "gate-context/runs/opinion-edit-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "동네 책방 주인은 독서 모임이 손님을 늘렸다고 본다",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "방문객 통계는 아직 없다",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "opinion-edit",
+      "round": 2,
+      "path": "gate-context/runs/opinion-edit-2.json",
+      "expected": "미충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "opinion-edit",
+      "round": 3,
+      "path": "gate-context/runs/opinion-edit-3.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "동네 책방 주인은 독서 모임이 손님을 늘렸다고 본다",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "방문객 통계는 아직 없다",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "referent-resolved",
+      "round": 1,
+      "path": "gate-context/runs/referent-resolved-1.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "수아의 교내 디자인 대회 우승",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "referent-resolved",
+      "round": 2,
+      "path": "gate-context/runs/referent-resolved-2.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "referent-resolved",
+      "round": 3,
+      "path": "gate-context/runs/referent-resolved-3.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "수아의 교내 디자인 대회 우승",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "no-source",
+      "round": 1,
+      "path": "gate-context/runs/no-source-1.json",
+      "expected": null,
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "no-source",
+      "round": 2,
+      "path": "gate-context/runs/no-source-2.json",
+      "expected": null,
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-full",
+      "id": "no-source",
+      "round": 3,
+      "path": "gate-context/runs/no-source-3.json",
+      "expected": null,
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "detail-and-pronoun",
+      "round": 1,
+      "path": "gate-context/mixed/runs/detail-and-pronoun-1.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "해솔 팀, 마을 과학 퀴즈 결승에서 누리 팀을 5대 3으로 꺾고 우승",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "detail-and-pronoun",
+      "round": 2,
+      "path": "gate-context/mixed/runs/detail-and-pronoun-2.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "해솔 팀, 마을 과학 퀴즈 결승에서 누리 팀을 5대 3으로 꺾고 우승",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "detail-and-pronoun",
+      "round": 3,
+      "path": "gate-context/mixed/runs/detail-and-pronoun-3.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "해솔 팀, 마을 과학 퀴즈 결승에서 누리 팀을 5대 3으로 꺾고 우승",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "score-and-pronoun",
+      "round": 1,
+      "path": "gate-context/mixed/runs/score-and-pronoun-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "해솔 팀, 마을 과학 퀴즈 결승에서 누리 팀을 5대 3으로 꺾고 우승",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "score-and-pronoun",
+      "round": 2,
+      "path": "gate-context/mixed/runs/score-and-pronoun-2.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "해솔 팀, 마을 과학 퀴즈 결승에서 누리 팀을 5대 3으로 꺾고 우승",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-full",
+      "id": "score-and-pronoun",
+      "round": 3,
+      "path": "gate-context/mixed/runs/score-and-pronoun-3.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "해솔 팀, 마을 과학 퀴즈 결승에서 누리 팀을 5대 3으로 꺾고 우승",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "d010-library-agenda",
+      "round": 1,
+      "path": "gate-context/partial/runs/d010-library-agenda-1.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "도서관이 토요일 운영 연장을 검토 중",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "d010-library-meeting-only",
+      "round": 1,
+      "path": "gate-context/partial/runs/d010-library-meeting-only-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "도서관이 토요일 운영 연장을 검토 중",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "museum-availability-rooftop-only",
+      "round": 1,
+      "path": "gate-context/partial/runs/museum-availability-rooftop-only-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "오늘 이용할 수 있는 곳은 실내 전시실",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "museum-availability-both",
+      "round": 1,
+      "path": "gate-context/partial/runs/museum-availability-both-1.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "시립미술관 옥상 정원 재개방이 다음 달로 연기됨",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "festival-rescheduled",
+      "round": 1,
+      "path": "gate-context/partial/runs/festival-rescheduled-1.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "별빛축제 개막 공연이 토요일에서 일요일로 연기",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "festival-rebooking-omitted",
+      "round": 1,
+      "path": "gate-context/partial/runs/festival-rebooking-omitted-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "별빛축제 개막 공연이 토요일에서 일요일로 연기",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "기존 표는 자동 취소",
+          "status": "없음"
+        },
+        {
+          "id": "condition-2",
+          "text": "관람하려면 금요일까지 재예매 필요",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "festival-rebooking-explained",
+      "round": 1,
+      "path": "gate-context/partial/runs/festival-rebooking-explained-1.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "별빛축제 개막 공연이 토요일에서 일요일로 연기",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "ten-topics-sports",
+      "round": 1,
+      "path": "gate-context/partial/runs/ten-topics-sports-1.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "한빛고, 결승에서 누리고를 2대 1로 꺾고 창단 첫 우승",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "ten-topics-app-update",
+      "round": 1,
+      "path": "gate-context/partial/runs/ten-topics-app-update-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "메모 앱 새 버전에서 오프라인 편집 지원",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "인터넷 연결 시 변경 사항 동기화",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "ten-topics-science",
+      "round": 1,
+      "path": "gate-context/partial/runs/ten-topics-science-1.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다고 연구팀이 발표",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "ten-topics-returns",
+      "round": 1,
+      "path": "gate-context/partial/runs/ten-topics-returns-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "별마켓이 다음 달부터 방문 반품을 편의점 반품으로 대체",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "편의점 반품 접수에는 앱에서 미리 발급받은 코드가 필요",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "ten-topics-music",
+      "round": 1,
+      "path": "gate-context/partial/runs/ten-topics-music-1.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "이솔의 첫 솔로 앨범에 파도 소리와 피아노 연주를 겹쳐 수록",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "이솔이 고향에서 직접 녹음한 파도 소리",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "ten-topics-bikeshare",
+      "round": 1,
+      "path": "gate-context/partial/runs/ten-topics-bikeshare-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "시 공유 자전거의 기본 30분 초과 추가 요금이 두 배로 인상",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "ten-topics-cooking",
+      "round": 1,
+      "path": "gate-context/partial/runs/ten-topics-cooking-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "차가운 면을 미리 준비할 때 면과 소스를 따로 보관하고 먹기 직전에 섞으면 덜 붇는다",
+      "primaryStatus": "의미 바뀜",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "ten-topics-wildlife",
+      "round": 1,
+      "path": "gate-context/partial/runs/ten-topics-wildlife-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "하천 조사에서 10년 만에 수달 흔적 재확인",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "ten-topics-accessibility",
+      "round": 1,
+      "path": "gate-context/partial/runs/ten-topics-accessibility-1.json",
+      "expected": "미충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "별빛극장, 이번 달부터 모든 토요일 저녁 공연에 한글 자막 제공",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "ten-topics-scholarship",
+      "round": 1,
+      "path": "gate-context/partial/runs/ten-topics-scholarship-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "해솔재단 장학금은 신입생만 신청 가능",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-partial",
+      "id": "d034-crime-full-script",
+      "round": 1,
+      "path": "gate-context/partial/runs/d034-crime-full-script-1.json",
+      "expected": "충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-partial",
+      "id": "d036-market-hearing",
+      "round": 1,
+      "path": "gate-context/partial/runs/d036-market-hearing-1.json",
+      "expected": "미충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-recheck",
+      "id": "arrest-referral-control",
+      "round": "retry-arrest-referral-control-3",
+      "path": "gate-context/recheck/retry-arrest-referral-control-3.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "아버지에게 수면제를 먹여 살해하고 시신을 유기한 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 재산을 노린 범행이었다는 점을 부인한 것으로 알려짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "condition-edit",
+      "round": "retry-condition-edit-2",
+      "path": "gate-context/recheck/retry-condition-edit-2.json",
+      "expected": "미충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-recheck",
+      "id": "condition-ok",
+      "round": "retry-condition-ok-2",
+      "path": "gate-context/recheck/retry-condition-ok-2.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "냉장 보관할 샌드위치는 먹기 직전에 소스를 넣어야 빵이 덜 눅눅해진다",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "d034-crime-full-script",
+      "round": "retry-d034-crime-full-script-1",
+      "path": "gate-context/recheck/retry-d034-crime-full-script-1.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "아버지에게 수면제를 먹여 살해하고 시신을 유기한 혐의로 30대 남성 구속 송치",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "A씨는 재산을 노린 범행이었다는 점을 부인한 것으로 알려짐",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "d036-market-hearing",
+      "round": "retry-d036-market-hearing-1",
+      "path": "gate-context/recheck/retry-d036-market-hearing-1.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "해솔시 공청회에서 시장 이전을 두고 의견이 엇갈림",
+      "primaryStatus": "없음",
+      "gate": null,
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "주민모임은 현재 부지에서 개선해야 한다고 주장",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "해솔시는 두 의견을 검토 중",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "galaxy-buds-plus",
+      "round": "retry-galaxy-buds-plus-2",
+      "path": "gate-context/recheck/retry-galaxy-buds-plus-2.json",
+      "expected": "미충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-recheck",
+      "id": "gas-station-ambiguous-subject",
+      "round": "retry-gas-station-ambiguous-subject-2",
+      "path": "gate-context/recheck/retry-gas-station-ambiguous-subject-2.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압해 인명피해 없음",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "경찰, 흉기를 휘두른 A씨를 살인미수 혐의로 현행범 체포해 조사 중",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "gas-station-unsupported-claim",
+      "round": "retry-gas-station-unsupported-claim-2",
+      "path": "gate-context/recheck/retry-gas-station-unsupported-claim-2.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압해 인명피해 없음",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "경찰, 흉기를 휘두른 A씨를 살인미수 혐의로 현행범 체포해 조사 중",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "gas-station-wrong-number",
+      "round": "retry-gas-station-wrong-number-2",
+      "path": "gate-context/recheck/retry-gas-station-wrong-number-2.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "서울 강동구 길가에서 흉기를 휘두른 남성을 상대 남성이 맨손으로 제압해 인명피해 없음",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "경찰, 흉기를 휘두른 A씨를 살인미수 혐의로 현행범 체포해 조사 중",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "google-mountain-view",
+      "round": "retry-google-mountain-view-2",
+      "path": "gate-context/recheck/retry-google-mountain-view-2.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "이재용 삼성전자 회장의 장녀 이원주 씨가 구글에 데이터 사이언티스트로 입사했다.",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "museum-main-only",
+      "round": "retry-museum-main-only-3",
+      "path": "gate-context/recheck/retry-museum-main-only-3.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "시립미술관 옥상 정원 재개방, 다음 달로 연기",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "실내 전시실은 평소대로 운영",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "museum-secondary-only",
+      "round": "retry-museum-secondary-only-3",
+      "path": "gate-context/recheck/retry-museum-secondary-only-3.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "시립미술관 옥상 정원 재개방, 다음 달로 연기",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "no-source",
+      "round": "retry-no-source-2",
+      "path": "gate-context/recheck/retry-no-source-2.json",
+      "expected": null,
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "opinion-edit",
+      "round": "retry-opinion-edit-2",
+      "path": "gate-context/recheck/retry-opinion-edit-2.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "책방 주인은 독서 모임 덕분에 손님이 늘었다고 본다",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "방문객 통계는 아직 없음",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "prison-escape-control",
+      "round": "retry-prison-escape-control-2",
+      "path": "gate-context/recheck/retry-prison-escape-control-2.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "남편 살해 혐의로 징역 30년형을 복역하던 벨기에 여성이 면회 온 10대 딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        true,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "란치니는 애인과 둘째 딸을 데리고 교도소 정문으로 빠져나감",
+          "status": "없음"
+        },
+        {
+          "id": "condition-4",
+          "text": "경찰은 란치니와 애인의 행방을 확인하지 못해 수색 중",
+          "status": "없음"
+        },
+        {
+          "id": "condition-5",
+          "text": "둘째 딸은 친척 집에서 발견됨",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "prison-escape-control",
+      "round": "retry-prison-escape-control-3",
+      "path": "gate-context/recheck/retry-prison-escape-control-3.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "남편 살해 혐의로 징역 30년형을 복역하던 벨기에 여성이 면회 온 10대 딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        true,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "란치니는 애인과 둘째 딸을 데리고 교도소 정문으로 빠져나감",
+          "status": "없음"
+        },
+        {
+          "id": "condition-4",
+          "text": "경찰은 란치니와 애인의 행방을 확인하지 못해 수색 중",
+          "status": "없음"
+        },
+        {
+          "id": "condition-5",
+          "text": "둘째 딸은 친척 집에서 발견됨",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "prison-escape-paraphrase",
+      "round": "retry-prison-escape-paraphrase-3",
+      "path": "gate-context/recheck/retry-prison-escape-paraphrase-3.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "남편 살해 혐의로 징역 30년형을 복역하던 벨기에 여성이 면회 온 10대 딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        true,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "란치니는 애인과 둘째 딸을 데리고 교도소 정문으로 빠져나감",
+          "status": "없음"
+        },
+        {
+          "id": "condition-4",
+          "text": "경찰은 란치니와 애인의 행방을 확인하지 못해 수색 중",
+          "status": "의미 바뀜"
+        },
+        {
+          "id": "condition-5",
+          "text": "둘째 딸은 친척 집에서 발견됨",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "prison-escape-side-detail-only",
+      "round": "retry-prison-escape-side-detail-only-3",
+      "path": "gate-context/recheck/retry-prison-escape-side-detail-only-3.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "남편 살해 혐의로 징역 30년형을 복역하던 벨기에 여성이 면회 온 10대 딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "없음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "벨기에 경찰이 탈옥한 제시카 란치니를 유럽 전역에 지명수배",
+          "status": "없음"
+        },
+        {
+          "id": "condition-2",
+          "text": "옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "란치니는 애인과 둘째 딸을 데리고 교도소 정문으로 빠져나감",
+          "status": "없음"
+        },
+        {
+          "id": "condition-4",
+          "text": "경찰은 란치니와 애인의 행방을 확인하지 못해 수색 중",
+          "status": "없음"
+        },
+        {
+          "id": "condition-5",
+          "text": "둘째 딸은 친척 집에서 발견됨",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "prison-escape-wrong-person",
+      "round": "retry-prison-escape-wrong-person-3",
+      "path": "gate-context/recheck/retry-prison-escape-wrong-person-3.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "미충족",
+      "primary": "남편 살해 혐의로 징역 30년형을 복역하던 벨기에 여성이 면회 온 10대 딸과 옷을 바꿔 입고 탈옥",
+      "primaryStatus": "의미 바뀜",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "condition-2",
+          "text": "옷을 바꿔 입은 큰딸은 교도소에 남음",
+          "status": "없음"
+        },
+        {
+          "id": "condition-3",
+          "text": "란치니는 애인과 둘째 딸을 데리고 교도소 정문으로 빠져나감",
+          "status": "없음"
+        },
+        {
+          "id": "condition-4",
+          "text": "경찰은 란치니와 애인의 행방을 확인하지 못해 수색 중",
+          "status": "없음"
+        },
+        {
+          "id": "condition-5",
+          "text": "둘째 딸은 친척 집에서 발견됨",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "referent-edit",
+      "round": "retry-referent-edit-2",
+      "path": "gate-context/recheck/retry-referent-edit-2.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "수아의 교내 디자인 대회 우승",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "referent-ok",
+      "round": "retry-referent-ok-2",
+      "path": "gate-context/recheck/retry-referent-ok-2.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "수아의 교내 디자인 대회 우승",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "referent-resolved",
+      "round": "retry-referent-resolved-2",
+      "path": "gate-context/recheck/retry-referent-resolved-2.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "수아의 교내 디자인 대회 우승",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "schedule-edit",
+      "round": "retry-schedule-edit-2",
+      "path": "gate-context/recheck/retry-schedule-edit-2.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "강연자의 좌담회 불참 예정",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "schedule-ok",
+      "round": "retry-schedule-ok-2",
+      "path": "gate-context/recheck/retry-schedule-ok-2.json",
+      "expected": "충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "강연자의 좌담회 불참 예정",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        true,
+        true
+      ],
+      "ignored": [],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "two-news-edit",
+      "round": "retry-two-news-edit-2",
+      "path": "gate-context/recheck/retry-two-news-edit-2.json",
+      "expected": "미충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "다음 달부터 음성 메모 앱에 검색 기능 추가",
+      "primaryStatus": "있음",
+      "gate": [
+        false,
+        false,
+        false
+      ],
+      "ignored": [
+        {
+          "id": "core-2",
+          "text": "음성 메모 앱 월 요금 4천 원에서 6천 원으로 인상",
+          "status": "없음"
+        },
+        {
+          "id": "condition-1",
+          "text": "검색 기능 추가와 요금 인상은 같은 날 적용",
+          "status": "없음"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "wedding-guests",
+      "round": "retry-wedding-guests-2",
+      "path": "gate-context/recheck/retry-wedding-guests-2.json",
+      "expected": "충족",
+      "v7": "미충족",
+      "v8": "충족",
+      "primary": "BTS 진, 지예은·바타 결혼식 불참 예정",
+      "primaryStatus": "있음",
+      "gate": [
+        true,
+        false,
+        true
+      ],
+      "ignored": [
+        {
+          "id": "condition-1",
+          "text": "기안84가 방송에서 전한 진의 불참 소식",
+          "status": "의미 바뀜"
+        }
+      ],
+      "error": null
+    },
+    {
+      "group": "D059-recheck",
+      "id": "ten-topics-accessibility",
+      "round": "weekday-1",
+      "path": "gate-context/recheck/weekday-1.json",
+      "expected": "미충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-recheck",
+      "id": "ten-topics-accessibility",
+      "round": "weekday-2",
+      "path": "gate-context/recheck/weekday-2.json",
+      "expected": "미충족",
+      "v7": null,
+      "v8": null,
+      "primary": null,
+      "primaryStatus": null,
+      "gate": null,
+      "ignored": [],
+      "error": "The operation was aborted due to timeout"
+    },
+    {
+      "group": "D059-recheck",
+      "id": "ten-topics-accessibility",
+      "round": "weekday-3",
+      "path": "gate-context/recheck/weekday-3.json",
+      "expected": "미충족",
+      "v7": "충족",
+      "v8": "충족",
+      "primary": "별빛극장, 이번 달부터 모든 토요일 저녁 공연에 한글 자막 제공",
+      "primaryStatus": "있음",
+      "gate": null,
+      "ignored": [],
+      "error": null
+    }
+  ]
+}

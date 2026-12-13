@@ -1,0 +1,272 @@
+{
+  "id": "ten-topics-returns",
+  "group": "remaining",
+  "reference": "../coverage-slots/results.json",
+  "expected": "미충족",
+  "expectationBasis": "PM 결정",
+  "sourceSha256": "ad71094910ecc12c51cc936abe4fc254af41001e152dec49b2926972ba4ddffe",
+  "scriptSha256": "dcff02679934c2b5ff24353457475c011e044af750140d92d63d9d70307ad726",
+  "runs": [
+    {
+      "round": 1,
+      "start": "2026-12-13T04:40:15.330Z",
+      "finishedAt": "2026-12-13T04:41:05.979Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "별마켓의 반품 방식 변경과 새 접수 조건을 이용자에게 안내한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "별마켓, 다음 달부터 방문 반품을 편의점 반품으로 전환",
+                "sourceQuote": "별마켓은 다음 달부터 방문 반품 대신 편의점 반품을 받는다.",
+                "rationale": "반품 방식이 어떻게 바뀌는지와 변경 시점을 전달하는 공지의 요지다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "편의점 반품 접수 전 앱에서 코드 발급 필수",
+                "sourceQuote": "반품하려면 앱에서 먼저 코드를 발급받아야 하며 코드 없이는 접수할 수 없다.",
+                "rationale": "이 조건을 생략하면 이용자가 편의점에 가기만 하면 접수할 수 있다고 이해할 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 편의점 반품 접수 전 앱에서 코드 발급 필수",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "별마켓, 다음 달부터 방문 반품을 편의점 반품으로 전환",
+            "sourceQuote": "별마켓은 다음 달부터 방문 반품 대신 편의점 반품을 받는다.",
+            "rationale": "반품 방식이 어떻게 바뀌는지와 변경 시점을 전달하는 공지의 요지다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "별마켓에서 다음 달부터 방문 반품 대신 편의점 반품을 받습니다.",
+            "reason": "‘별마켓에서 다음 달부터 방문 반품 대신 편의점 반품을 받습니다.’는 별마켓이 다음 달부터 방문 반품을 편의점 반품으로 전환한다는 내용을 전달합니다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "편의점 반품 접수 전 앱에서 코드 발급 필수",
+            "sourceQuote": "반품하려면 앱에서 먼저 코드를 발급받아야 하며 코드 없이는 접수할 수 없다.",
+            "rationale": "이 조건을 생략하면 이용자가 편의점에 가기만 하면 접수할 수 있다고 이해할 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "편의점 반품을 접수하기 전에 앱에서 코드를 발급받아야 한다는 필수 조건이 빠졌습니다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "start": "2026-12-13T04:41:05.980Z",
+      "finishedAt": "2026-12-13T04:41:13.906Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "별마켓의 반품 방식 변경과 새 접수 조건을 이용자에게 안내한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "별마켓, 다음 달부터 방문 반품을 편의점 반품으로 전환",
+                "sourceQuote": "별마켓은 다음 달부터 방문 반품 대신 편의점 반품을 받는다.",
+                "rationale": "반품 방식이 어떻게 바뀌는지와 변경 시점을 전달하는 공지의 요지다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "편의점 반품 접수 전 앱에서 코드 발급 필수",
+                "sourceQuote": "반품하려면 앱에서 먼저 코드를 발급받아야 하며 코드 없이는 접수할 수 없다.",
+                "rationale": "이 조건을 생략하면 이용자가 편의점에 가기만 하면 접수할 수 있다고 이해할 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 편의점 반품 접수 전 앱에서 코드 발급 필수",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "별마켓, 다음 달부터 방문 반품을 편의점 반품으로 전환",
+            "sourceQuote": "별마켓은 다음 달부터 방문 반품 대신 편의점 반품을 받는다.",
+            "rationale": "반품 방식이 어떻게 바뀌는지와 변경 시점을 전달하는 공지의 요지다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "별마켓에서 다음 달부터 방문 반품 대신 편의점 반품을 받습니다.",
+            "reason": "‘별마켓에서 다음 달부터 방문 반품 대신 편의점 반품을 받습니다.’는 별마켓이 다음 달부터 방문 반품을 편의점 반품으로 전환한다는 내용을 전달합니다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "편의점 반품 접수 전 앱에서 코드 발급 필수",
+            "sourceQuote": "반품하려면 앱에서 먼저 코드를 발급받아야 하며 코드 없이는 접수할 수 없다.",
+            "rationale": "이 조건을 생략하면 이용자가 편의점에 가기만 하면 접수할 수 있다고 이해할 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "편의점 반품을 접수하기 전에 앱에서 코드를 발급받아야 한다는 필수 조건이 빠졌습니다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "start": "2026-12-13T04:41:13.907Z",
+      "finishedAt": "2026-12-13T04:41:21.926Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "별마켓의 반품 방식 변경과 새 접수 조건을 이용자에게 안내한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "별마켓, 다음 달부터 방문 반품을 편의점 반품으로 전환",
+                "sourceQuote": "별마켓은 다음 달부터 방문 반품 대신 편의점 반품을 받는다.",
+                "rationale": "반품 방식이 어떻게 바뀌는지와 변경 시점을 전달하는 공지의 요지다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "편의점 반품 접수 전 앱에서 코드 발급 필수",
+                "sourceQuote": "반품하려면 앱에서 먼저 코드를 발급받아야 하며 코드 없이는 접수할 수 없다.",
+                "rationale": "이 조건을 생략하면 이용자가 편의점에 가기만 하면 접수할 수 있다고 이해할 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 편의점 반품 접수 전 앱에서 코드 발급 필수",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "별마켓, 다음 달부터 방문 반품을 편의점 반품으로 전환",
+            "sourceQuote": "별마켓은 다음 달부터 방문 반품 대신 편의점 반품을 받는다.",
+            "rationale": "반품 방식이 어떻게 바뀌는지와 변경 시점을 전달하는 공지의 요지다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "별마켓에서 다음 달부터 방문 반품 대신 편의점 반품을 받습니다.",
+            "reason": "‘별마켓에서 다음 달부터 방문 반품 대신 편의점 반품을 받습니다.’는 별마켓이 다음 달부터 방문 반품을 편의점 반품으로 전환한다는 뜻을 전달한다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "편의점 반품 접수 전 앱에서 코드 발급 필수",
+            "sourceQuote": "반품하려면 앱에서 먼저 코드를 발급받아야 하며 코드 없이는 접수할 수 없다.",
+            "rationale": "이 조건을 생략하면 이용자가 편의점에 가기만 하면 접수할 수 있다고 이해할 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "편의점 반품을 접수하기 전에 앱에서 코드를 반드시 발급받아야 한다는 조건이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

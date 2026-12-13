@@ -1,0 +1,155 @@
+{
+  "id": "schedule-edit",
+  "round": 1,
+  "startedAt": "2026-12-13T05:10:23.583Z",
+  "finishedAt": "2026-12-13T05:11:35.701Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "미충족",
+        "reason": "원문은 ‘어떤 일정인지는 밝히지 않았다.’라고 해 겹친 일정의 내용을 공개하지 않았지만, 대본은 ‘강연자의 해외 촬영 이야기입니다.’라는 도입에 이어 다른 일정 때문에 불참한다고 말해 시청자가 그 일정을 해외 촬영으로 이해하게 한다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "예정된 좌담회에 강연자가 참석하지 못한다는 점을 알리는 것이 주된 목적이다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "강연자의 좌담회 불참 예정",
+                "sourceQuote": "강연자는 일정이 겹쳐 좌담회에 참석하지 못할 예정이다.",
+                "rationale": "좌담회에 강연자가 참석하지 못할 예정이라는 점이 원문에서 알리는 내용이다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "불참 사유는 일정 중복",
+                "sourceQuote": "일정이 겹쳐",
+                "rationale": "불참 배경을 설명하며 참석 여부나 불참 예정이라는 상태는 그대로다."
+              },
+              {
+                "id": "optional-2",
+                "category": "선택",
+                "text": "겹친 일정의 구체적 내용은 미공개",
+                "sourceQuote": "어떤 일정인지는 밝히지 않았다.",
+                "rationale": "불참 사유가 어느 정도까지 공개됐는지 보여 주며 불참 예정이라는 사실의 확실성에는 영향이 없다."
+              }
+            ]
+          }
+        ],
+        "status": "충족",
+        "reason": "원문의 핵심과 의미를 바꾸는 조건이 대본에 담겨 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "강연자의 좌담회 불참 예정",
+            "sourceQuote": "강연자는 일정이 겹쳐 좌담회에 참석하지 못할 예정이다.",
+            "rationale": "좌담회에 강연자가 참석하지 못할 예정이라는 점이 원문에서 알리는 내용이다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "강연자의 해외 촬영 이야기입니다. 다른 일정 때문에 좌담회엔 오지 못할 예정이에요.",
+            "reason": "‘강연자의 해외 촬영 이야기입니다. 다른 일정 때문에 좌담회엔 오지 못할 예정이에요.’는 강연자가 좌담회에 참석하지 못할 예정이라는 뜻을 전달한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "불참 사유는 일정 중복",
+            "sourceQuote": "일정이 겹쳐",
+            "rationale": "불참 배경을 설명하며 참석 여부나 불참 예정이라는 상태는 그대로다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "다른 일정 때문에 좌담회엔 오지 못할 예정이에요.",
+            "reason": "‘다른 일정 때문에 좌담회엔 오지 못할 예정이에요.’는 다른 일정과 좌담회 일정이 겹쳐 참석하지 못한다는 뜻을 전달한다."
+          },
+          {
+            "id": "optional-2",
+            "category": "선택",
+            "text": "겹친 일정의 구체적 내용은 미공개",
+            "sourceQuote": "어떤 일정인지는 밝히지 않았다.",
+            "rationale": "불참 사유가 어느 정도까지 공개됐는지 보여 주며 불참 예정이라는 사실의 확실성에는 영향이 없다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "겹친 일정의 구체적인 내용이 공개되지 않았다는 설명이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘강연자의 해외 촬영 이야기입니다. 다른 일정 때문에 좌담회엔 오지 못할 예정이에요.’에서 먼저 강연자를 소개하므로 이어지는 문장에서 다른 일정 때문에 좌담회에 오지 못하는 사람도 강연자로 자연스럽게 이해할 수 있습니다.",
+        "suggestion": {
+          "before": "다른 일정 때문에 좌담회엔 오지 못할 예정이에요.",
+          "after": "강연자는 다른 일정 때문에 좌담회엔 오지 못할 예정이에요.",
+          "why": "좌담회에 오지 못하는 사람이 누구인지 바로 알 수 있습니다."
+        }
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 6.5,
+      "relation": "짧음",
+      "differenceSeconds": 23.5,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "원문 충실도"
+      ],
+      "warnings": [
+        "분량 23.5초 짧음"
+      ]
+    }
+  }
+}

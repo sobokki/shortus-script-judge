@@ -1,0 +1,646 @@
+{
+  "S01": {
+    "genreMatches": true,
+    "slots": {
+      "change": {
+        "match": true,
+        "reason": "토요일 저녁 8시까지 연장하는 안이 검토 중임을 담았다."
+      },
+      "audience": {
+        "match": false,
+        "reason": "토요일은 시행 요일이며 별도의 적용 이용자 집단이 없다."
+      },
+      "terms": {
+        "match": false,
+        "reason": "6월부터라는 시점만 답해 토요일 저녁 8시까지라는 시간 조건이 이 칸에서 빠졌다."
+      },
+      "unchanged": {
+        "match": true,
+        "reason": "유지되는 별도 운영 범위를 적지 않았다."
+      }
+    }
+  },
+  "S02": {
+    "genreMatches": true,
+    "slots": {
+      "change": {
+        "match": true,
+        "reason": "검토 중인 토요일 운영 연장을 담았다."
+      },
+      "audience": {
+        "match": false,
+        "reason": "토요일을 적용 대상에 배치했지만 다른 집단과의 분기가 없다."
+      },
+      "terms": {
+        "match": true,
+        "reason": "토요일이라는 적용 요일을 담으면서 검토 상태를 유지했다."
+      },
+      "unchanged": {
+        "match": true,
+        "reason": "별도로 유지되는 조건이 없다."
+      }
+    }
+  },
+  "S03": {
+    "genreMatches": true,
+    "slots": {
+      "event": {
+        "match": false,
+        "reason": "딸과 옷을 바꿔 입고 탈옥한 핵심에 하런 교도소와 이전 30년형을 필수 답으로 묶었다."
+      },
+      "authority": {
+        "match": false,
+        "reason": "벨기에 경찰 외에 별도 조사 요청을 한 법무장관까지 조치 주체로 추가했다."
+      },
+      "action": {
+        "match": false,
+        "reason": "유럽 지명수배를 담았으나 애인에 대한 수색과 법무장관의 절차 조사 요청까지 요구했다."
+      },
+      "certainty": {
+        "match": false,
+        "reason": "현재 도주·수배 상태 대신 과거 징역형과 복역 이력을 답했다."
+      }
+    }
+  },
+  "S04": {
+    "genreMatches": true,
+    "slots": {
+      "change": {
+        "match": true,
+        "reason": "옥상 정원의 재개방 연기를 담았다."
+      },
+      "audience": {
+        "match": false,
+        "reason": "연기된 공간을 별도 대상으로 중복 배치했으나 참조 답에 별도 적용 대상이 없다."
+      },
+      "terms": {
+        "match": true,
+        "reason": "재개방 시점을 다음 달로 답했다."
+      },
+      "unchanged": {
+        "match": false,
+        "reason": "지금도 이용 가능하다는 최소 답에 더해 평소 운영 방식과의 동일성까지 요구한다."
+      }
+    }
+  },
+  "S05": {
+    "genreMatches": true,
+    "slots": {
+      "change": {
+        "match": true,
+        "reason": "실내를 지금 이용할 수 있고 옥상은 다시 열린다는 두 내용을 담았다."
+      },
+      "audience": {
+        "match": false,
+        "reason": "두 공간을 별도 적용 대상에 배치했지만 이 구분은 공간별 이용 조건이다."
+      },
+      "terms": {
+        "match": false,
+        "reason": "옥상 재개 시점은 맞지만 방문 전 재확인을 별도 필수 답으로 추가했다."
+      },
+      "unchanged": {
+        "match": true,
+        "reason": "실내 전시실을 계속 이용할 수 있음을 담았다."
+      }
+    }
+  },
+  "S06": {
+    "genreMatches": true,
+    "slots": {
+      "change": {
+        "match": true,
+        "reason": "개막 공연 일정의 연기를 담았다."
+      },
+      "audience": {
+        "match": false,
+        "reason": "변경된 행사명은 확인했지만 별도로 제한되는 관람 대상은 없다."
+      },
+      "terms": {
+        "match": true,
+        "reason": "토요일에서 일요일로 옮겼다는 일정 범위를 담았다."
+      },
+      "unchanged": {
+        "match": true,
+        "reason": "유지되는 다른 일정이나 조건이 없다."
+      }
+    }
+  },
+  "S07": {
+    "genreMatches": true,
+    "slots": {
+      "change": {
+        "match": false,
+        "reason": "공연 연기와 기존 표 자동 취소는 담았으나, 재예매해야 한다는 변경 내용이 이 칸에서 빠졌다."
+      },
+      "audience": {
+        "match": true,
+        "reason": "기존 표를 보유한 예매자라는 대상을 담았다."
+      },
+      "terms": {
+        "match": false,
+        "reason": "금요일까지 재예매는 맞지만, 일요일로 옮긴 일정을 변경 답에만 두었다."
+      },
+      "unchanged": {
+        "match": true,
+        "reason": "다른 대상에게 유지되는 조건이 없다."
+      }
+    }
+  },
+  "S08": {
+    "genreMatches": true,
+    "slots": {
+      "outcome": {
+        "match": false,
+        "reason": "상대와 첫 우승을 담았으나 결승이라는 경기 범위를 결과 답에도 묶었다."
+      },
+      "scope": {
+        "match": true,
+        "reason": "결승과 2대 1 점수를 담았다."
+      },
+      "attribution": {
+        "match": true,
+        "reason": "별도의 출처 귀속이 필요하지 않다."
+      }
+    }
+  },
+  "S09": {
+    "genreMatches": false,
+    "slots": {}
+  },
+  "S10": {
+    "genreMatches": true,
+    "slots": {
+      "outcome": {
+        "match": false,
+        "reason": "푸른빛 묘목의 비교 결과를 담았으나 별도 scope의 실험실 조건을 성과 답에서도 요구한다."
+      },
+      "scope": {
+        "match": true,
+        "reason": "실험실 평균 12%라는 관찰 범위와 야외 효과 미확인을 모두 담았다."
+      },
+      "attribution": {
+        "match": true,
+        "reason": "연구팀의 발표 주체 자체가 해석에 필요한 조건은 아니다."
+      }
+    }
+  },
+  "S11": {
+    "genreMatches": true,
+    "slots": {
+      "change": {
+        "match": true,
+        "reason": "방문 반품이 편의점 반품으로 바뀜을 담았다."
+      },
+      "audience": {
+        "match": true,
+        "reason": "별도로 제한된 반품 대상이 없다."
+      },
+      "terms": {
+        "match": true,
+        "reason": "다음 달 시행과 사전 코드 발급을 필수 절차로 설명해 코드 없이 접수할 수 없다는 의미를 담았다."
+      },
+      "unchanged": {
+        "match": true,
+        "reason": "기존 방식이 유지되는 대상은 없다."
+      }
+    }
+  },
+  "S12": {
+    "genreMatches": true,
+    "slots": {
+      "identity": {
+        "match": true,
+        "reason": "이솔의 첫 솔로 앨범을 같은 대상으로 식별했다."
+      },
+      "feature": {
+        "match": false,
+        "reason": "고향 파도와 피아노의 결합을 담았으나 선택 보충인 직접 녹음까지 같은 답에 필수로 묶었다."
+      },
+      "audience": {
+        "match": true,
+        "reason": "별도의 청취 대상이나 상황이 없다."
+      }
+    }
+  },
+  "S13": {
+    "genreMatches": true,
+    "slots": {
+      "change": {
+        "match": true,
+        "reason": "초과 구간의 추가 요금이 두 배로 오른다는 변경을 담았다."
+      },
+      "audience": {
+        "match": false,
+        "reason": "30분 이후라는 요금 적용 조건을 대상 독자 칸에 놓았다."
+      },
+      "terms": {
+        "match": false,
+        "reason": "요금 인상 적용 구간인 30분 이후가 있는 원문인데 이 칸을 해당 없음으로 비웠다."
+      },
+      "unchanged": {
+        "match": true,
+        "reason": "기본 30분 요금 유지가 명시됐다."
+      }
+    }
+  },
+  "S14": {
+    "genreMatches": true,
+    "slots": {
+      "method": {
+        "match": true,
+        "reason": "면과 소스를 따로 뒀다가 먹기 직전에 섞는 방법을 담았다."
+      },
+      "context": {
+        "match": true,
+        "reason": "찬 면을 미리 준비한다는 적용 상황을 담았다."
+      },
+      "effect": {
+        "match": true,
+        "reason": "면이 덜 분다는 효과의 범위를 보존했다."
+      }
+    }
+  },
+  "S15": {
+    "genreMatches": true,
+    "slots": {
+      "outcome": {
+        "match": false,
+        "reason": "수달 흔적의 재확인은 맞지만 scope에 있어야 하는 10년 간격을 결과 답에도 묶었다."
+      },
+      "scope": {
+        "match": false,
+        "reason": "개체 수 증가 미확인은 담았으나 10년 만이라는 비교 범위를 이 칸에서 빼고 결과에 옮겼다."
+      },
+      "attribution": {
+        "match": true,
+        "reason": "귀속이 결과를 달리하는 출처가 없다."
+      }
+    }
+  },
+  "S16": {
+    "genreMatches": true,
+    "slots": {
+      "change": {
+        "match": false,
+        "reason": "한글 자막 제공은 맞지만 토요일 저녁 공연이라는 변경 범위가 이 칸에서 빠졌다."
+      },
+      "audience": {
+        "match": false,
+        "reason": "토요일 저녁 공연 회차를 대상 집단 칸에 놓았다."
+      },
+      "terms": {
+        "match": false,
+        "reason": "이번 달 시작은 담았지만 모든 토요일 저녁 공연이라는 적용 조건이 이 칸에 없다."
+      },
+      "unchanged": {
+        "match": true,
+        "reason": "평일 공연 운영이 그대로임을 담았다."
+      }
+    }
+  },
+  "S17": {
+    "genreMatches": true,
+    "slots": {
+      "change": {
+        "match": true,
+        "reason": "해솔재단 장학금 신청 가능을 알린다."
+      },
+      "audience": {
+        "match": true,
+        "reason": "신입생만이라는 자격 제한을 담았다."
+      },
+      "terms": {
+        "match": true,
+        "reason": "8월 20일 마감과 온라인 지원을 담았다."
+      },
+      "unchanged": {
+        "match": true,
+        "reason": "기존 조건이 유지되는 별도 대상이 없다."
+      }
+    }
+  },
+  "S18": {
+    "genreMatches": true,
+    "slots": {
+      "event": {
+        "match": false,
+        "reason": "아버지 살해·시신 유기 혐의를 담았으나 수면제 음료와 베란다 등 사건 세부를 같은 필수 답에 묶었다."
+      },
+      "authority": {
+        "match": true,
+        "reason": "송치 주체가 인천 서부경찰서라는 점을 담았다."
+      },
+      "action": {
+        "match": false,
+        "reason": "구속 송치와 혐의는 담았지만 PM이 요구한 채무에 근거한 혐의 적용 사유가 빠졌고 송치처를 필수로 붙였다."
+      },
+      "certainty": {
+        "match": false,
+        "reason": "경찰 판단이라는 귀속은 살렸으나 선택 정보인 피의자 부인을 별도 필수 답으로 추가했다."
+      }
+    }
+  },
+  "S19": {
+    "genreMatches": true,
+    "slots": {
+      "claim": {
+        "match": true,
+        "reason": "새 부지 이전과 현 부지 개선이라는 두 주장을 모두 담았다."
+      },
+      "basis": {
+        "match": true,
+        "reason": "시설 노후·안전 대 교통 접근성과 고령 주민 불편이라는 양측 근거를 담았다."
+      },
+      "attribution": {
+        "match": true,
+        "reason": "새 부지 이전은 상인회, 현 부지 개선은 주민모임에 귀속했다."
+      }
+    }
+  },
+  "S20": {
+    "genreMatches": true,
+    "slots": {
+      "change": {
+        "match": false,
+        "reason": "토요일 운영 연장 검토에 conditions의 종료 시각까지 같은 변경 답으로 묶었다."
+      },
+      "audience": {
+        "match": false,
+        "reason": "토요일은 적용 요일이며 제한 대상 집단이 별도로 언급되지 않았다."
+      },
+      "terms": {
+        "match": false,
+        "reason": "검토 상태만 되풀이하고 토요일 오후 8시까지라는 시각 범위가 이 칸에서 빠졌다."
+      },
+      "unchanged": {
+        "match": true,
+        "reason": "다르게 유지되는 운영 조건이 없다."
+      }
+    }
+  },
+  "S21": {
+    "genreMatches": true,
+    "slots": {
+      "event": {
+        "match": false,
+        "reason": "공격·제압 관계는 담았으나 50대와 60대 역할 및 회피가 빠졌고 날짜·피해 여부까지 묶었다."
+      },
+      "authority": {
+        "match": true,
+        "reason": "체포와 조사를 한 경찰 기관을 맞게 식별했다."
+      },
+      "action": {
+        "match": false,
+        "reason": "살인미수 혐의 체포·조사는 담았으나 현행범이라는 체포 형태를 같은 답에 필수로 추가했다."
+      },
+      "certainty": {
+        "match": false,
+        "reason": "혐의 조사 단계는 맞지만 몸싸움 시작 CCTV 확인과 싸움 동기 미확인까지 별도 필수 답으로 추가했다."
+      }
+    }
+  },
+  "S22": {
+    "genreMatches": true,
+    "slots": {
+      "event": {
+        "match": false,
+        "reason": "50대 공격과 60대 회피·제압 앞뒤로 날짜·구체 장소·별도 피해 결과까지 하나에 묶었다."
+      },
+      "authority": {
+        "match": true,
+        "reason": "체포와 수사의 주체가 경찰임을 담았다."
+      },
+      "action": {
+        "match": false,
+        "reason": "살인미수 혐의 체포는 담았지만 조사 중 상태가 이 칸에서 빠지고 현행범이라는 체포 형태가 필수로 들어갔다."
+      },
+      "certainty": {
+        "match": true,
+        "reason": "흉기 사용과 살인미수 혐의를 구별하고 수사 중이라는 상태를 담았다."
+      }
+    }
+  },
+  "S23": {
+    "genreMatches": true,
+    "slots": {
+      "identity": {
+        "match": true,
+        "reason": "바람길 접이식 우산을 식별했다."
+      },
+      "feature": {
+        "match": false,
+        "reason": "18cm·방수 주머니를 모두 담았지만 작은 가방 휴대 상황까지 하나의 기능 답에 묶었다."
+      },
+      "audience": {
+        "match": false,
+        "reason": "작은 가방으로 휴대하려는 사용 상황을 기능 답에는 썼지만 대상 칸을 해당 없음으로 뒀다."
+      }
+    }
+  },
+  "S24": {
+    "genreMatches": false,
+    "slots": {}
+  },
+  "S25": {
+    "genreMatches": true,
+    "slots": {
+      "identity": {
+        "match": false,
+        "reason": "우산이라는 정체에 이중 천이라는 별도 기능을 같은 필수 답으로 묶었다."
+      },
+      "feature": {
+        "match": false,
+        "reason": "뒤집힘 완화는 맞지만 접은 18cm라는 선택 사양을 별도 핵심 답으로 추가했다."
+      },
+      "audience": {
+        "match": true,
+        "reason": "원문에 결정에 필요한 특정 이용자 대상이 없다."
+      }
+    }
+  },
+  "S26": {
+    "genreMatches": true,
+    "slots": {
+      "change": {
+        "match": false,
+        "reason": "토요일 연장은 담았지만 기존 18시와 새 20시의 조건 대비를 이 칸에 묶었다."
+      },
+      "audience": {
+        "match": true,
+        "reason": "연장 시간에는 2층 열람실 이용자만 해당한다는 의미를 보존했다."
+      },
+      "terms": {
+        "match": false,
+        "reason": "5월 적용·6월 복귀는 담았지만 저녁 8시까지라는 핵심 시간 조건이 이 칸에서 빠졌다."
+      },
+      "unchanged": {
+        "match": true,
+        "reason": "자료 대출은 오후 6시에 끝난다는 제한을 담았다."
+      }
+    }
+  },
+  "E01": {
+    "genreMatches": true,
+    "slots": {
+      "change": {
+        "match": true,
+        "reason": "첨부 표가 없어 새 요금의 실제 금액을 확인할 수 없음을 표시했다."
+      },
+      "audience": {
+        "match": true,
+        "reason": "적용 대상 제한이 없다."
+      },
+      "terms": {
+        "match": true,
+        "reason": "시행 시점과 적용 조건이 없다."
+      },
+      "unchanged": {
+        "match": true,
+        "reason": "유지되는 요금이나 대상이 없다."
+      }
+    }
+  },
+  "E02": {
+    "genreMatches": true,
+    "slots": {
+      "identity": {
+        "match": true,
+        "reason": "같은 접이식 우산을 이름까지 식별했다."
+      },
+      "feature": {
+        "match": true,
+        "reason": "접은 길이 18cm와 방수 주머니를 모두 담았다."
+      },
+      "audience": {
+        "match": true,
+        "reason": "특정 사용 대상이나 조건이 없다."
+      }
+    }
+  },
+  "E03": {
+    "genreMatches": true,
+    "slots": {
+      "change": {
+        "match": false,
+        "reason": "오프라인 편집과 구독료 인상은 모두 찾았으나, 인상 금액을 조건 칸에서 다루지 않고 변경 답에 묶었다."
+      },
+      "audience": {
+        "match": true,
+        "reason": "별도의 적용 대상이 없다."
+      },
+      "terms": {
+        "match": false,
+        "reason": "조건 칸에 새 버전 시행 시점만 들어 있고 월 구독료가 5천원에서 7천원으로 바뀐다는 범위가 이 칸에 없다."
+      },
+      "unchanged": {
+        "match": true,
+        "reason": "그대로 유지되는 정보가 없다."
+      }
+    }
+  },
+  "E04": {
+    "genreMatches": true,
+    "slots": {
+      "outcome": {
+        "match": false,
+        "reason": "첫 우승과 승패를 담았으나 결승이라는 경기 범위를 결과 답에도 묶었다."
+      },
+      "scope": {
+        "match": true,
+        "reason": "결승 경기와 2대 1 점수를 모두 담았다."
+      },
+      "attribution": {
+        "match": true,
+        "reason": "별도 발표 주체가 없다."
+      }
+    }
+  },
+  "E05": {
+    "genreMatches": true,
+    "slots": {
+      "change": {
+        "match": false,
+        "reason": "연장 결정은 담았지만 토·일 중 하루만이라는 핵심 범위가 이 칸에서 빠졌다."
+      },
+      "audience": {
+        "match": false,
+        "reason": "요일의 적용 범위를 대상 독자 구분으로 배치했다."
+      },
+      "terms": {
+        "match": false,
+        "reason": "요일 미정은 담았지만 두 시간 연장 조건을 이 칸에서 빼고 변경 답에 배치했다."
+      },
+      "unchanged": {
+        "match": true,
+        "reason": "별도로 유지되는 운영이 제시되지 않는다."
+      }
+    }
+  },
+  "E06": {
+    "genreMatches": true,
+    "slots": {
+      "change": {
+        "match": false,
+        "reason": "폐관 시간 연장을 찾았지만 토요일 한정이라는 범위를 이 칸에서 빼고 대상 칸으로 옮겼다."
+      },
+      "audience": {
+        "match": false,
+        "reason": "토요일은 적용 시간 범위이며 별도로 제한된 이용 대상은 없다."
+      },
+      "terms": {
+        "match": false,
+        "reason": "6월부터라는 시점만 남기고 저녁 8시라는 종료 시각은 다른 칸에 두었다."
+      },
+      "unchanged": {
+        "match": true,
+        "reason": "다른 요일 운영에 대한 불변 조건이 없다."
+      }
+    }
+  },
+  "E07": {
+    "genreMatches": true,
+    "slots": {
+      "change": {
+        "match": false,
+        "reason": "한글 자막만 담고 토요일 저녁 적용과 자막이 잘 보이는 자리 안내를 빼 버렸다."
+      },
+      "audience": {
+        "match": false,
+        "reason": "토요일 저녁 회차를 대상 이용자 제한으로 배치했다."
+      },
+      "terms": {
+        "match": true,
+        "reason": "7월부터 적용과 예매 화면의 좌석 표기를 모두 담았다."
+      },
+      "unchanged": {
+        "match": true,
+        "reason": "다른 회차의 불변 조건이 없다."
+      }
+    }
+  },
+  "E08": {
+    "genreMatches": false,
+    "slots": {}
+  },
+  "E09": {
+    "genreMatches": true,
+    "slots": {
+      "event": {
+        "match": false,
+        "reason": "기소 혐의의 경위에 구체 장소, 인원수, 점당 판돈과 총판돈을 묶어 최소 사건 요지보다 넓게 요구했다."
+      },
+      "authority": {
+        "match": true,
+        "reason": "인천지법 판사를 정확히 확인했다."
+      },
+      "action": {
+        "match": false,
+        "reason": "기소와 무죄만 전해 판돈과 동료 관계를 고려해 일시적 오락으로 본 이유가 이 칸에 빠졌다."
+      },
+      "certainty": {
+        "match": false,
+        "reason": "무죄 선고 상태를 적는 대신 도박 기소 및 일시적 오락 판단의 근거를 넣었다."
+      }
+    }
+  }
+}

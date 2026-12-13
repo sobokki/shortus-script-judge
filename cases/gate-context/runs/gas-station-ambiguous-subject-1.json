@@ -1,0 +1,59 @@
+{
+  "id": "gas-station-ambiguous-subject",
+  "round": 1,
+  "startedAt": "2026-12-13T05:06:40.856Z",
+  "finishedAt": "2026-12-13T05:08:14.969Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "충족",
+        "reason": "원문의 ‘이후 혼자 넘어진 A씨는 흉기를 꺼내 B씨를 찌르려고 했다.’와 대본의 ‘주유소 앞 몸싸움 도중, 넘어진 50대가 60대를 향해 흉기를 휘둘렀어요.’는 몸싸움 중 넘어진 50대가 60대를 흉기로 공격했다는 같은 사실을 전달하며, 대본은 60대의 맨손 제압과 인명피해가 없었다는 결과, 살인미수 혐의로 체포해 동기를 조사 중이라는 점도 유지한다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "status": null,
+        "reason": "Codex CLI 응답을 확인할 수 없어요. 터미널에서 codex login status와 사용 가능 여부를 확인해 주세요."
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "미충족",
+        "reason": "‘한 사람이 상대를 피한 뒤 맨손으로 제압했죠.’에서 한 사람이 50대와 60대 중 누구인지 끝내 특정되지 않아 누가 공격을 피하고 상대를 제압했는지 알기 어렵습니다.",
+        "suggestion": {
+          "before": "출동하던 소방 당국도 구급 상황이 없어 철수했습니다.",
+          "after": "출동하던 소방 당국도 응급처치가 필요한 사람이 없어 철수했습니다.",
+          "why": "소방 당국이 왜 철수했는지 한 번 듣고 이해하기 쉬워집니다."
+        }
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 22.6,
+      "relation": "짧음",
+      "differenceSeconds": 7.4,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "핵심 전달",
+        "대본의 명료성"
+      ],
+      "warnings": [
+        "분량 7.4초 짧음"
+      ]
+    }
+  }
+}

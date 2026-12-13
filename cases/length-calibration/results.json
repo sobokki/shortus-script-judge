@@ -1,0 +1,380 @@
+{
+  "sampleCount": 4,
+  "source": "실제 표본은 지정한 입력 파일만 사용하며 template_only 파일은 거부합니다.",
+  "reference": {
+    "syllables": 110,
+    "seconds": 21.1,
+    "syllablesPerSecond": 5.213
+  },
+  "pooledRate": 5.271,
+  "results": [
+    {
+      "caseId": "shortus-001",
+      "inputPath": "cases/v0.1.0/shortus-001.json",
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "훅",
+          "text": "주유소 앞 몸싸움 도중, 넘어진 50대가 흉기를 꺼내요.",
+          "syllables": 22,
+          "displayedSeconds": 4.4,
+          "syllablesPerSecond": 5
+        },
+        {
+          "scene": 2,
+          "role": "포인트",
+          "text": "8일 서울 강동구에서 60대가 흉기 든 남성을 맨손으로 제압했죠.",
+          "syllables": 27,
+          "displayedSeconds": 5.1,
+          "syllablesPerSecond": 5.294
+        },
+        {
+          "scene": 3,
+          "role": "포인트",
+          "text": "인명피해는 없었으며, 출동하던 소방 당국도 구급 상황이 없어 철수했습니다.",
+          "syllables": 31,
+          "displayedSeconds": 5.9,
+          "syllablesPerSecond": 5.254
+        },
+        {
+          "scene": 4,
+          "role": "행동 유도",
+          "text": "경찰은 50대 남성을 살인미수 혐의로 체포해 범행 동기를 조사 중이래요.",
+          "syllables": 30,
+          "displayedSeconds": 5.7,
+          "syllablesPerSecond": 5.263
+        }
+      ],
+      "totalSyllables": 110,
+      "displayedSeconds": 21.1,
+      "observedOverallSyllablesPerSecond": 5.213,
+      "sceneRate": {
+        "minimum": 5,
+        "maximum": 5.294,
+        "mean": 5.203,
+        "populationStdDev": 0.118
+      },
+      "referenceEstimate": {
+        "seconds": 21.1,
+        "differenceFromDisplayedSeconds": 0,
+        "differencePercentOfDisplayed": 0
+      },
+      "pooledSelfCalibration": {
+        "seconds": 20.869,
+        "differenceFromDisplayedSeconds": -0.231,
+        "differencePercentOfDisplayed": -1.093,
+        "note": "전체 표본에 이 대본을 포함해 맞춘 결과입니다. 독립 정확도 검증이 아닙니다."
+      },
+      "leaveOneOut": {
+        "available": true,
+        "rate": 5.285,
+        "seconds": 20.815,
+        "differenceFromDisplayedSeconds": -0.285,
+        "differencePercentOfDisplayed": -1.352
+      },
+      "sceneSpeedSensitivity": {
+        "method": "이 대본에서 관찰한 장면별 최저~최고 음절/초를 전체 대본에 적용한 감도 분석. 경험적 신뢰구간이 아닙니다.",
+        "fastestSeconds": 20.778,
+        "slowestSeconds": 22,
+        "relativeToReferenceEstimate": {
+          "lowerSeconds": 0.322,
+          "upperSeconds": 0.9,
+          "expression": "기준 추정 - 0.322초 ~ 기준 추정 + 0.9초"
+        },
+        "thresholdFlipBands": [
+          {
+            "thresholdSeconds": 30,
+            "referenceEstimateFromSeconds": 28.773,
+            "referenceEstimateToSeconds": 30.465,
+            "interpretation": "기준 추정 시간이 이 범위에 있으면 관찰된 장면 속도 범위에 따라 경계의 양쪽으로 달라질 수 있습니다."
+          },
+          {
+            "thresholdSeconds": 45,
+            "referenceEstimateFromSeconds": 43.159,
+            "referenceEstimateToSeconds": 45.698,
+            "interpretation": "기준 추정 시간이 이 범위에 있으면 관찰된 장면 속도 범위에 따라 경계의 양쪽으로 달라질 수 있습니다."
+          }
+        ],
+        "formula": "가능한 시간=[총 음절/최고 장면 속도, 총 음절/최저 장면 속도]. 경계 T를 가로지를 기준 추정 시간 E의 범위=[T×최저 속도/기준 속도, T×최고 속도/기준 속도]."
+      }
+    },
+    {
+      "caseId": "shortus-002-escape",
+      "inputPath": "cases/length-calibration/shortus-002-escape.json",
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "훅",
+          "text": "남편을 살해한 여성이 면회를 온 딸과 옷을 바꿔입고 교도소를 빠져나갔어요.",
+          "syllables": 31,
+          "displayedSeconds": 5.9,
+          "syllablesPerSecond": 5.254
+        },
+        {
+          "scene": 2,
+          "role": "포인트",
+          "text": "벨기에 경찰은 징역 30년형을 선고받고 복역 중이던 제시카 란치니를 유럽 전역에 지명수배했습니다.",
+          "syllables": 42,
+          "displayedSeconds": 7.7,
+          "syllablesPerSecond": 5.455
+        },
+        {
+          "scene": 3,
+          "role": "포인트",
+          "text": "그녀는 감시가 없는 틈에 15세 큰딸을 감방으로 데리고 가 옷을 바꿔입고 도주했습니다.",
+          "syllables": 36,
+          "displayedSeconds": 6.9,
+          "syllablesPerSecond": 5.217
+        },
+        {
+          "scene": 4,
+          "role": "포인트",
+          "text": "전문가는 어머니가 자녀의 안전보다 자신의 자유를 우선시하는 극도의 이기심을 보였다고 분석했습니다.",
+          "syllables": 43,
+          "displayedSeconds": 7.7,
+          "syllablesPerSecond": 5.584
+        },
+        {
+          "scene": 5,
+          "role": "행동 유도",
+          "text": "교도소 과밀과 감독 부실 문제 속에서 발생한 희대의 탈옥 사건으로 기록되었습니다.",
+          "syllables": 34,
+          "displayedSeconds": 6.4,
+          "syllablesPerSecond": 5.313
+        }
+      ],
+      "totalSyllables": 186,
+      "displayedSeconds": 34.6,
+      "observedOverallSyllablesPerSecond": 5.376,
+      "sceneRate": {
+        "minimum": 5.217,
+        "maximum": 5.584,
+        "mean": 5.365,
+        "populationStdDev": 0.136
+      },
+      "referenceEstimate": {
+        "seconds": 35.678,
+        "differenceFromDisplayedSeconds": 1.078,
+        "differencePercentOfDisplayed": 3.116
+      },
+      "pooledSelfCalibration": {
+        "seconds": 35.288,
+        "differenceFromDisplayedSeconds": 0.688,
+        "differencePercentOfDisplayed": 1.989,
+        "note": "전체 표본에 이 대본을 포함해 맞춘 결과입니다. 독립 정확도 검증이 아닙니다."
+      },
+      "leaveOneOut": {
+        "available": true,
+        "rate": 5.222,
+        "seconds": 35.618,
+        "differenceFromDisplayedSeconds": 1.018,
+        "differencePercentOfDisplayed": 2.942
+      },
+      "sceneSpeedSensitivity": {
+        "method": "이 대본에서 관찰한 장면별 최저~최고 음절/초를 전체 대본에 적용한 감도 분석. 경험적 신뢰구간이 아닙니다.",
+        "fastestSeconds": 33.307,
+        "slowestSeconds": 35.65,
+        "relativeToReferenceEstimate": {
+          "lowerSeconds": 2.371,
+          "upperSeconds": -0.028,
+          "expression": "기준 추정 - 2.371초 ~ 기준 추정 - 0.028초"
+        },
+        "thresholdFlipBands": [
+          {
+            "thresholdSeconds": 30,
+            "referenceEstimateFromSeconds": 30.024,
+            "referenceEstimateToSeconds": 32.136,
+            "interpretation": "기준 추정 시간이 이 범위에 있으면 관찰된 장면 속도 범위에 따라 경계의 양쪽으로 달라질 수 있습니다."
+          },
+          {
+            "thresholdSeconds": 45,
+            "referenceEstimateFromSeconds": 45.036,
+            "referenceEstimateToSeconds": 48.204,
+            "interpretation": "기준 추정 시간이 이 범위에 있으면 관찰된 장면 속도 범위에 따라 경계의 양쪽으로 달라질 수 있습니다."
+          }
+        ],
+        "formula": "가능한 시간=[총 음절/최고 장면 속도, 총 음절/최저 장면 속도]. 경계 T를 가로지를 기준 추정 시간 E의 범위=[T×최저 속도/기준 속도, T×최고 속도/기준 속도]."
+      }
+    },
+    {
+      "caseId": "shortus-003-referral",
+      "inputPath": "cases/length-calibration/shortus-003-referral.json",
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "훅",
+          "text": "아버지가 숨진 뒤 20여 일 동안 아들은 지인들에게 아버지인 척 답장을 보냈어요.",
+          "syllables": 33,
+          "displayedSeconds": 6.4,
+          "syllablesPerSecond": 5.156
+        },
+        {
+          "scene": 2,
+          "role": "포인트",
+          "text": "인천 서부경찰서는 수면제가 든 음료를 마시게 해 아버지를 살해하고 시신을 유기한 30대 남성 A씨를 구속 송치했습니다.",
+          "syllables": 50,
+          "displayedSeconds": 9.4,
+          "syllablesPerSecond": 5.319
+        },
+        {
+          "scene": 3,
+          "role": "포인트",
+          "text": "A씨는 사망 확인 후 시신을 침낭에 넣어 베란다에 방치하고 아버지 계좌에서 1천100만원을 이체해 생활비로 썼습니다.",
+          "syllables": 47,
+          "displayedSeconds": 9.3,
+          "syllablesPerSecond": 5.054
+        },
+        {
+          "scene": 4,
+          "role": "포인트",
+          "text": "경찰은 A씨에게 거액의 채무가 있는 점을 고려해 재산을 노린 강도살인 혐의를 적용했습니다.",
+          "syllables": 38,
+          "displayedSeconds": 7.1,
+          "syllablesPerSecond": 5.352
+        }
+      ],
+      "totalSyllables": 168,
+      "displayedSeconds": 32.2,
+      "observedOverallSyllablesPerSecond": 5.217,
+      "sceneRate": {
+        "minimum": 5.054,
+        "maximum": 5.352,
+        "mean": 5.22,
+        "populationStdDev": 0.121
+      },
+      "referenceEstimate": {
+        "seconds": 32.225,
+        "differenceFromDisplayedSeconds": 0.025,
+        "differencePercentOfDisplayed": 0.079
+      },
+      "pooledSelfCalibration": {
+        "seconds": 31.873,
+        "differenceFromDisplayedSeconds": -0.327,
+        "differencePercentOfDisplayed": -1.015,
+        "note": "전체 표본에 이 대본을 포함해 맞춘 결과입니다. 독립 정확도 검증이 아닙니다."
+      },
+      "leaveOneOut": {
+        "available": true,
+        "rate": 5.293,
+        "seconds": 31.738,
+        "differenceFromDisplayedSeconds": -0.462,
+        "differencePercentOfDisplayed": -1.435
+      },
+      "sceneSpeedSensitivity": {
+        "method": "이 대본에서 관찰한 장면별 최저~최고 음절/초를 전체 대본에 적용한 감도 분석. 경험적 신뢰구간이 아닙니다.",
+        "fastestSeconds": 31.389,
+        "slowestSeconds": 33.243,
+        "relativeToReferenceEstimate": {
+          "lowerSeconds": 0.836,
+          "upperSeconds": 1.017,
+          "expression": "기준 추정 - 0.836초 ~ 기준 추정 + 1.017초"
+        },
+        "thresholdFlipBands": [
+          {
+            "thresholdSeconds": 30,
+            "referenceEstimateFromSeconds": 29.082,
+            "referenceEstimateToSeconds": 30.799,
+            "interpretation": "기준 추정 시간이 이 범위에 있으면 관찰된 장면 속도 범위에 따라 경계의 양쪽으로 달라질 수 있습니다."
+          },
+          {
+            "thresholdSeconds": 45,
+            "referenceEstimateFromSeconds": 43.623,
+            "referenceEstimateToSeconds": 46.198,
+            "interpretation": "기준 추정 시간이 이 범위에 있으면 관찰된 장면 속도 범위에 따라 경계의 양쪽으로 달라질 수 있습니다."
+          }
+        ],
+        "formula": "가능한 시간=[총 음절/최고 장면 속도, 총 음절/최저 장면 속도]. 경계 T를 가로지를 기준 추정 시간 E의 범위=[T×최저 속도/기준 속도, T×최고 속도/기준 속도]."
+      }
+    },
+    {
+      "caseId": "shortus-004-acquittal",
+      "inputPath": "cases/length-calibration/shortus-004-acquittal.json",
+      "scenes": [
+        {
+          "scene": 1,
+          "role": "훅",
+          "text": "쉬던 화물차 기사가 대기실에서 친 화투로 법정에 섰어요.",
+          "syllables": 23,
+          "displayedSeconds": 4.4,
+          "syllablesPerSecond": 5.227
+        },
+        {
+          "scene": 2,
+          "role": "포인트",
+          "text": "인천지법 김현숙 판사는 10일 60대 기사의 무죄 선고를 밝혔습니다.",
+          "syllables": 28,
+          "displayedSeconds": 5.4,
+          "syllablesPerSecond": 5.185
+        },
+        {
+          "scene": 3,
+          "role": "포인트",
+          "text": "판돈 6만6천900원은 지나치게 많다고 보기 어렵다는 판단이었죠.",
+          "syllables": 28,
+          "displayedSeconds": 5.1,
+          "syllablesPerSecond": 5.49
+        },
+        {
+          "scene": 4,
+          "role": "행동 유도",
+          "text": "오래 함께 일한 동료 관계 등도 고려해 위법하지 않은 일시적 오락으로 봤대요.",
+          "syllables": 31,
+          "displayedSeconds": 6.1,
+          "syllablesPerSecond": 5.082
+        }
+      ],
+      "totalSyllables": 110,
+      "displayedSeconds": 21,
+      "observedOverallSyllablesPerSecond": 5.238,
+      "sceneRate": {
+        "minimum": 5.082,
+        "maximum": 5.49,
+        "mean": 5.246,
+        "populationStdDev": 0.15
+      },
+      "referenceEstimate": {
+        "seconds": 21.1,
+        "differenceFromDisplayedSeconds": 0.1,
+        "differencePercentOfDisplayed": 0.476
+      },
+      "pooledSelfCalibration": {
+        "seconds": 20.869,
+        "differenceFromDisplayedSeconds": -0.131,
+        "differencePercentOfDisplayed": -0.622,
+        "note": "전체 표본에 이 대본을 포함해 맞춘 결과입니다. 독립 정확도 검증이 아닙니다."
+      },
+      "leaveOneOut": {
+        "available": true,
+        "rate": 5.279,
+        "seconds": 20.838,
+        "differenceFromDisplayedSeconds": -0.162,
+        "differencePercentOfDisplayed": -0.77
+      },
+      "sceneSpeedSensitivity": {
+        "method": "이 대본에서 관찰한 장면별 최저~최고 음절/초를 전체 대본에 적용한 감도 분석. 경험적 신뢰구간이 아닙니다.",
+        "fastestSeconds": 20.036,
+        "slowestSeconds": 21.645,
+        "relativeToReferenceEstimate": {
+          "lowerSeconds": 1.064,
+          "upperSeconds": 0.545,
+          "expression": "기준 추정 - 1.064초 ~ 기준 추정 + 0.545초"
+        },
+        "thresholdFlipBands": [
+          {
+            "thresholdSeconds": 30,
+            "referenceEstimateFromSeconds": 29.244,
+            "referenceEstimateToSeconds": 31.594,
+            "interpretation": "기준 추정 시간이 이 범위에 있으면 관찰된 장면 속도 범위에 따라 경계의 양쪽으로 달라질 수 있습니다."
+          },
+          {
+            "thresholdSeconds": 45,
+            "referenceEstimateFromSeconds": 43.867,
+            "referenceEstimateToSeconds": 47.39,
+            "interpretation": "기준 추정 시간이 이 범위에 있으면 관찰된 장면 속도 범위에 따라 경계의 양쪽으로 달라질 수 있습니다."
+          }
+        ],
+        "formula": "가능한 시간=[총 음절/최고 장면 속도, 총 음절/최저 장면 속도]. 경계 T를 가로지를 기준 추정 시간 E의 범위=[T×최저 속도/기준 속도, T×최고 속도/기준 속도]."
+      }
+    }
+  ]
+}

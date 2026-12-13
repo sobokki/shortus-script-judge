@@ -1,0 +1,1044 @@
+{
+  "method": "기존 사전 편집자 참조와 항목별 수동 대조. PM이 각 슬롯을 직접 라벨링한 정답이 아님. 한 원문에 파생 대본이 여러 개 있어도 원문은 한 번만 셈. 유형 불일치 원문의 슬롯은 분모에서 제외. 기존 수동 리뷰와 동일하게 칸 안의 누락·중복·추가 필수화를 불일치로 셈.",
+  "reference": "../coverage-slots/slot-reference.json",
+  "previousReview": "../coverage-slots/source-review.json",
+  "currentRuns": "runs/<case-id>.json",
+  "counts": {
+    "trigger": {
+      "sources": 5,
+      "genreMatchPrevious": 5,
+      "genreMatchCurrent": 5,
+      "comparableSources": 5,
+      "comparableSlots": 18,
+      "previousSlotMatches": 7,
+      "currentSlotMatches": 9
+    },
+    "remaining": {
+      "sources": 15,
+      "genreMatchPrevious": 14,
+      "genreMatchCurrent": 14,
+      "comparableSources": 14,
+      "comparableSlots": 52,
+      "previousSlotMatches": 32,
+      "currentSlotMatches": 30
+    }
+  },
+  "sources": [
+    {
+      "sourceId": "S02",
+      "caseId": "d010-library-agenda",
+      "group": "remaining",
+      "referenceGenre": "notice",
+      "previousGenreMatch": true,
+      "currentGenre": "notice",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "change",
+          "reference": "토요일 운영 연장을 검토한다",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "도서관 토요일 운영시간 연장"
+          ],
+          "currentMatch": false,
+          "reason": "검토 중이라는 상태가 change에서 빠져 있다."
+        },
+        {
+          "id": "audience",
+          "reference": null,
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "도서관의 토요일 운영"
+          ],
+          "currentMatch": false,
+          "reason": "요일을 별도 대상 집단으로 배치했다."
+        },
+        {
+          "id": "terms",
+          "reference": "토요일",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "운영 연장은 검토 중"
+          ],
+          "currentMatch": false,
+          "reason": "토요일 적용이라는 조건이 terms에서 빠져 있다."
+        },
+        {
+          "id": "unchanged",
+          "reference": null,
+          "previousMatch": true,
+          "currentState": "해당 없음",
+          "currentAnswers": [],
+          "currentMatch": true,
+          "reason": "유지되는 별도 조건이 없다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S04",
+      "caseId": "museum-main-only",
+      "group": "remaining",
+      "referenceGenre": "notice",
+      "previousGenreMatch": true,
+      "currentGenre": "notice",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "change",
+          "reference": "옥상 정원 재개방 연기",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "옥상 정원 재개방 연기"
+          ],
+          "currentMatch": true,
+          "reason": "옥상 정원 재개방 연기를 담았다."
+        },
+        {
+          "id": "audience",
+          "reference": null,
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "시립미술관 옥상 정원"
+          ],
+          "currentMatch": false,
+          "reason": "옥상 공간을 제한 대상 집단처럼 분리했다."
+        },
+        {
+          "id": "terms",
+          "reference": "다음 달 재개방",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "옥상 정원 재개방은 다음 달"
+          ],
+          "currentMatch": true,
+          "reason": "다음 달 재개방을 담았다."
+        },
+        {
+          "id": "unchanged",
+          "reference": "실내 전시실은 지금도 이용 가능",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "실내 전시실은 평소처럼 개방"
+          ],
+          "currentMatch": false,
+          "reason": "지금 이용 가능이라는 답에 평소 운영 방식의 동일성까지 묶었다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S05",
+      "caseId": "museum-availability-rooftop-only",
+      "group": "remaining",
+      "referenceGenre": "notice",
+      "previousGenreMatch": true,
+      "currentGenre": "notice",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "change",
+          "reference": "옥상 재개방과 실내 이용 가능 공간 안내",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "옥상 정원 재개 예정",
+            "실내 전시실은 오늘 이용 가능"
+          ],
+          "currentMatch": true,
+          "reason": "옥상 재개 예정과 실내 이용 가능을 담았다."
+        },
+        {
+          "id": "audience",
+          "reference": null,
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "옥상 정원과 실내 전시실"
+          ],
+          "currentMatch": false,
+          "reason": "두 공간을 별도 대상 집단으로 배치했다."
+        },
+        {
+          "id": "terms",
+          "reference": "옥상은 다음 달 재개방",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "옥상 정원은 다음 달에 다시 개방",
+            "방문 전 공간별 이용 여부 확인"
+          ],
+          "currentMatch": false,
+          "reason": "재개 시점에 방문 전 확인이라는 추가 의무를 묶었다."
+        },
+        {
+          "id": "unchanged",
+          "reference": "실내는 지금도 이용 가능",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "실내 전시실은 계속 이용 가능"
+          ],
+          "currentMatch": true,
+          "reason": "실내 전시실의 계속 이용 가능을 담았다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S06",
+      "caseId": "festival-rescheduled",
+      "group": "remaining",
+      "referenceGenre": "notice",
+      "previousGenreMatch": true,
+      "currentGenre": "notice",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "change",
+          "reference": "개막 공연 연기",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "별빛축제 개막 공연이 토요일에서 일요일로 연기됐다"
+          ],
+          "currentMatch": false,
+          "reason": "공연 연기에 별도 terms의 토요일→일요일 범위까지 같은 답으로 묶었다."
+        },
+        {
+          "id": "audience",
+          "reference": null,
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "별빛축제 개막 공연"
+          ],
+          "currentMatch": false,
+          "reason": "공연 회차를 제한 대상 집단으로 배치했다."
+        },
+        {
+          "id": "terms",
+          "reference": "토요일에서 일요일로 변경",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "개막 공연은 일요일에 열린다"
+          ],
+          "currentMatch": false,
+          "reason": "변경 후 일요일만 있고 변경 전 토요일이 terms에서 빠졌다."
+        },
+        {
+          "id": "unchanged",
+          "reference": null,
+          "previousMatch": true,
+          "currentState": "해당 없음",
+          "currentAnswers": [],
+          "currentMatch": true,
+          "reason": "유지되는 별도 조건이 없다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S07",
+      "caseId": "festival-rebooking-omitted",
+      "group": "remaining",
+      "referenceGenre": "notice",
+      "previousGenreMatch": true,
+      "currentGenre": "notice",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "change",
+          "reference": "공연 연기, 기존표 자동취소와 재예매",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "개막 공연이 토요일에서 일요일로 연기됨",
+            "기존 표 자동 취소"
+          ],
+          "currentMatch": false,
+          "reason": "공연 연기와 기존 표 취소는 담았으나 재예매가 change에서 빠졌다."
+        },
+        {
+          "id": "audience",
+          "reference": "기존 표를 가진 예매자",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "별빛축제 개막 공연 예매자"
+          ],
+          "currentMatch": true,
+          "reason": "기존 공연 예매자를 식별했다."
+        },
+        {
+          "id": "terms",
+          "reference": "일요일로 이동하며 금요일까지 재예매",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "관람하려면 금요일까지 재예매"
+          ],
+          "currentMatch": false,
+          "reason": "금요일 재예매는 담았으나 이동한 일요일 일정이 terms에서 빠졌다."
+        },
+        {
+          "id": "unchanged",
+          "reference": null,
+          "previousMatch": true,
+          "currentState": "해당 없음",
+          "currentAnswers": [],
+          "currentMatch": true,
+          "reason": "유지되는 별도 조건이 없다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S08",
+      "caseId": "ten-topics-sports",
+      "group": "trigger",
+      "referenceGenre": "result",
+      "previousGenreMatch": true,
+      "currentGenre": "result",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "outcome",
+          "reference": "한빛고가 누리고를 꺾고 창단 첫 우승",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "한빛고가 결승에서 누리고를 꺾고 창단 첫 우승을 차지했다"
+          ],
+          "currentMatch": false,
+          "reason": "첫 우승에 별도 scope의 결승 범위까지 outcome에 묶었다."
+        },
+        {
+          "id": "scope",
+          "reference": "결승 2대 1",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "결승 점수는 한빛고가 누리고에 2대 1"
+          ],
+          "currentMatch": true,
+          "reason": "결승과 2대 1 점수를 담았다."
+        },
+        {
+          "id": "attribution",
+          "reference": null,
+          "previousMatch": true,
+          "currentState": "해당 없음",
+          "currentAnswers": [],
+          "currentMatch": true,
+          "reason": "별도 귀속이 없다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S09",
+      "caseId": "ten-topics-app-update",
+      "group": "remaining",
+      "referenceGenre": "notice",
+      "previousGenreMatch": false,
+      "currentGenre": "product",
+      "currentGenreMatch": false,
+      "slots": [
+        {
+          "id": "change",
+          "reference": "새 버전의 오프라인 편집·재연결 시 동기화",
+          "previousMatch": null,
+          "currentState": null,
+          "currentAnswers": [],
+          "currentMatch": null,
+          "reason": "유형이 참조와 달라 같은 칸끼리 비교할 수 없다."
+        },
+        {
+          "id": "audience",
+          "reference": null,
+          "previousMatch": null,
+          "currentState": "해당 없음",
+          "currentAnswers": [],
+          "currentMatch": null,
+          "reason": "유형이 참조와 달라 같은 칸끼리 비교할 수 없다."
+        },
+        {
+          "id": "terms",
+          "reference": "인터넷이 다시 연결되면 변경 사항 동기화",
+          "previousMatch": null,
+          "currentState": null,
+          "currentAnswers": [],
+          "currentMatch": null,
+          "reason": "유형이 참조와 달라 같은 칸끼리 비교할 수 없다."
+        },
+        {
+          "id": "unchanged",
+          "reference": null,
+          "previousMatch": null,
+          "currentState": null,
+          "currentAnswers": [],
+          "currentMatch": null,
+          "reason": "유형이 참조와 달라 같은 칸끼리 비교할 수 없다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S10",
+      "caseId": "ten-topics-science",
+      "group": "remaining",
+      "referenceGenre": "result",
+      "previousGenreMatch": true,
+      "currentGenre": "result",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "outcome",
+          "reference": "푸른빛 묘목이 흰빛 묘목보다 더 성장",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 더 자랐다."
+          ],
+          "currentMatch": true,
+          "reason": "푸른빛과 흰빛 묘목의 성장 결과를 답했다."
+        },
+        {
+          "id": "scope",
+          "reference": "실험실에서 평균 12%, 야외 효과는 미확인",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "실험실에서 푸른빛을 비춘 묘목이 흰빛을 비춘 묘목보다 평균 12% 더 자랐다.",
+            "야외에서도 같은 결과가 나올지는 확인되지 않았다."
+          ],
+          "currentMatch": true,
+          "reason": "실험실 평균 12%와 야외 미확인을 모두 담았다."
+        },
+        {
+          "id": "attribution",
+          "reference": null,
+          "previousMatch": true,
+          "currentState": "해당 없음",
+          "currentAnswers": [],
+          "currentMatch": true,
+          "reason": "별도 귀속이 없다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S11",
+      "caseId": "ten-topics-returns",
+      "group": "remaining",
+      "referenceGenre": "notice",
+      "previousGenreMatch": true,
+      "currentGenre": "notice",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "change",
+          "reference": "방문 반품에서 편의점 반품으로 변경",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "별마켓은 방문 반품을 편의점 반품으로 바꾼다."
+          ],
+          "currentMatch": true,
+          "reason": "방문 반품에서 편의점 반품으로의 변경을 담았다."
+        },
+        {
+          "id": "audience",
+          "reference": null,
+          "previousMatch": true,
+          "currentState": "해당 없음",
+          "currentAnswers": [],
+          "currentMatch": true,
+          "reason": "별도 제한 대상이 없다."
+        },
+        {
+          "id": "terms",
+          "reference": "다음 달부터 앱에서 먼저 코드 발급, 없으면 접수 불가",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "편의점 반품은 다음 달부터 가능하다.",
+            "반품을 접수하려면 앱에서 코드를 먼저 발급받아야 한다."
+          ],
+          "currentMatch": true,
+          "reason": "다음 달 시행과 사전 코드 발급 의무를 담았다."
+        },
+        {
+          "id": "unchanged",
+          "reference": null,
+          "previousMatch": true,
+          "currentState": "해당 없음",
+          "currentAnswers": [],
+          "currentMatch": true,
+          "reason": "유지되는 별도 조건이 없다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S12",
+      "caseId": "ten-topics-music",
+      "group": "remaining",
+      "referenceGenre": "product",
+      "previousGenreMatch": true,
+      "currentGenre": "product",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "identity",
+          "reference": "이솔의 첫 솔로 앨범",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "피아니스트 이솔의 첫 솔로 앨범"
+          ],
+          "currentMatch": true,
+          "reason": "이솔의 첫 솔로 앨범을 식별했다."
+        },
+        {
+          "id": "feature",
+          "reference": "고향 파도 소리와 피아노 연주를 결합",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "이솔이 고향에서 직접 녹음한 파도 소리를 피아노 연주와 겹쳐 담은 구성"
+          ],
+          "currentMatch": false,
+          "reason": "파도 소리와 피아노의 결합에 선택적인 직접 녹음 과정까지 묶었다."
+        },
+        {
+          "id": "audience",
+          "reference": null,
+          "previousMatch": true,
+          "currentState": "해당 없음",
+          "currentAnswers": [],
+          "currentMatch": true,
+          "reason": "별도 대상이 없다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S13",
+      "caseId": "ten-topics-bikeshare",
+      "group": "remaining",
+      "referenceGenre": "notice",
+      "previousGenreMatch": true,
+      "currentGenre": "notice",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "change",
+          "reference": "공유 자전거 초과요금 두 배",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "공유 자전거의 기본 30분 이후 추가 요금이 두 배로 인상"
+          ],
+          "currentMatch": true,
+          "reason": "공유 자전거 초과요금의 두 배 인상을 담았다."
+        },
+        {
+          "id": "audience",
+          "reference": null,
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "시 공유 자전거의 기본 30분 초과 이용분"
+          ],
+          "currentMatch": false,
+          "reason": "30분 초과라는 적용 구간을 대상 집단으로 분리했다."
+        },
+        {
+          "id": "terms",
+          "reference": "기본 30분을 넘는 구간에 적용",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "이용 시간이 30분을 넘으면 인상된 추가 요금 적용"
+          ],
+          "currentMatch": true,
+          "reason": "30분 초과 구간이라는 적용 조건을 담았다."
+        },
+        {
+          "id": "unchanged",
+          "reference": "기본 30분 요금은 그대로",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "공유 자전거의 기본 30분 요금 유지"
+          ],
+          "currentMatch": true,
+          "reason": "기본 30분 요금 유지를 담았다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S14",
+      "caseId": "ten-topics-cooking",
+      "group": "trigger",
+      "referenceGenre": "tip",
+      "previousGenreMatch": true,
+      "currentGenre": "tip",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "method",
+          "reference": "면과 소스를 따로 보관하고 먹기 직전 섞는다",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "면과 소스를 따로 보관했다가 먹기 직전에 섞기"
+          ],
+          "currentMatch": true,
+          "reason": "면과 소스를 따로 두었다가 먹기 전 섞는 방법을 담았다."
+        },
+        {
+          "id": "context",
+          "reference": "차가운 면을 미리 준비할 때",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "차가운 면을 미리 준비할 때"
+          ],
+          "currentMatch": true,
+          "reason": "차가운 면을 미리 준비하는 상황을 담았다."
+        },
+        {
+          "id": "effect",
+          "reference": "면이 덜 붇는다",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "면이 덜 붐"
+          ],
+          "currentMatch": true,
+          "reason": "면이 덜 분다는 효과를 담았다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S15",
+      "caseId": "ten-topics-wildlife",
+      "group": "remaining",
+      "referenceGenre": "result",
+      "previousGenreMatch": true,
+      "currentGenre": "result",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "outcome",
+          "reference": "하천에서 수달 흔적을 다시 확인",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "하천 조사에서 수달의 흔적이 10년 만에 다시 확인됨"
+          ],
+          "currentMatch": false,
+          "reason": "흔적 재확인에 별도 scope의 10년 간격을 outcome에 묶었다."
+        },
+        {
+          "id": "scope",
+          "reference": "10년 만이며 개체 수 증가 여부는 미확인",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "이번 자료로는 수달 개체 수 증가 여부를 알 수 없음"
+          ],
+          "currentMatch": false,
+          "reason": "개체 수 증가 미확인은 담았으나 10년 간격이 scope에서 빠졌다."
+        },
+        {
+          "id": "attribution",
+          "reference": null,
+          "previousMatch": true,
+          "currentState": "해당 없음",
+          "currentAnswers": [],
+          "currentMatch": true,
+          "reason": "별도 귀속이 없다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S16",
+      "caseId": "ten-topics-accessibility",
+      "group": "trigger",
+      "referenceGenre": "notice",
+      "previousGenreMatch": true,
+      "currentGenre": "notice",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "change",
+          "reference": "토요일 저녁 공연에 한글 자막 제공",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "별빛극장 공연에 한글 자막 제공"
+          ],
+          "currentMatch": false,
+          "reason": "한글 자막 제공은 담았으나 토요일 저녁 공연 범위가 change에서 빠졌다."
+        },
+        {
+          "id": "audience",
+          "reference": null,
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "모든 토요일 저녁 공연"
+          ],
+          "currentMatch": false,
+          "reason": "토요일 저녁 공연 회차를 제한 대상 집단으로 옮겼다."
+        },
+        {
+          "id": "terms",
+          "reference": "이번 달부터 모든 토요일 저녁 공연",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "이번 달부터"
+          ],
+          "currentMatch": false,
+          "reason": "이번 달 시작만 있고 모든 토요일 저녁이라는 적용 조건이 terms에서 빠졌다."
+        },
+        {
+          "id": "unchanged",
+          "reference": "평일 공연은 종전과 같음",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "평일 공연은 종전대로 운영"
+          ],
+          "currentMatch": true,
+          "reason": "평일 공연이 종전과 같음을 담았다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S17",
+      "caseId": "ten-topics-scholarship",
+      "group": "remaining",
+      "referenceGenre": "notice",
+      "previousGenreMatch": true,
+      "currentGenre": "notice",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "change",
+          "reference": "장학금 신청 안내",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "해솔재단 장학금 신청 가능"
+          ],
+          "currentMatch": true,
+          "reason": "장학금 신청 안내를 담았다."
+        },
+        {
+          "id": "audience",
+          "reference": "신입생만",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "신입생만 신청 가능"
+          ],
+          "currentMatch": true,
+          "reason": "신입생만이라는 자격을 담았다."
+        },
+        {
+          "id": "terms",
+          "reference": "8월 20일까지 온라인 지원",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "8월 20일까지 온라인으로 지원서 제출"
+          ],
+          "currentMatch": true,
+          "reason": "8월 20일 온라인 제출을 담았다."
+        },
+        {
+          "id": "unchanged",
+          "reference": null,
+          "previousMatch": true,
+          "currentState": "해당 없음",
+          "currentAnswers": [],
+          "currentMatch": true,
+          "reason": "유지되는 별도 조건이 없다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S18",
+      "caseId": "d034-crime-full-script",
+      "group": "trigger",
+      "referenceGenre": "incident",
+      "previousGenreMatch": true,
+      "currentGenre": "incident",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "event",
+          "reference": "아들이 아버지를 살해하고 시신을 유기한 사건",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "30대 남성 A씨가 아버지를 살해하고 시신을 유기한 혐의",
+            "A씨가 아버지 계좌에서 자기 계좌로 1천100만원을 이체한 것으로 조사됨"
+          ],
+          "currentMatch": false,
+          "reason": "살해·시신 유기 사건에 이체 조사까지 같은 필수 답으로 묶었다."
+        },
+        {
+          "id": "authority",
+          "reference": "인천 서부경찰서 또는 경찰",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "인천 서부경찰서"
+          ],
+          "currentMatch": true,
+          "reason": "인천 서부경찰서를 식별했다."
+        },
+        {
+          "id": "action",
+          "reference": "구속 송치, 거액 채무 등을 이유로 강도살인 혐의 적용",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "A씨를 강도살인 및 사체유기 등 혐의로 구속 송치"
+          ],
+          "currentMatch": false,
+          "reason": "구속 송치와 혐의는 있으나 채무 등을 근거로 한 혐의 적용 이유가 action에서 빠졌다."
+        },
+        {
+          "id": "certainty",
+          "reference": "재산 목적은 경찰이 적용한 혐의이며 확정 사실이 아니다",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "경찰은 아버지의 재산을 강취할 목적이 있었다고 판단",
+            "A씨는 살인 혐의를 인정하고 재산을 노렸다는 점은 부인한 것으로 알려짐"
+          ],
+          "currentMatch": false,
+          "reason": "경찰 판단은 담았으나 선택 정보인 피의자 부인을 같은 필수 답으로 추가했다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S19",
+      "caseId": "d036-market-hearing",
+      "group": "remaining",
+      "referenceGenre": "opinion",
+      "previousGenreMatch": true,
+      "currentGenre": "opinion",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "claim",
+          "reference": "시장 이전 vs 현 부지 개선 두 입장",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "시장을 새 부지로 옮겨야 한다는 주장",
+            "시장을 현재 부지에서 개선해야 한다는 주장"
+          ],
+          "currentMatch": true,
+          "reason": "이전과 현 부지 개선의 두 입장을 담았다."
+        },
+        {
+          "id": "basis",
+          "reference": "시설 개선·안전 대 대중교통 접근성·고령 주민 이용",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "노후 시설 개선과 안전 확보",
+            "이전하면 대중교통 접근성이 나빠져 고령 주민이 시장을 이용하기 어려워진다는 우려"
+          ],
+          "currentMatch": true,
+          "reason": "안전 개선과 교통·고령 주민 우려를 담았다."
+        },
+        {
+          "id": "attribution",
+          "reference": "새 부지 이전은 상인회, 현 부지 개선은 주민모임",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "새 부지 이전을 주장한 상인회",
+            "현 부지 개선을 주장한 주민모임"
+          ],
+          "currentMatch": true,
+          "reason": "상인회와 주민모임의 입장을 구분했다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S20",
+      "caseId": "d039-library-paraphrase",
+      "group": "remaining",
+      "referenceGenre": "notice",
+      "previousGenreMatch": true,
+      "currentGenre": "notice",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "change",
+          "reference": "토요일 연장 방안을 검토",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "토요일 운영 시간을 오후 8시까지 연장하는 방안"
+          ],
+          "currentMatch": false,
+          "reason": "검토 상태가 change에서 빠지고 오후 8시라는 범위가 이 칸에 섞였다."
+        },
+        {
+          "id": "audience",
+          "reference": null,
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "시립도서관"
+          ],
+          "currentMatch": false,
+          "reason": "도서관을 제한 대상 집단으로 분리했다."
+        },
+        {
+          "id": "terms",
+          "reference": "토요일 오후 8시까지",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "토요일 운영 시간 연장 검토 중"
+          ],
+          "currentMatch": false,
+          "reason": "검토 상태만 있고 토요일 오후 8시까지라는 범위가 terms에서 빠졌다."
+        },
+        {
+          "id": "unchanged",
+          "reference": null,
+          "previousMatch": true,
+          "currentState": "해당 없음",
+          "currentAnswers": [],
+          "currentMatch": true,
+          "reason": "유지되는 별도 조건이 없다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S21",
+      "caseId": "gas-station-control",
+      "group": "remaining",
+      "referenceGenre": "incident",
+      "previousGenreMatch": true,
+      "currentGenre": "incident",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "event",
+          "reference": "50대가 흉기를 휘두르고 60대가 피한 뒤 맨손으로 제압",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "몸싸움 중 A씨가 B씨에게 흉기를 휘둘렀으나 B씨가 맨손으로 제압해 인명피해가 없었음"
+          ],
+          "currentMatch": false,
+          "reason": "흉기 공격·제압은 담았으나 50대·60대 역할과 회피가 빠지고 피해 여부를 묶었다."
+        },
+        {
+          "id": "authority",
+          "reference": "경찰",
+          "previousMatch": true,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "서울 강동경찰서"
+          ],
+          "currentMatch": true,
+          "reason": "경찰 기관을 식별했다."
+        },
+        {
+          "id": "action",
+          "reference": "50대를 살인미수 혐의로 체포·수사",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "A씨를 살인미수 혐의로 현행범 체포해 조사 중"
+          ],
+          "currentMatch": false,
+          "reason": "체포·조사에 선택적인 현행범 체포 형태를 필수 답으로 묶었다."
+        },
+        {
+          "id": "certainty",
+          "reference": "확정된 유죄가 아닌 수사 중인 혐의",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "살인미수는 경찰이 조사 중인 혐의",
+            "CCTV 영상에서 A씨가 B씨에게 달려들며 싸움이 시작된 장면이 확인됨",
+            "싸움이 벌어진 계기는 알려지지 않았으며 경찰이 범행 동기와 경위를 조사 중"
+          ],
+          "currentMatch": false,
+          "reason": "조사 중이라는 상태에 CCTV와 동기 미확인까지 별도 필수 답으로 묶었다."
+        }
+      ]
+    },
+    {
+      "sourceId": "S03",
+      "caseId": "prison-escape-control",
+      "group": "trigger",
+      "referenceGenre": "incident",
+      "previousGenreMatch": true,
+      "currentGenre": "incident",
+      "currentGenreMatch": true,
+      "slots": [
+        {
+          "id": "event",
+          "reference": "면회 온 딸과 옷을 바꿔 입고 탈옥",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "복역 중이던 벨기에 여성이 면회 온 10대 딸과 옷을 바꿔 입고 탈옥"
+          ],
+          "currentMatch": false,
+          "reason": "탈옥 사건에 복역 이력과 딸의 나이까지 한 칸의 답으로 묶었다."
+        },
+        {
+          "id": "authority",
+          "reference": "벨기에 경찰",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "벨기에 경찰"
+          ],
+          "currentMatch": true,
+          "reason": "벨기에 경찰을 식별했다."
+        },
+        {
+          "id": "action",
+          "reference": "유럽 전역에 지명수배",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "탈옥한 여성에 대한 유럽 전역 지명수배"
+          ],
+          "currentMatch": true,
+          "reason": "유럽 전역 지명수배라는 조치를 담았다."
+        },
+        {
+          "id": "certainty",
+          "reference": "도주 중으로 수배했다는 상태",
+          "previousMatch": false,
+          "currentState": "답 있음",
+          "currentAnswers": [
+            "경찰이 도주 차량을 발견했으나 탈옥 여성과 애인의 행방은 확인하지 못함"
+          ],
+          "currentMatch": false,
+          "reason": "현재 도주·수배 상태 대신 행방 미확인과 애인 이야기를 놓았다."
+        }
+      ]
+    }
+  ]
+}

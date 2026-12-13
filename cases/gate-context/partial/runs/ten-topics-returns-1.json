@@ -1,0 +1,131 @@
+{
+  "id": "ten-topics-returns",
+  "round": 1,
+  "startedAt": "2026-12-13T05:11:42.789Z",
+  "finishedAt": "2026-12-13T05:13:36.493Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "미충족",
+        "reason": "원문은 ‘앱에서 먼저 코드를 발급받아야 하며 코드 없이는 접수할 수 없다.’라고 밝혀 앱에서 미리 발급받은 코드가 반품 접수의 필수 조건임을 명시하지만, 대본은 ‘별마켓에서 다음 달부터 방문 반품 대신 편의점 반품을 받습니다.’라고만 해 시청자가 코드 없이도 편의점에서 반품을 접수할 수 있다고 이해할 수 있다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "별마켓의 반품 방식 변경과 접수 요건을 이용자에게 알린다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "별마켓이 다음 달부터 방문 반품을 편의점 반품으로 대체",
+                "sourceQuote": "별마켓은 다음 달부터 방문 반품 대신 편의점 반품을 받는다.",
+                "rationale": "언제부터 어느 반품 방식이 바뀌는지가 공지의 중심이다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "condition-1",
+                "category": "조건",
+                "text": "편의점 반품 접수에는 앱에서 미리 발급받은 코드가 필요",
+                "sourceQuote": "반품하려면 앱에서 먼저 코드를 발급받아야 하며 코드 없이는 접수할 수 없다.",
+                "rationale": "생략하면 앱에서 코드를 미리 발급받지 않아도 편의점에서 반품을 접수할 수 있다고 이해할 수 있다."
+              }
+            ]
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 편의점 반품 접수에는 앱에서 미리 발급받은 코드가 필요",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "별마켓이 다음 달부터 방문 반품을 편의점 반품으로 대체",
+            "sourceQuote": "별마켓은 다음 달부터 방문 반품 대신 편의점 반품을 받는다.",
+            "rationale": "언제부터 어느 반품 방식이 바뀌는지가 공지의 중심이다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "별마켓에서 다음 달부터 방문 반품 대신 편의점 반품을 받습니다.",
+            "reason": "‘별마켓에서 다음 달부터 방문 반품 대신 편의점 반품을 받습니다.’는 별마켓이 다음 달부터 방문 반품을 편의점 반품으로 대체한다는 뜻을 전달한다."
+          },
+          {
+            "id": "condition-1",
+            "category": "조건",
+            "text": "편의점 반품 접수에는 앱에서 미리 발급받은 코드가 필요",
+            "sourceQuote": "반품하려면 앱에서 먼저 코드를 발급받아야 하며 코드 없이는 접수할 수 없다.",
+            "rationale": "생략하면 앱에서 코드를 미리 발급받지 않아도 편의점에서 반품을 접수할 수 있다고 이해할 수 있다.",
+            "grade": "필수",
+            "slotId": "condition",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "편의점 반품을 접수하려면 앱에서 미리 발급받은 코드가 필요하다는 조건이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘별마켓에서 다음 달부터 방문 반품 대신 편의점 반품을 받습니다.’에서 별마켓이 다음 달부터 방문 반품을 편의점 반품으로 바꾼다는 점을 한 번 듣고 이해할 수 있습니다."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 5,
+      "relation": "짧음",
+      "differenceSeconds": 25,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "원문 충실도",
+        "핵심 전달"
+      ],
+      "warnings": [
+        "분량 25초 짧음"
+      ]
+    }
+  }
+}

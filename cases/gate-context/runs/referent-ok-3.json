@@ -1,0 +1,148 @@
+{
+  "id": "referent-ok",
+  "round": 3,
+  "startedAt": "2026-12-13T06:40:29.101Z",
+  "finishedAt": "2026-12-13T06:41:18.989Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "충족",
+        "reason": "원문의 ‘수아와 민지는 무대에 남았고 민지가 기념사진을 찍었다.’와 대본의 ‘수아와 민지는 무대에 남았고, 민지가 기념사진을 찍었어요.’는 무대에 남은 두 사람과 사진을 찍은 주체를 동일하게 전달하며, 대본은 수아의 교내 디자인 대회 우승도 그대로 전한다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "사실·결과",
+        "genreId": "result",
+        "genreReason": "수아가 교내 디자인 대회에서 우승했다는 결과를 전달한다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "수아의 교내 디자인 대회 우승",
+                "sourceQuote": "수아가 교내 디자인 대회에서 우승했다.",
+                "rationale": "첫 문장이 수상자와 대회, 결과를 밝힌다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "시상식 뒤 수아와 민지가 무대에 남음",
+                "sourceQuote": "시상식 뒤 수아와 민지는 무대에 남았고",
+                "rationale": "시상식 이후 두 사람의 행적을 전한다."
+              },
+              {
+                "id": "optional-2",
+                "category": "선택",
+                "text": "민지가 기념사진을 찍음",
+                "sourceQuote": "민지가 기념사진을 찍었다.",
+                "rationale": "기념사진을 찍은 사람이 민지였다는 후속 상황을 전한다."
+              }
+            ]
+          }
+        ],
+        "status": "충족",
+        "reason": "원문의 핵심과 의미를 바꾸는 조건이 대본에 담겨 있어요.",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "수아의 교내 디자인 대회 우승",
+            "sourceQuote": "수아가 교내 디자인 대회에서 우승했다.",
+            "rationale": "첫 문장이 수상자와 대회, 결과를 밝힌다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "교내 디자인 대회에서 수아가 우승했어요.",
+            "reason": "‘교내 디자인 대회에서 수아가 우승했어요.’에서 수아가 교내 디자인 대회에서 우승했다는 사실을 전달한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "시상식 뒤 수아와 민지가 무대에 남음",
+            "sourceQuote": "시상식 뒤 수아와 민지는 무대에 남았고",
+            "rationale": "시상식 이후 두 사람의 행적을 전한다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "수아와 민지는 무대에 남았고",
+            "reason": "‘수아와 민지는 무대에 남았고’에서 수아와 민지가 무대에 남았다는 사실은 전달하지만 시상식 뒤라는 시점이 빠졌다."
+          },
+          {
+            "id": "optional-2",
+            "category": "선택",
+            "text": "민지가 기념사진을 찍음",
+            "sourceQuote": "민지가 기념사진을 찍었다.",
+            "rationale": "기념사진을 찍은 사람이 민지였다는 후속 상황을 전한다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "민지가 기념사진을 찍었어요.",
+            "reason": "‘민지가 기념사진을 찍었어요.’에서 민지가 기념사진을 찍었다는 사실을 전달한다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘수아와 민지는 무대에 남았고, 민지가 기념사진을 찍었어요.’에서 무대에 남은 두 사람과 기념사진을 찍은 사람이 각각 명시되어, 앞서 나온 우승 소식에 이어 누가 어떤 행동을 했는지 쉽게 따라갈 수 있어요."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 7.9,
+      "relation": "짧음",
+      "differenceSeconds": 22.1,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "통과",
+      "blockedBy": [],
+      "warnings": [
+        "분량 22.1초 짧음"
+      ]
+    }
+  }
+}

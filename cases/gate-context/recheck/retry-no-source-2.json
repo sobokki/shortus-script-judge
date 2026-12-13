@@ -1,0 +1,54 @@
+{
+  "id": "no-source",
+  "startedAt": "2026-12-13T06:48:29.771Z",
+  "finishedAt": "2026-12-13T06:48:36.226Z",
+  "method": "현재 로컬 웹 서비스에서 별도 확인. 최초 측정 분모에 합산하지 않는다.",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": null,
+        "reason": "원문을 입력하면 평가할 수 있어요."
+      },
+      {
+        "criterion": "핵심 전달",
+        "status": null,
+        "reason": "원문을 입력하면 평가할 수 있어요."
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘작은 도서관이 이번 토요일에 문을 열어요.’에서 문을 여는 곳이 작은 도서관이고 그날이 이번 토요일임을 한 번 듣고 알 수 있어요."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 3.3,
+      "relation": "짧음",
+      "differenceSeconds": 26.7,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "원문 충실도",
+        "핵심 전달"
+      ],
+      "warnings": [
+        "분량 26.7초 짧음"
+      ]
+    }
+  }
+}

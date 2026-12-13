@@ -1,0 +1,135 @@
+{
+  "id": "ten-topics-cooking",
+  "round": 1,
+  "startedAt": "2026-12-13T05:13:36.494Z",
+  "finishedAt": "2026-12-13T05:14:37.894Z",
+  "http": 200,
+  "data": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "충족",
+        "reason": "원문의 ‘면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 불어요.’와 대본의 ‘면이 불지 않게 준비하려면 소스를 따로 두었다가 먹기 직전에 섞어 주세요.’는 모두 소스를 면과 따로 두고 먹기 직전에 섞어 면이 덜 불게 하는 방법을 전달한다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "팁·방법",
+        "genreId": "tip",
+        "genreReason": "차가운 면을 미리 준비할 때 덜 불게 하는 방법을 알려준다.",
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "차가운 면을 미리 준비할 때 면과 소스를 따로 보관하고 먹기 직전에 섞으면 덜 붇는다",
+                "sourceQuote": "차가운 면을 미리 준비할 때는 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 불어요.",
+                "rationale": "팁이 적용되는 상황과 보관 방법, 섞는 시점, 그 효과를 함께 전달한다."
+              }
+            ]
+          },
+          {
+            "id": "condition",
+            "category": "조건",
+            "question": "핵심의 의미를 바꾸는 조건은 무엇인가?",
+            "required": true,
+            "state": "해당 없음",
+            "reason": null,
+            "answers": []
+          },
+          {
+            "id": "optional",
+            "category": "선택",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "optional-1",
+                "category": "선택",
+                "text": "글쓴이는 파란 접시에 담는 것을 좋아한다",
+                "sourceQuote": "저는 파란 접시에 담는 걸 좋아합니다.",
+                "rationale": "접시 색은 글쓴이의 취향이며 면을 덜 붇게 하는 방법과는 관계가 없다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심·조건 · 차가운 면을 미리 준비할 때 면과 소스를 따로 보관하고 먹기 직전에 섞으면 덜 붇는다",
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "차가운 면을 미리 준비할 때 면과 소스를 따로 보관하고 먹기 직전에 섞으면 덜 붇는다",
+            "sourceQuote": "차가운 면을 미리 준비할 때는 면과 소스를 따로 보관했다가 먹기 직전에 섞으면 덜 불어요.",
+            "rationale": "팁이 적용되는 상황과 보관 방법, 섞는 시점, 그 효과를 함께 전달한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "면이 불지 않게 준비하려면 소스를 따로 두었다가 먹기 직전에 섞어 주세요.",
+            "reason": "‘면이 불지 않게 준비하려면 소스를 따로 두었다가 먹기 직전에 섞어 주세요.’는 차가운 면이라는 적용 범위를 생략하고 덜 붇는다는 효과를 붇지 않게 하는 방법으로 표현한다."
+          },
+          {
+            "id": "optional-1",
+            "category": "선택",
+            "text": "글쓴이는 파란 접시에 담는 것을 좋아한다",
+            "sourceQuote": "저는 파란 접시에 담는 걸 좋아합니다.",
+            "rationale": "접시 색은 글쓴이의 취향이며 면을 덜 붇게 하는 방법과는 관계가 없다.",
+            "grade": "선택",
+            "slotId": "optional",
+            "question": "요지를 보충하는 정보는 무엇인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "글쓴이가 파란 접시에 담는 것을 좋아한다는 내용이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘면이 불지 않게 준비하려면 소스를 따로 두었다가 먹기 직전에 섞어 주세요.’에서 시청자가 면이 불지 않도록 소스를 따로 두고 먹기 직전에 섞어야 한다는 점을 바로 이해할 수 있다.",
+        "suggestion": {
+          "before": "먹기 직전에 섞어 주세요.",
+          "after": "먹기 직전에 면과 소스를 섞어 주세요.",
+          "why": "무엇을 섞어야 하는지 한 번에 알 수 있다."
+        }
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 5.8,
+      "relation": "짧음",
+      "differenceSeconds": 24.2,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "핵심 전달"
+      ],
+      "warnings": [
+        "분량 24.2초 짧음"
+      ]
+    }
+  }
+}

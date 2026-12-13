@@ -1,0 +1,353 @@
+{
+  "id": "d039-library-paraphrase",
+  "blindId": "C31",
+  "sourceId": "S20",
+  "sourceSha256": "469fb544b20ed6bc9f8b4597776622b766c40d54f1a74864977cadcd62f450f8",
+  "group": "remaining",
+  "input": {
+    "source": "시립도서관은 토요일 운영 시간을 오후 8시까지 늘리는 방안을 검토하고 있다.",
+    "script": "시립도서관이 토요일에는 저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요."
+  },
+  "expected": "충족",
+  "manual": "충족",
+  "auto": [
+    "충족",
+    "충족",
+    "충족"
+  ],
+  "hashes": {
+    "../../evaluate.mjs": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+    "../../coverage-slots.mjs": "d2fd7da1fcafa01696456a7ea41b58a188f5e7d509d427fdea5c16824c94eeb6",
+    "../../config/coverage-templates.json": "1545017f64207e0d8869027cd804149251ef972ef94d72d98cfca261eb54bd69",
+    "../../coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+    "../../docs/proposals/coverage-template.md": "d598a30c5abcff89fda2b68ee9972588eec6b0a08d4730bd7d90f4b71a45ac33",
+    "inputs-first.json": "7e580b58e318952019c687dbcdc543e71142cc024282b593c47dcd1859861597",
+    "inputs-second.json": "56164c3f57e83389b535be483362479fb01612dbf32a59db9243c0d4872bf8a1"
+  },
+  "version": "6",
+  "cli": "codex-cli 0.174.0",
+  "frozenAt": "2026-12-12T07:29:11.416Z",
+  "runs": [
+    {
+      "round": 1,
+      "startedAt": "2026-12-12T07:30:11.345Z",
+      "finishedAt": "2026-12-12T07:30:20.025Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "토요일 운영 연장을 검토",
+                "sourceQuote": "토요일 운영 시간을 오후 8시까지 늘리는 방안을 검토하고 있다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "시립도서관 토요일 이용자",
+                "sourceQuote": "시립도서관은 토요일 운영 시간을",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "오후 8시까지 늘리는 검토안",
+                "sourceQuote": "오후 8시까지 늘리는 방안을 검토하고 있다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "토요일 운영 연장을 검토",
+            "sourceQuote": "토요일 운영 시간을 오후 8시까지 늘리는 방안을 검토하고 있다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "토요일에는 저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.",
+            "reason": "‘토요일에는 저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.’는 토요일 운영 시간을 연장하는 방안을 검토 중이라는 원문과 같은 뜻이다."
+          },
+          {
+            "id": "audience-1",
+            "text": "시립도서관 토요일 이용자",
+            "sourceQuote": "시립도서관은 토요일 운영 시간을",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "있음",
+            "scriptQuote": "시립도서관이 토요일에는",
+            "reason": "‘시립도서관이 토요일에는’는 적용 범위가 시립도서관의 토요일 이용임을 보여 준다."
+          },
+          {
+            "id": "terms-1",
+            "text": "오후 8시까지 늘리는 검토안",
+            "sourceQuote": "오후 8시까지 늘리는 방안을 검토하고 있다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "있음",
+            "scriptQuote": "저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.",
+            "reason": "‘저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.’는 오후 8시까지 운영하는 방안이 검토 중이라는 원문의 시간과 확실성을 유지한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "startedAt": "2026-12-12T07:30:20.025Z",
+      "finishedAt": "2026-12-12T07:30:30.028Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "토요일 운영 연장을 검토",
+                "sourceQuote": "토요일 운영 시간을 오후 8시까지 늘리는 방안을 검토하고 있다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "시립도서관 토요일 이용자",
+                "sourceQuote": "시립도서관은 토요일 운영 시간을",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "오후 8시까지 늘리는 검토안",
+                "sourceQuote": "오후 8시까지 늘리는 방안을 검토하고 있다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "토요일 운영 연장을 검토",
+            "sourceQuote": "토요일 운영 시간을 오후 8시까지 늘리는 방안을 검토하고 있다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "토요일에는 저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.",
+            "reason": "‘토요일에는 저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.’는 원문과 같이 토요일 운영 시간을 연장하는 방안을 검토 중이라고 전한다."
+          },
+          {
+            "id": "audience-1",
+            "text": "시립도서관 토요일 이용자",
+            "sourceQuote": "시립도서관은 토요일 운영 시간을",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "있음",
+            "scriptQuote": "시립도서관이 토요일에는 저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.",
+            "reason": "‘시립도서관이 토요일에는 저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.’는 원문과 같이 이 방안이 시립도서관의 토요일 이용에 적용된다는 뜻이다."
+          },
+          {
+            "id": "terms-1",
+            "text": "오후 8시까지 늘리는 검토안",
+            "sourceQuote": "오후 8시까지 늘리는 방안을 검토하고 있다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "있음",
+            "scriptQuote": "토요일에는 저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.",
+            "reason": "‘토요일에는 저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.’의 저녁 여덟 시는 원문의 오후 8시와 같고, 그때까지 운영하는 방안이 검토 중이라는 점도 일치한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "startedAt": "2026-12-12T07:30:30.028Z",
+      "finishedAt": "2026-12-12T07:30:39.295Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "수작업 사례표를 현행 유형에 대응했다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "토요일 운영 연장을 검토",
+                "sourceQuote": "토요일 운영 시간을 오후 8시까지 늘리는 방안을 검토하고 있다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "시립도서관 토요일 이용자",
+                "sourceQuote": "시립도서관은 토요일 운영 시간을",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "오후 8시까지 늘리는 검토안",
+                "sourceQuote": "오후 8시까지 늘리는 방안을 검토하고 있다",
+                "rationale": "수작업 사례표에서 옮긴 질문의 답이다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "해당 없음",
+            "reason": "수작업 표에 적용할 답이 없다.",
+            "answers": []
+          }
+        ],
+        "status": "충족",
+        "reason": "해당하는 핵심 질문의 답을 대본에서 확인했어요.",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "토요일 운영 연장을 검토",
+            "sourceQuote": "토요일 운영 시간을 오후 8시까지 늘리는 방안을 검토하고 있다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "토요일에는 저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.",
+            "reason": "‘토요일에는 저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.’는 토요일 운영 시간을 연장하는 방안을 검토 중이라는 원문의 뜻을 전한다."
+          },
+          {
+            "id": "audience-1",
+            "text": "시립도서관 토요일 이용자",
+            "sourceQuote": "시립도서관은 토요일 운영 시간을",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "있음",
+            "scriptQuote": "시립도서관이 토요일에는",
+            "reason": "‘시립도서관이 토요일에는’는 적용 범위가 시립도서관의 토요일 이용이라는 원문의 뜻을 전한다."
+          },
+          {
+            "id": "terms-1",
+            "text": "오후 8시까지 늘리는 검토안",
+            "sourceQuote": "오후 8시까지 늘리는 방안을 검토하고 있다",
+            "rationale": "수작업 사례표에서 옮긴 질문의 답이다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "있음",
+            "scriptQuote": "저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.",
+            "reason": "‘저녁 여덟 시까지 문을 여는 방안을 논의하고 있어요.’는 오후 8시까지 운영하는 방안이 검토 중이라는 원문의 뜻을 전한다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}

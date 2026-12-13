@@ -45,9 +45,24 @@ function* nodes(root) {
 }
 function attr(node, name) { return node.attrs?.find(a => a.name === name)?.value || ''; }
 
-export async function articleText(raw) {
-  const html = await download(new URL(raw), AbortSignal.timeout(15000));
+function naverBodyText(node) {
+  if (skip.has(node.tagName) || attr(node, 'class').split(/\s+/).includes('end_photo_org')) return '';
+  if (node.nodeName === '#text') return node.value.replace(/\s+/g, ' ');
+  if (node.tagName === 'br') return '\n';
+  const text = (node.childNodes || []).map(naverBodyText).join('');
+  return node.tagName === 'p' || node.tagName === 'div' ? '\n' + text + '\n' : text;
+}
+
+export function extractArticleText(html, hostname) {
   const elements = [...nodes(parse(html))];
+  if (['m.entertain.naver.com', 'entertain.naver.com'].includes(hostname)) {
+    for (const article of elements.filter(node => node.tagName === 'article')) {
+      const body = [...nodes(article)].find(node => attr(node, 'class').split(/\s+/).includes('_article_content'));
+      if (!body) continue;
+      const source = naverBodyText(body).split('\n').map(line => line.replace(/\s+/g, ' ').trim()).filter(Boolean).join('\n\n');
+      if (source.length >= 60 && source.length <= 100000) return source;
+    }
+  }
   const bodies = elements.filter(n => attr(n,'class').split(/\s+/).includes('story-news') || attr(n,'itemprop') === 'articleBody');
   const candidates = bodies.length ? bodies : elements.filter(n => n.tagName === 'article');
   const texts = candidates.map(body => [...nodes(body)].filter(n => n.tagName === 'p')
@@ -56,4 +71,10 @@ export async function articleText(raw) {
   const source = texts.sort((a,b) => b.length-a.length)[0];
   if (!source || source.length < 60 || source.length > 100000) throw new Error('본문을 식별할 수 없어요.');
   return source;
+}
+
+export async function articleText(raw) {
+  const url = new URL(raw);
+  const html = await download(url, AbortSignal.timeout(15000));
+  return extractArticleText(html, url.hostname);
 }

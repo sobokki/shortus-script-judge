@@ -1,0 +1,171 @@
+{
+  "id": "two-news-edit",
+  "configVersion": "8",
+  "evaluateSha256": "6b956f1057cfd2782d830eda33502b8d437125028d0da1e4b752fa4c0d89202d",
+  "sourcePath": "cases/gate-context/fixtures.json",
+  "startedAt": "2026-12-13T14:19:19.943Z",
+  "finishedAt": "2026-12-13T14:19:43.288Z",
+  "elapsedSeconds": 21.140299999952315,
+  "input": {
+    "source": "다음 달부터 음성 메모 앱에 검색 기능이 추가되고 월 요금은 4천 원에서 6천 원으로 오른다. 두 변경 모두 같은 날 적용된다.",
+    "script": "다음 달엔 음성 메모를 검색할 수 있어요.",
+    "scenes": [
+      "다음 달엔 음성 메모를 검색할 수 있어요."
+    ]
+  },
+  "response": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "미충족",
+        "reason": "대본의 ‘다음 달엔 음성 메모를 검색할 수 있어요.’는 검색 기능 추가를 정확히 전달하지만, 원문의 ‘월 요금은 4천 원에서 6천 원으로 오른다. 두 변경 모두 같은 날 적용된다.’를 생략해 시청자는 검색 기능이 추가되는 날 월 요금도 인상된다는 사실을 알 수 없다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "음성 메모 앱의 기능과 월 요금이 언제 어떻게 바뀌는지 이용자에게 알린다.",
+        "status": "미충족",
+        "reason": "‘다음 달엔 음성 메모를 검색할 수 있어요.’는 다음 달에 음성 메모를 검색할 수 있다고 전하지만, 검색 기능이 추가되는 곳이 음성 메모 앱인지는 대본 전체에서 식별하기 어렵다.",
+        "primary": {
+          "id": "core-1",
+          "category": "핵심",
+          "text": "다음 달부터 음성 메모 앱에 검색 기능 추가",
+          "sourceQuote": "다음 달부터 음성 메모 앱에 검색 기능이 추가되고",
+          "rationale": "첫 문장에서 이용자가 새로 쓸 수 있는 기능과 적용 시점을 알린다.",
+          "grade": "필수",
+          "slotId": "core",
+          "question": "원문의 중심 내용은 무엇인가?",
+          "status": "의미 바뀜",
+          "scriptQuote": "다음 달엔 음성 메모를 검색할 수 있어요.",
+          "reason": "‘다음 달엔 음성 메모를 검색할 수 있어요.’는 다음 달에 음성 메모를 검색할 수 있다고 전하지만, 검색 기능이 추가되는 곳이 음성 메모 앱인지는 대본 전체에서 식별하기 어렵다."
+        },
+        "editorChecklist": [
+          {
+            "id": "core-2",
+            "slotId": "core",
+            "category": "핵심",
+            "text": "다음 달부터 음성 메모 앱 월 요금 4천 원에서 6천 원으로 인상",
+            "sourceQuote": "다음 달부터 음성 메모 앱에 검색 기능이 추가되고 월 요금은 4천 원에서 6천 원으로 오른다.",
+            "scriptQuote": null,
+            "rationale": "요금 인상은 기능 추가와 독립적인 변경이며, 첫 문장에서 두 변경을 나란히 알리고 뒤 문장에서도 함께 다룬다."
+          },
+          {
+            "id": "condition-1",
+            "slotId": "condition",
+            "category": "조건",
+            "text": "검색 기능 추가와 요금 인상이 같은 날 적용",
+            "sourceQuote": "두 변경 모두 같은 날 적용된다.",
+            "scriptQuote": null,
+            "rationale": "생략하면 같은 달 안에서 검색 기능을 기존 요금으로 먼저 이용하거나 기능이 생기기 전에 인상된 요금을 낼 수 있다고 이해할 수 있다."
+          }
+        ],
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "다음 달부터 음성 메모 앱에 검색 기능 추가",
+                "sourceQuote": "다음 달부터 음성 메모 앱에 검색 기능이 추가되고",
+                "rationale": "첫 문장에서 이용자가 새로 쓸 수 있는 기능과 적용 시점을 알린다."
+              }
+            ]
+          }
+        ],
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "다음 달부터 음성 메모 앱에 검색 기능 추가",
+            "sourceQuote": "다음 달부터 음성 메모 앱에 검색 기능이 추가되고",
+            "rationale": "첫 문장에서 이용자가 새로 쓸 수 있는 기능과 적용 시점을 알린다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "의미 바뀜",
+            "scriptQuote": "다음 달엔 음성 메모를 검색할 수 있어요.",
+            "reason": "‘다음 달엔 음성 메모를 검색할 수 있어요.’는 다음 달에 음성 메모를 검색할 수 있다고 전하지만, 검색 기능이 추가되는 곳이 음성 메모 앱인지는 대본 전체에서 식별하기 어렵다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘다음 달엔 음성 메모를 검색할 수 있어요.’에서 검색할 수 있게 되는 시점과 검색 대상이 모두 분명하다."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 3.1,
+      "relation": "짧음",
+      "differenceSeconds": 26.9,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "원문 충실도",
+        "핵심 전달"
+      ],
+      "warnings": [
+        "분량 26.9초 짧음"
+      ]
+    }
+  },
+  "httpStatus": 200,
+  "browser": {
+    "resultVisible": true,
+    "progressHidden": true,
+    "title": "!불통과: 원문 충실도, 핵심 전달",
+    "warnings": "분량이 목표보다 26.9초 짧아요.",
+    "rows": [
+      {
+        "name": "criterion-원문-충실도",
+        "open": true,
+        "badge": "미충족"
+      },
+      {
+        "name": "criterion-핵심-전달",
+        "open": true,
+        "badge": "미충족"
+      },
+      {
+        "name": "criterion-대본의-명료성",
+        "open": false,
+        "badge": "충족"
+      },
+      {
+        "name": "criterion-첫-장면-훅",
+        "open": true,
+        "badge": "판정 불가"
+      },
+      {
+        "name": "criterion-장면-반복",
+        "open": true,
+        "badge": "판정 불가"
+      }
+    ],
+    "editor": true,
+    "primaryEvidence": true,
+    "progressAtStart": true
+  }
+}

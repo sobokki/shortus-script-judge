@@ -1,0 +1,161 @@
+{
+  "id": "product-edit",
+  "configVersion": "8",
+  "evaluateSha256": "6b956f1057cfd2782d830eda33502b8d437125028d0da1e4b752fa4c0d89202d",
+  "sourcePath": "cases/gate-context/fixtures.json",
+  "startedAt": "2026-12-13T14:18:40.518Z",
+  "finishedAt": "2026-12-13T14:18:57.682Z",
+  "elapsedSeconds": 17.16439999997616,
+  "input": {
+    "source": "새 탁상등은 밝기를 세 단계로 조절한다. 제품 설명서는 외부 스위치를 별도로 사야 한다고 안내한다.",
+    "script": "새 탁상등은 밝기를 세 단계로 바꿀 수 있어요. 외부 스위치는 기본 제공돼요.",
+    "scenes": [
+      "새 탁상등은 밝기를 세 단계로 바꿀 수 있어요. 외부 스위치는 기본 제공돼요."
+    ]
+  },
+  "response": {
+    "checks": [
+      {
+        "criterion": "원문 충실도",
+        "status": "미충족",
+        "reason": "원문은 ‘외부 스위치를 별도로 사야 한다’라고 안내하지만 대본은 ‘외부 스위치는 기본 제공돼요.’라고 말해 시청자가 외부 스위치를 별도로 구매할 필요가 없다고 이해하게 한다."
+      },
+      {
+        "criterion": "핵심 전달",
+        "genre": "제품 소개",
+        "genreId": "product",
+        "genreReason": "새 탁상등의 밝기 조절 기능과 사용에 필요한 구매 조건을 소개한다.",
+        "status": "충족",
+        "reason": "‘새 탁상등은 밝기를 세 단계로 바꿀 수 있어요.’는 새 탁상등의 밝기를 세 단계로 조절할 수 있다는 뜻을 전달한다.",
+        "primary": {
+          "id": "core-1",
+          "category": "핵심",
+          "text": "새 탁상등의 3단계 밝기 조절",
+          "sourceQuote": "새 탁상등은 밝기를 세 단계로 조절한다.",
+          "rationale": "첫 문장이 제품의 주요 기능과 조절 범위를 제시한다.",
+          "grade": "필수",
+          "slotId": "core",
+          "question": "원문의 중심 내용은 무엇인가?",
+          "status": "있음",
+          "scriptQuote": "새 탁상등은 밝기를 세 단계로 바꿀 수 있어요.",
+          "reason": "‘새 탁상등은 밝기를 세 단계로 바꿀 수 있어요.’는 새 탁상등의 밝기를 세 단계로 조절할 수 있다는 뜻을 전달한다."
+        },
+        "editorChecklist": [
+          {
+            "id": "condition-1",
+            "slotId": "condition",
+            "category": "조건",
+            "text": "외부 스위치 별도 구매 필요",
+            "sourceQuote": "제품 설명서는 외부 스위치를 별도로 사야 한다고 안내한다.",
+            "scriptQuote": "외부 스위치는 기본 제공돼요.",
+            "rationale": "생략하면 탁상등만 구매해도 필요한 조작 장치가 모두 갖춰진다고 이해할 수 있다."
+          }
+        ],
+        "slots": [
+          {
+            "id": "core",
+            "category": "핵심",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "core-1",
+                "category": "핵심",
+                "text": "새 탁상등의 3단계 밝기 조절",
+                "sourceQuote": "새 탁상등은 밝기를 세 단계로 조절한다.",
+                "rationale": "첫 문장이 제품의 주요 기능과 조절 범위를 제시한다."
+              }
+            ]
+          }
+        ],
+        "items": [
+          {
+            "id": "core-1",
+            "category": "핵심",
+            "text": "새 탁상등의 3단계 밝기 조절",
+            "sourceQuote": "새 탁상등은 밝기를 세 단계로 조절한다.",
+            "rationale": "첫 문장이 제품의 주요 기능과 조절 범위를 제시한다.",
+            "grade": "필수",
+            "slotId": "core",
+            "question": "원문의 중심 내용은 무엇인가?",
+            "status": "있음",
+            "scriptQuote": "새 탁상등은 밝기를 세 단계로 바꿀 수 있어요.",
+            "reason": "‘새 탁상등은 밝기를 세 단계로 바꿀 수 있어요.’는 새 탁상등의 밝기를 세 단계로 조절할 수 있다는 뜻을 전달한다."
+          }
+        ],
+        "unsupportedClaims": []
+      },
+      {
+        "criterion": "대본의 명료성",
+        "status": "충족",
+        "reason": "‘새 탁상등은 밝기를 세 단계로 바꿀 수 있어요.’에서 밝기를 세 단계로 조절할 수 있는 제품이 새 탁상등임을 알 수 있고, 이어지는 문장에서 외부 스위치가 기본으로 제공된다는 점도 분명합니다."
+      }
+    ],
+    "hook": {
+      "criterion": "첫 장면 훅",
+      "status": null,
+      "reason": "첫 장면 구분 필요"
+    },
+    "repetition": {
+      "status": null,
+      "reason": "첫 장면 구분 필요",
+      "suggestions": []
+    },
+    "length": {
+      "mode": "추정",
+      "seconds": 5.8,
+      "relation": "짧음",
+      "differenceSeconds": 24.2,
+      "nearBoundary": false,
+      "timingAvailability": "none"
+    },
+    "verdict": {
+      "result": "불통과",
+      "blockedBy": [
+        "원문 충실도"
+      ],
+      "warnings": [
+        "분량 24.2초 짧음"
+      ]
+    }
+  },
+  "httpStatus": 200,
+  "browser": {
+    "resultVisible": true,
+    "progressHidden": true,
+    "title": "!불통과: 원문 충실도",
+    "warnings": "분량이 목표보다 24.2초 짧아요.",
+    "rows": [
+      {
+        "name": "criterion-원문-충실도",
+        "open": true,
+        "badge": "미충족"
+      },
+      {
+        "name": "criterion-핵심-전달",
+        "open": false,
+        "badge": "충족"
+      },
+      {
+        "name": "criterion-대본의-명료성",
+        "open": false,
+        "badge": "충족"
+      },
+      {
+        "name": "criterion-첫-장면-훅",
+        "open": true,
+        "badge": "판정 불가"
+      },
+      {
+        "name": "criterion-장면-반복",
+        "open": true,
+        "badge": "판정 불가"
+      }
+    ],
+    "editor": true,
+    "primaryEvidence": true,
+    "progressAtStart": true
+  }
+}

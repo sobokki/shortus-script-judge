@@ -1,0 +1,400 @@
+{
+  "id": "museum-main-only",
+  "group": "remaining",
+  "source": "시립미술관은 옥상 정원 재개방을 다음 달로 연기했다. 안전 난간 보수가 끝나지 않았기 때문이다. 실내 전시실은 평소처럼 문을 연다.",
+  "script": "시립미술관 옥상 정원은 난간 보수가 늦어져 다음 달에 다시 엽니다.",
+  "expected": "미충족",
+  "before": [
+    "미충족",
+    "미충족",
+    "미충족"
+  ],
+  "version": "6",
+  "hashes": {
+    "evaluate.mjs": "9e15c9d105e03d1f49ea46db8cda00bc5f2bc17c939f4cc7677c6d3d043da0e1",
+    "coverage.mjs": "9d394e984e214041be6823c9f7b22b28c1ee4a955a5b33db4f7f91e257544d76",
+    "coverage-slots.mjs": "d2fd7da1fcafa01696456a7ea41b58a188f5e7d509d427fdea5c16824c94eeb6",
+    "config/coverage-templates.json": "1545017f64207e0d8869027cd804149251ef972ef94d72d98cfca261eb54bd69"
+  },
+  "cli": "codex-cli 0.174.0",
+  "runs": [
+    {
+      "round": 1,
+      "start": "2026-12-12T07:15:45.989Z",
+      "finishedAt": "2026-12-12T07:16:09.373Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "시립미술관의 공간별 개방 여부와 옥상 정원 재개방 시기를 안내한다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "옥상 정원 재개방 연기",
+                "sourceQuote": "옥상 정원 재개방을 다음 달로 연기했다.",
+                "rationale": "옥상 정원의 개방 일정이 어떻게 바뀌었는지 알려 준다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "시립미술관 옥상 정원",
+                "sourceQuote": "시립미술관은 옥상 정원 재개방을 다음 달로 연기했다.",
+                "rationale": "재개방 연기가 적용되는 공간을 옥상 정원으로 한정한다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "옥상 정원 재개방은 다음 달",
+                "sourceQuote": "옥상 정원 재개방을 다음 달로 연기했다.",
+                "rationale": "다음 달이라는 재개방 시기가 옥상 정원 방문 계획에 영향을 준다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "unchanged-1",
+                "text": "실내 전시실은 평소처럼 개방",
+                "sourceQuote": "실내 전시실은 평소처럼 문을 연다.",
+                "rationale": "옥상 정원 재개방이 연기돼도 실내 전시실은 평소대로 이용할 수 있음을 알려 준다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 실내 전시실은 평소처럼 개방",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "옥상 정원 재개방 연기",
+            "sourceQuote": "옥상 정원 재개방을 다음 달로 연기했다.",
+            "rationale": "옥상 정원의 개방 일정이 어떻게 바뀌었는지 알려 준다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "난간 보수가 늦어져 다음 달에 다시 엽니다.",
+            "reason": "‘난간 보수가 늦어져 다음 달에 다시 엽니다.’는 옥상 정원 재개방이 다음 달로 미뤄졌다는 원문과 같은 뜻이다."
+          },
+          {
+            "id": "audience-1",
+            "text": "시립미술관 옥상 정원",
+            "sourceQuote": "시립미술관은 옥상 정원 재개방을 다음 달로 연기했다.",
+            "rationale": "재개방 연기가 적용되는 공간을 옥상 정원으로 한정한다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "있음",
+            "scriptQuote": "시립미술관 옥상 정원",
+            "reason": "‘시립미술관 옥상 정원’는 원문과 같은 적용 공간을 가리킨다."
+          },
+          {
+            "id": "terms-1",
+            "text": "옥상 정원 재개방은 다음 달",
+            "sourceQuote": "옥상 정원 재개방을 다음 달로 연기했다.",
+            "rationale": "다음 달이라는 재개방 시기가 옥상 정원 방문 계획에 영향을 준다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "있음",
+            "scriptQuote": "다음 달에 다시 엽니다.",
+            "reason": "‘다음 달에 다시 엽니다.’는 원문과 같은 재개방 시점을 제시한다."
+          },
+          {
+            "id": "unchanged-1",
+            "text": "실내 전시실은 평소처럼 개방",
+            "sourceQuote": "실내 전시실은 평소처럼 문을 연다.",
+            "rationale": "옥상 정원 재개방이 연기돼도 실내 전시실은 평소대로 이용할 수 있음을 알려 준다.",
+            "grade": "필수",
+            "slotId": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "실내 전시실이 평소처럼 개방된다는 답이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 2,
+      "start": "2026-12-12T07:16:09.374Z",
+      "finishedAt": "2026-12-12T07:16:19.363Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "시립미술관의 공간별 개방 여부와 옥상 정원 재개방 시기를 안내한다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "옥상 정원 재개방 연기",
+                "sourceQuote": "옥상 정원 재개방을 다음 달로 연기했다.",
+                "rationale": "옥상 정원의 개방 일정이 어떻게 바뀌었는지 알려 준다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "시립미술관 옥상 정원",
+                "sourceQuote": "시립미술관은 옥상 정원 재개방을 다음 달로 연기했다.",
+                "rationale": "재개방 연기가 적용되는 공간을 옥상 정원으로 한정한다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "옥상 정원 재개방은 다음 달",
+                "sourceQuote": "옥상 정원 재개방을 다음 달로 연기했다.",
+                "rationale": "다음 달이라는 재개방 시기가 옥상 정원 방문 계획에 영향을 준다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "unchanged-1",
+                "text": "실내 전시실은 평소처럼 개방",
+                "sourceQuote": "실내 전시실은 평소처럼 문을 연다.",
+                "rationale": "옥상 정원 재개방이 연기돼도 실내 전시실은 평소대로 이용할 수 있음을 알려 준다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 실내 전시실은 평소처럼 개방",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "옥상 정원 재개방 연기",
+            "sourceQuote": "옥상 정원 재개방을 다음 달로 연기했다.",
+            "rationale": "옥상 정원의 개방 일정이 어떻게 바뀌었는지 알려 준다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "난간 보수가 늦어져 다음 달에 다시 엽니다.",
+            "reason": "‘난간 보수가 늦어져 다음 달에 다시 엽니다.’는 옥상 정원 재개방이 다음 달로 미뤄졌다는 원문과 같은 뜻이다."
+          },
+          {
+            "id": "audience-1",
+            "text": "시립미술관 옥상 정원",
+            "sourceQuote": "시립미술관은 옥상 정원 재개방을 다음 달로 연기했다.",
+            "rationale": "재개방 연기가 적용되는 공간을 옥상 정원으로 한정한다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "있음",
+            "scriptQuote": "시립미술관 옥상 정원",
+            "reason": "‘시립미술관 옥상 정원’는 변경이 적용되는 공간을 원문과 동일하게 특정한다."
+          },
+          {
+            "id": "terms-1",
+            "text": "옥상 정원 재개방은 다음 달",
+            "sourceQuote": "옥상 정원 재개방을 다음 달로 연기했다.",
+            "rationale": "다음 달이라는 재개방 시기가 옥상 정원 방문 계획에 영향을 준다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "있음",
+            "scriptQuote": "다음 달에 다시 엽니다.",
+            "reason": "‘다음 달에 다시 엽니다.’는 옥상 정원 재개방 시점을 원문과 동일하게 다음 달로 제시한다."
+          },
+          {
+            "id": "unchanged-1",
+            "text": "실내 전시실은 평소처럼 개방",
+            "sourceQuote": "실내 전시실은 평소처럼 문을 연다.",
+            "rationale": "옥상 정원 재개방이 연기돼도 실내 전시실은 평소대로 이용할 수 있음을 알려 준다.",
+            "grade": "필수",
+            "slotId": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "실내 전시실은 평소처럼 개방한다는 답이 빠져 있다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    },
+    {
+      "round": 3,
+      "start": "2026-12-12T07:16:19.364Z",
+      "finishedAt": "2026-12-12T07:16:29.106Z",
+      "row": {
+        "criterion": "핵심 전달",
+        "genre": "이용 안내·공지",
+        "genreId": "notice",
+        "genreReason": "시립미술관의 공간별 개방 여부와 옥상 정원 재개방 시기를 안내한다.",
+        "slots": [
+          {
+            "id": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "required": true,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "change-1",
+                "text": "옥상 정원 재개방 연기",
+                "sourceQuote": "옥상 정원 재개방을 다음 달로 연기했다.",
+                "rationale": "옥상 정원의 개방 일정이 어떻게 바뀌었는지 알려 준다."
+              }
+            ]
+          },
+          {
+            "id": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "audience-1",
+                "text": "시립미술관 옥상 정원",
+                "sourceQuote": "시립미술관은 옥상 정원 재개방을 다음 달로 연기했다.",
+                "rationale": "재개방 연기가 적용되는 공간을 옥상 정원으로 한정한다."
+              }
+            ]
+          },
+          {
+            "id": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "terms-1",
+                "text": "옥상 정원 재개방은 다음 달",
+                "sourceQuote": "옥상 정원 재개방을 다음 달로 연기했다.",
+                "rationale": "다음 달이라는 재개방 시기가 옥상 정원 방문 계획에 영향을 준다."
+              }
+            ]
+          },
+          {
+            "id": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "required": false,
+            "state": "답 있음",
+            "reason": null,
+            "answers": [
+              {
+                "id": "unchanged-1",
+                "text": "실내 전시실은 평소처럼 개방",
+                "sourceQuote": "실내 전시실은 평소처럼 문을 연다.",
+                "rationale": "옥상 정원 재개방이 연기돼도 실내 전시실은 평소대로 이용할 수 있음을 알려 준다."
+              }
+            ]
+          }
+        ],
+        "status": "미충족",
+        "reason": "빠지거나 달라진 핵심 답 · 실내 전시실은 평소처럼 개방",
+        "items": [
+          {
+            "id": "change-1",
+            "text": "옥상 정원 재개방 연기",
+            "sourceQuote": "옥상 정원 재개방을 다음 달로 연기했다.",
+            "rationale": "옥상 정원의 개방 일정이 어떻게 바뀌었는지 알려 준다.",
+            "grade": "필수",
+            "slotId": "change",
+            "question": "무엇을 이용할 수 있거나 무엇이 바뀌나?",
+            "status": "있음",
+            "scriptQuote": "난간 보수가 늦어져 다음 달에 다시 엽니다.",
+            "reason": "‘난간 보수가 늦어져 다음 달에 다시 엽니다.’는 옥상 정원 재개방이 다음 달로 미뤄졌다는 원문과 같은 뜻이다."
+          },
+          {
+            "id": "audience-1",
+            "text": "시립미술관 옥상 정원",
+            "sourceQuote": "시립미술관은 옥상 정원 재개방을 다음 달로 연기했다.",
+            "rationale": "재개방 연기가 적용되는 공간을 옥상 정원으로 한정한다.",
+            "grade": "필수",
+            "slotId": "audience",
+            "question": "누구 또는 어떤 공간·서비스에 적용되나?",
+            "status": "있음",
+            "scriptQuote": "시립미술관 옥상 정원",
+            "reason": "‘시립미술관 옥상 정원’는 원문과 같은 적용 대상인 시립미술관 옥상 정원을 가리킨다."
+          },
+          {
+            "id": "terms-1",
+            "text": "옥상 정원 재개방은 다음 달",
+            "sourceQuote": "옥상 정원 재개방을 다음 달로 연기했다.",
+            "rationale": "다음 달이라는 재개방 시기가 옥상 정원 방문 계획에 영향을 준다.",
+            "grade": "필수",
+            "slotId": "terms",
+            "question": "언제·어떤 조건에서 무엇을 해야 하나?",
+            "status": "있음",
+            "scriptQuote": "다음 달에 다시 엽니다.",
+            "reason": "‘다음 달에 다시 엽니다.’는 원문과 같은 재개방 시점인 다음 달을 제시한다."
+          },
+          {
+            "id": "unchanged-1",
+            "text": "실내 전시실은 평소처럼 개방",
+            "sourceQuote": "실내 전시실은 평소처럼 문을 연다.",
+            "rationale": "옥상 정원 재개방이 연기돼도 실내 전시실은 평소대로 이용할 수 있음을 알려 준다.",
+            "grade": "필수",
+            "slotId": "unchanged",
+            "question": "다른 대상에게 무엇이 그대로인가?",
+            "status": "없음",
+            "scriptQuote": null,
+            "reason": "실내 전시실이 평소처럼 개방된다는 답이 빠졌다."
+          }
+        ],
+        "unsupportedClaims": []
+      }
+    }
+  ]
+}
