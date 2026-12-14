@@ -13,18 +13,23 @@ import {prepareScript} from './length.mjs';
 
 const preparedInput = Symbol('prepared evaluation input');
 
-async function askCodex(instructions, material) {
+async function askCli(cli, instructions, material) {
   const cwd = await mkdtemp(join(tmpdir(), 'shortus-eval-'));
   try {
-    const args = ['exec', '--ignore-user-config', '--ephemeral', '--skip-git-repo-check',
+    const args = cli === 'claude'
+      ? ['-p', '--output-format', 'text', '--system-prompt', instructions, '--tools', '',
+         '--strict-mcp-config', '--setting-sources', '', '--no-session-persistence']
+      : ['exec', '--ignore-user-config', '--ephemeral', '--skip-git-repo-check',
       '--sandbox', 'read-only', '--disable', 'apps', '--disable', 'shell_tool',
       '--disable', 'unified_exec', '-c', 'web_search="disabled"', instructions];
-    return await new Promise((resolve, reject) => {
-      const child = execFile('codex', args, {cwd, timeout: 90000, maxBuffer: 1024 * 1024},
+    const text = await new Promise((resolve, reject) => {
+      const child = execFile(cli, args, {cwd, timeout: 90000, maxBuffer: 1024 * 1024},
         (error, stdout) => error ? reject(error) : resolve(stdout.trim()));
       child.stdin.on('error', reject);
       child.stdin.end(JSON.stringify(material));
     });
+    const fenced = cli === 'claude' && /^```(?:json)?\s*\n([\s\S]*?)\n```$/i.exec(text);
+    return fenced ? fenced[1] : text;
   } finally {
     await rm(cwd, {recursive:true, force:true});
   }
@@ -69,6 +74,11 @@ async function askApi(instructions, material, {url, model, key}) {
   const choice = payload.choices?.[0];
   if (choice?.finish_reason !== 'stop') throw new Error('응답 미완료');
   return choice.message.content;
+}
+
+function askModel(instructions, material, config) {
+  if (!config.cli && config.url) return askApi(instructions, material, config);
+  return askCli(config.cli ?? 'codex', instructions, material);
 }
 
 function reasonWithVerifiedQuotes(row, fields, material) {
@@ -137,9 +147,7 @@ async function assess(keys, material, config) {
       'repetition은 {"suggestions":[{"earlierScene":1,"laterScene":2,"earlierQuote":"앞 장면의 정확한 연속 발췌","laterQuote":"뒤 장면의 정확한 연속 발췌","reason":"뒤 장면을 덜어내도 무엇이 유지되는지 설명하는 한국어 한 문장"}]} 형태다. 근거는 두 인용 필드에만 넣고 reason에는 인용부호나 슬롯을 쓰지 않는다. 확실한 제안이 없으면 suggestions는 빈 배열이다.',
     ] : []),
   ].join('\n');
-  const text = config.url
-    ? await askApi(instructions, material, config)
-    : await askCodex(instructions, material);
+  const text = await askModel(instructions, material, config);
   const result = JSON.parse(text);
   const checks = keys.map(key => {
     const row = result?.[key];
@@ -164,21 +172,20 @@ async function assess(keys, material, config) {
 }
 
 function modelFailureReason(config) {
-  return config.url ? '모델 응답을 확인할 수 없어요. API 설정을 확인해 주세요.'
+  if (config.cli === 'claude') return 'Claude Code 응답을 확인할 수 없어요. 터미널에서 claude auth status와 사용 가능 여부를 확인해 주세요.';
+  return !config.cli && config.url ? '모델 응답을 확인할 수 없어요. API 설정을 확인해 주세요.'
     : 'Codex CLI 응답을 확인할 수 없어요. 터미널에서 codex login status와 사용 가능 여부를 확인해 주세요.';
 }
 
 function coverageSettings(config) {
   const directory = config.checklistDir ?? process.env.CHECKLIST_DIR ?? fileURLToPath(new URL('./checklists/', import.meta.url));
-  const ask = (instructions, material) => config.url
-    ? askApi(instructions, material, config)
-    : askCodex(instructions, material);
-  return {directory, ask};
+  const ask = (instructions, material) => askModel(instructions, material, config);
+  return {directory: config.cli === 'claude' ? join(directory, 'claude') : directory, ask};
 }
 
 export async function generateCoverageChecklist(source, config = {}) {
   if (typeof source !== 'string' || !source.trim()) throw new Error('원문을 입력해 주세요.');
-  if (config.url && !config.model) throw new Error('서버의 모델 연결 설정이 필요해요.');
+  if (!config.cli && config.url && !config.model) throw new Error('서버의 모델 연결 설정이 필요해요.');
   const {directory, ask} = coverageSettings(config);
   if (config.coverageVersion === '4') return checklistItems(source.trim(), directory, ask, reasonWithVerifiedQuotes);
   if (config.coverageVersion === '5') {
@@ -193,7 +200,7 @@ export async function generateCoverageChecklist(source, config = {}) {
 
 export async function generateCoverageCoreOne(source, config = {}) {
   if (typeof source !== 'string' || !source.trim()) throw new Error('원문을 입력해 주세요.');
-  if (config.url && !config.model) throw new Error('서버의 모델 연결 설정이 필요해요.');
+  if (!config.cli && config.url && !config.model) throw new Error('서버의 모델 연결 설정이 필요해요.');
   const {directory, ask} = coverageSettings(config);
   const load = config.coverageVersion === '7' ? loadCoverageCoreOne : loadCoveragePrimary;
   return load(source.trim(), directory, ask, reasonWithVerifiedQuotes);
@@ -203,7 +210,7 @@ export async function evaluateCoverage(input, config = {}) {
   const {source, script} = readInput(input);
   const criterion = criteria.coverage;
   if (!source) return {criterion, status: null, reason: '원문을 입력하면 평가할 수 있어요.'};
-  if (config.url && !config.model) return {criterion, status: null, reason: '서버의 모델 연결 설정이 필요해요.'};
+  if (!config.cli && config.url && !config.model) return {criterion, status: null, reason: '서버의 모델 연결 설정이 필요해요.'};
 
   const {directory, ask} = coverageSettings(config);
   const assessors = {
@@ -232,7 +239,7 @@ export async function evaluate(input, config) {
   async function rows(keys, material) {
     let message;
     if (!material) message = '원문을 입력하면 평가할 수 있어요.';
-    else if (config.url && !config.model) message = '서버의 모델 연결 설정이 필요해요.';
+    else if (!config.cli && config.url && !config.model) message = '서버의 모델 연결 설정이 필요해요.';
     else {
       try { return await assess(keys, material, config); }
       catch {

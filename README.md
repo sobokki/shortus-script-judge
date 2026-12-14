@@ -10,28 +10,42 @@
 
 Node.js와 npm이 필요합니다. Node.js v23.10.0에서 확인했으며 외부 런타임 패키지는 기사 HTML을 분석하는 `parse5` 하나입니다.
 
-저장소를 받은 뒤 상위 폴더에서 아래 명령을 차례로 실행합니다. 테스트는 모의 모델을 사용하므로 모델 로그인이나 API 키 없이 실행됩니다.
+터미널에서 저장소를 복제하고 의존성을 설치합니다. 테스트는 모의 모델을 사용하므로 모델 로그인이나 API 키 없이 실행됩니다.
 
 ```sh
+git clone https://github.com/sobokki/shortus-script-judge.git
 cd shortus-script-judge
 npm ci
-node --test tests/web.test.mjs
+node --test tests/web.test.mjs public/result-view.test.mjs
 ```
 
-테스트가 끝나면 아래 두 모델 연결 방식 중 하나를 선택해 서버를 실행합니다.
+실제 판정에는 **Codex CLI, Claude Code CLI, 호환 HTTP API 중 하나**가 필요합니다. 아래에서 본인이 사용할 수 있는 방식 하나를 선택한 뒤, 터미널에 출력된 주소를 브라우저에서 엽니다. CLI는 실행하는 사람의 컴퓨터에 설치하며 본인 계정의 모델 이용 권한이 필요합니다.
 
-### 기본 실행 · Codex CLI
+### Codex CLI로 실행
 
-서버를 실행하는 계정으로 Codex CLI를 설치하고 로그인합니다. 터미널에서 `codex` 명령을 실행할 수 있어야 합니다.
+Codex를 처음 쓰면 공식 안내에 따라 설치하고 로그인합니다. 이미 로그인했다면 첫 줄은 건너뜁니다. [Codex 설치 안내](https://developers.openai.com/codex/cli/)
 
 ```sh
+codex login
 codex login status
-node server.mjs
+node server.mjs codex
 ```
+
+### Claude Code CLI로 실행
+
+Claude Code를 처음 쓰면 공식 안내에 따라 설치하고 로그인합니다. 이미 로그인했다면 첫 줄은 건너뜁니다. Codex 설치나 OpenAI API 키는 필요하지 않습니다. [Claude Code 설치 안내](https://code.claude.com/docs/en/overview) · [로그인 명령](https://code.claude.com/docs/en/cli-reference)
+
+```sh
+claude auth login
+claude auth status
+node server.mjs claude
+```
+
+두 CLI는 같은 판정 기준을 사용합니다. 기존 제출 문서의 정확도 수치는 Codex로 측정했습니다. 모델에 따라 같은 대본의 판정이 달라질 수 있습니다.
 
 ### 대체 실행 · OpenAI 호환 HTTP API
 
-Codex CLI 대신 Chat Completions 호환 API를 사용할 수 있습니다. 전체 엔드포인트 주소를 `LLM_CHAT_URL`에, JSON 모드(`response_format: {"type":"json_object"}`)를 지원하는 모델 ID를 `LLM_MODEL`에 설정합니다. 인증이 필요한 API에는 발급받은 키를 `LLM_API_KEY`로 전달합니다.
+CLI 설치 없이 Chat Completions 호환 API를 사용할 수 있습니다. 아래 환경변수 예시는 macOS·Linux 셸 기준입니다. 전체 엔드포인트 주소를 `LLM_CHAT_URL`에, JSON 모드(`response_format: {"type":"json_object"}`)를 지원하는 모델 ID를 `LLM_MODEL`에 설정합니다. 인증이 필요한 API에는 발급받은 키를 `LLM_API_KEY`로 전달합니다.
 
 ```sh
 export LLM_CHAT_URL='https://api.openai.com/v1/chat/completions'
@@ -40,7 +54,7 @@ export LLM_API_KEY='발급받은-API-키'
 node server.mjs
 ```
 
-`EADDRINUSE`가 나오면 `PORT=0 node server.mjs`로 실행하고 터미널에 출력된 주소를 여세요.
+`EADDRINUSE`가 나오면 `PORT=0 node server.mjs`로 실행하고 터미널에 출력된 주소를 여세요. Claude를 선택한 경우에는 `PORT=0 node server.mjs claude`를 사용합니다.
 
 ### 판정하기
 

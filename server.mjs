@@ -4,6 +4,11 @@ import http from 'node:http';
 import {readFile} from 'node:fs/promises';
 import {evaluate, readInput} from './evaluate.mjs';
 
+const cli = process.argv[2] || process.env.LLM_CLI || undefined;
+if (cli && !['codex', 'claude'].includes(cli)) {
+  throw new Error('모델 선택에는 codex 또는 claude를 지정해 주세요.');
+}
+
 const files = new Map([
   ['/shortus.png', ['shortus.png','image/png']],
   ['/', ['index.html','text/html']],
@@ -48,7 +53,7 @@ const server = http.createServer(async (req, res) => {
     }
     catch (error) { return json(400, {error: error instanceof SyntaxError ? 'JSON 형식을 확인해 주세요.' : error.message}); }
     const result = await evaluate(input, {
-      url: process.env.LLM_CHAT_URL, model: process.env.LLM_MODEL, key: process.env.LLM_API_KEY,
+      cli, url: process.env.LLM_CHAT_URL, model: process.env.LLM_MODEL, key: process.env.LLM_API_KEY,
     });
     json(200, result);
   } catch {

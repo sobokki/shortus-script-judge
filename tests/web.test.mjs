@@ -128,7 +128,7 @@ async function startJudge(t, mockResponse, coverageVersion = '8') {
   t.after(() => mock.close());
   const args = coverageVersion === '8' ? ['server.mjs'] : ['--input-type=module', '--eval', legacyServer];
   const server = spawn(process.execPath, args, {env:{
-    ...process.env, PORT:'0', LLM_MODEL:'test', LLM_API_KEY:'',
+    ...process.env, PORT:'0', LLM_CLI:'', LLM_MODEL:'test', LLM_API_KEY:'',
     LLM_CHAT_URL:'http://127.0.0.1:' + mock.address().port,
     CHECKLIST_DIR: checklistDir, TEST_COVERAGE_VERSION: coverageVersion,
   }});
@@ -1279,4 +1279,36 @@ test('네이버 연예 본문에서 인라인 대사와 문단을 보존하고 �
   assert.equal(extractArticleText(html, 'm.entertain.naver.com'), first + '\n\n' + second);
   assert.throws(() => extractArticleText(html, 'example.org'), /본문을 식별/);
   assert.equal(extractArticleText(`<article><p>${first}</p><p>${second}</p></article>`, 'example.org'), first + '\n\n' + second);
+});
+
+test('서버 실행 인수로 선택한 Claude CLI에 대본을 전달하고 JSON 판정을 읽는다', {skip: process.platform === 'win32'}, async t => {
+  const dir = await mkdtemp(join(tmpdir(), 'shortus-claude-test-'));
+  const command = join(dir, 'claude');
+  const response = {clarity: {status: '충족', reason: '{{script}}의 뜻이 분명해요.', evidence: {script}}};
+  await writeFile(command, [
+    '#!/usr/bin/env node',
+    "const fs = require('node:fs');",
+    "const input = JSON.parse(fs.readFileSync(0, 'utf8'));",
+    "if (!process.argv.includes('--system-prompt') || !process.argv.includes('--tools')) process.exit(1);",
+    'if (input.script !== ' + JSON.stringify(script) + ') process.exit(1);',
+    'console.log(' + JSON.stringify('```json\n' + JSON.stringify(response) + '\n```') + ');',
+  ].join('\n'), {mode: 0o755});
+  const server = spawn(process.execPath, ['server.mjs', 'claude'], {env: {
+    ...process.env, PATH: dir + ':' + process.env.PATH, PORT: '0',
+    LLM_CHAT_URL: 'http://127.0.0.1:1', CHECKLIST_DIR: dir,
+  }});
+  t.after(async () => {
+    const closed = once(server, 'exit');
+    server.kill();
+    await closed;
+    await rm(dir, {recursive: true, force: true});
+  });
+  const [output] = await once(server.stdout, 'data');
+  const post = () => fetch(output.toString().trim() + '/evaluate', {method: 'POST', body: JSON.stringify({script})}).then(r => r.json());
+  assert.equal((await post()).checks[2].status, '충족');
+  await rm(command);
+  await writeFile(command, '#!/bin/sh\nexit 1\n', {mode: 0o755});
+  const failed = (await post()).checks[2];
+  assert.equal(failed.status, null);
+  assert.match(failed.reason, /claude auth status/);
 });
